@@ -1977,7 +1977,8 @@ La configuración se define solo con variables de entorno de Render, nunca en el
 
 **Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)  
 **Base URL:** [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1)  
-**API Documentation (Scalar):** [https://vitalita-api.onrender.com/scalar/v1](https://vitalita-api.onrender.com/scalar/v1)
+**API Documentation (Scalar):** [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)  
+**OpenAPI Document:** [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json)
 
 ---
 
@@ -2765,8 +2766,8 @@ La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums co
 | --- | --- |
 | API pública | [https://vitalita-api.onrender.com](https://vitalita-api.onrender.com) |
 | Health check público | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) |
-| Swagger UI público | [https://vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) |
-| OpenAPI JSON público | [https://vitalita-api.onrender.com/swagger/v1/swagger.json](https://vitalita-api.onrender.com/swagger/v1/swagger.json) |
+| Scalar público | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| OpenAPI JSON público | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
 | API REST pública | `https://vitalita-api.onrender.com/api/v1` |
 | Swagger UI | [http://localhost:5240/swagger](http://localhost:5240/swagger) |
 | OpenAPI JSON | [http://localhost:5240/swagger/v1/swagger.json](http://localhost:5240/swagger/v1/swagger.json) |
@@ -2778,6 +2779,8 @@ La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums co
 | Localización | `Accept-Language: es` o `en` |
 | Errores | `application/problem+json` con extensión `message` |
 
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
+
 El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ownership y acceso familiar sin duplicar la lógica de Profiles. Los scripts y ejemplos HTTP permiten repetir los flujos contra `API_URL=http://localhost:5240`.
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
@@ -2786,13 +2789,15 @@ El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ow
 | --- | --- | --- | --- |
 | Backend ASP.NET Core | Render | [vitalita-api.onrender.com](https://vitalita-api.onrender.com) | Publicado desde `origin/main` |
 | Health check | Render | [vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) | Verificado con HTTP `200` |
-| Swagger UI | Render | [vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) | Publicado |
-| OpenAPI JSON | Render | [vitalita-api.onrender.com/swagger/v1/swagger.json](https://vitalita-api.onrender.com/swagger/v1/swagger.json) | Publicado |
+| Scalar | Render | [vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) | Publicado |
+| OpenAPI JSON | Render | [vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado |
 | Persistencia | TiDB Cloud Starter | Instancia `vitalita`, AWS Oregon (`us-west-2`) | Activa y compatible con MySQL |
 | Backend ASP.NET Core (desarrollo) | Entorno local | `http://localhost:5240` | Verificado localmente |
 | Frontend Web Application | Render | [vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) | Publicado |
 | API provisional del frontend | Render | [vitalita-fake-api.onrender.com/api/v1/older-adults](https://vitalita-fake-api.onrender.com/api/v1/older-adults) | Publicada; se conserva durante la integración progresiva |
 | Landing Page | GitHub Pages | [mobvite.github.io/langing-page](https://mobvite.github.io/langing-page/) | Publicado |
+
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
 
 El despliegue público se generó desde `origin/main` después de integrar `develop` mediante el commit [`07259bcc62e890e780c9c3537fed613f2b158a4e`](https://github.com/Mobvite/vitalita-backend/commit/07259bcc62e890e780c9c3537fed613f2b158a4e). Render completó correctamente el primer despliegue y publicó el servicio en `https://vitalita-api.onrender.com`. La aplicación utiliza TiDB Cloud como persistencia administrada compatible con MySQL.
 
@@ -3186,4 +3191,7 @@ Para el equipo, se recomienda distribuir la autoría técnica mediante programac
 | Repositorio del Frontend                   | [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend) |
 | Frontend Desplegado                        | [https://vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) |
 | Repositorio del Backend                    | [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)                                                                                                     |
-| Backend Desplegado (Swagger Documentation) | [https://vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) |
+| Backend Desplegado (Scalar Documentation) | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| Documento OpenAPI | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
+
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
