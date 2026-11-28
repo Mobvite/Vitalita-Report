@@ -1707,32 +1707,37 @@ Las herramientas empleadas por el equipo se organizan de acuerdo con su propósi
 
 #### Software Development
 
-- **WebStorm (Application):** IDE utilizado principalmente para el desarrollo del Landing Page y, posteriormente, de la Web Application basada en Vue 3.
-
-- **Rider (Application):** IDE utilizado para el desarrollo del backend de Vitalita mediante C#, ASP.NET Core y Entity Framework Core.
-
-- **Git (Application):** sistema de control de versiones distribuido utilizado para mantener el historial de cambios del código y la documentación.
-
-- **GitHub (SaaS):** plataforma utilizada para alojar los repositorios de la organización Mobvite, gestionar commits y mantener de forma colaborativa el código y el Project Report.  
+- **WebStorm e IntelliJ IDEA (Application):** IDE utilizados para el desarrollo del Landing Page y de la Web Application.
+- **Rider (Application):** IDE utilizado para el desarrollo de Vitalita API con C#, ASP.NET Core y Entity Framework Core.
+- **Vue 3, Vite, Pinia, Vue Router, Vue I18n, PrimeVue y Axios:** framework y librerías de la Web Application, organizada por bounded contexts con capas domain, application, infrastructure y presentation.
+- **.NET 10 y ASP.NET Core:** plataforma de Vitalita API, organizada por bounded contexts (IAM, Profiles, Monitoring, Subscriptions, entre otros) con arquitectura en capas y DDD.
+- **Entity Framework Core 10 con MySql.EntityFrameworkCore:** ORM utilizado para la persistencia y las migraciones, que se aplican automáticamente al iniciar la API.
+- **Git (Application):** sistema de control de versiones distribuido.
+- **GitHub (SaaS):** alojamiento de los cuatro repositorios de la organización Mobvite, pull requests y revisión de cambios.  
   **Organization:** [https://github.com/Mobvite](https://github.com/Mobvite)
 
 #### Database Management
 
-- **MySQL 8.4 LTS:** sistema de gestión de base de datos relacional seleccionado para la persistencia de Vitalita.
-
-- **DataGrip / MySQL Workbench:** herramientas utilizadas para consultar, visualizar y administrar la base de datos durante el desarrollo.
+- **TiDB Cloud Starter (SaaS):** base de datos relacional compatible con MySQL, alojada en AWS (us-west-2), utilizada como persistencia de Vitalita API en producción. Se utiliza además una base separada para pruebas de desarrollo, de modo que las migraciones nuevas se validan antes de llegar a producción.
 
 #### Software Testing
 
-- **Google Chrome:** navegador utilizado para validar el comportamiento visual, navegación, responsive design y ejecución del Landing Page.
-
-- **Chrome DevTools:** herramientas utilizadas para inspeccionar HTML/CSS, revisar el diseño responsive, detectar errores de JavaScript y validar recursos cargados por el sitio.
+- **xUnit y Microsoft.AspNetCore.Mvc.Testing:** pruebas unitarias y de integración de Vitalita API.
+- **Node.js Test Runner (`node --test`):** pruebas unitarias de assemblers, stores y flujos de la Web Application.
+- **Google Chrome y Chrome DevTools:** validación visual, responsive, de red y de consola del Landing Page y de la Web Application.
 
 #### Software Documentation
 
 - **Markdown:** formato utilizado para mantener la documentación del proyecto como Docs-as-Code dentro del repositorio `Vitalita-Report`.
 
 - **GitHub:** plataforma utilizada también como repositorio principal de la documentación y de sus assets.
+
+#### Deployment & Integration
+
+- **GitHub Pages:** publicación del Landing Page.
+- **Render (PaaS):** publicación de la Web Application y de Vitalita API; la API se construye con Docker.
+- **Culqi (SaaS):** pasarela de pagos peruana para el cobro de suscripciones con tarjeta y Yape. La llave secreta se configura solo en el servidor.
+- **Scalar y OpenAPI:** documentación interactiva de los endpoints de Vitalita API.
 
 ---
 
@@ -1746,27 +1751,41 @@ Vitalita utiliza **Git** como sistema de control de versiones y **GitHub** como 
 
 **Landing Page Repository:** [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)
 
-Para organizar la evolución del producto se adopta **GitFlow** como estrategia de referencia.
+**Web Application Repository:** [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)
+
+**RESTful API Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)
+
+Cada producto se mantiene en un repositorio propio y todos aplican **GitFlow**.
 
 #### Main Branches
 
-- `main`: contiene versiones estables e integradas del producto.
-- `develop`: rama de integración para funcionalidades desarrolladas durante un Sprint.
+- `main`: versión estable y desplegada. Render y GitHub Pages publican desde esta rama.
+- `develop`: rama de integración del Sprint. Toda funcionalidad llega a ella mediante un pull request.
 
 #### Supporting Branches
 
-- `feature/<feature-name>`: desarrollo de una nueva funcionalidad o sección.
-- `release/vX.Y.Z`: preparación de una versión antes de su publicación.
-- `hotfix/<description>`: corrección urgente sobre una versión estable.
+- `feature/<context>-<description>`: nueva funcionalidad, creada desde `develop`.
+- `fix/<description>`: corrección sobre `develop`.
+- `docs/<description>` y `chore/<description>`: documentación y mantenimiento.
+- `release/vX.Y.Z` y `hotfix/<description>`: preparación de una versión y corrección urgente sobre `main`.
 
-Ejemplos:
+#### Flujo de trabajo
+
+1. Se crea la rama de apoyo desde `develop` actualizado.
+2. Se trabaja con commits pequeños que siguen Conventional Commits.
+3. Se abre un pull request hacia `develop`, con la descripción de los cambios y las pruebas realizadas.
+4. Tras la revisión se integra el pull request y se elimina la rama.
+5. Al cerrar el incremento, `develop` se integra en `main` mediante un pull request, lo que dispara el despliegue.
+
+Ejemplos reales de ramas:
 
 ```text
-feature/landing-page-hero
-feature/pricing-section
-feature/about-team
-release/v0.1.0
-hotfix/mobile-navigation
+feature/backend-api-integration
+feature/profiles-monitoring-api
+feature/subscriptions
+feature/scalar-api-docs
+docs/report-cleanup
+chore/remove-outdated-docs
 ```
 
 #### Semantic Versioning
@@ -1802,10 +1821,12 @@ Tipos principales:
 Ejemplos:
 
 ```text
-feat: add pricing carousel functionality with navigation
-fix: move project files out of the .idea folder to the project root
-docs: update readme and trim comments
-chore: add members photos
+feat(iam): sign in against the vitalita api
+feat(subscriptions): add culqi payment gateway and simulated fallback
+fix(profiles): share concurrent profile loads
+test(subscriptions): add domain, command service and gateway unit tests
+docs(report): number figures in order of appearance
+chore(report): remove outdated docs folder
 ```
 
 ---
@@ -1902,7 +1923,10 @@ public interface IOlderAdultRepository
 - Endpoints en minúsculas.
 - Respuestas HTTP acordes al resultado de la operación.
 - Intercambio de información en JSON.
-- Documentación mediante OpenAPI/Swagger cuando los Web Services ingresen al alcance de implementación.
+- Rutas en plural y en kebab-case bajo `/api/v1` (por ejemplo, `/older-adults`, `/family-access`).
+- Errores con el formato ProblemDetails (RFC 7807) y mensajes localizados en inglés y español.
+- Sin DELETE para los datos clínicos: los registros se archivan, revocan o desactivan con PUT para conservar el historial.
+- Documentación con OpenAPI y Scalar.
 
 ---
 
@@ -1930,7 +1954,30 @@ El flujo de despliegue utilizado consiste en:
 
 _Figura 4. Configuración de despliegue del Landing Page mediante GitHub Pages._
 
-Los despliegues correspondientes a la **Web Application** y **Vitalita API** serán documentados en los Sprints en los que dichos productos ingresen al alcance de implementación.
+#### Web Application
+
+La Web Application se publica en **Render** desde la rama `main` del repositorio `vitalita-frontend`. Render ejecuta `npm install` y `npm run build`, y sirve el contenido generado por Vite. La URL de la API se define con la variable `VITE_VITALITA_API_URL` del archivo `.env.production`.
+
+**Repository:** [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)  
+**Deployment URL:** [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)
+
+#### Vitalita API
+
+Vitalita API se publica en **Render** como servicio web a partir del `Dockerfile` del repositorio, en dos etapas: compilación con el SDK de .NET 10 e imagen final con el runtime de ASP.NET Core. Cada integración en `main` dispara un nuevo despliegue. Al iniciar, la API aplica las migraciones pendientes sobre TiDB Cloud.
+
+La configuración se define solo con variables de entorno de Render, nunca en el repositorio:
+
+| Variable | Propósito |
+| --- | --- |
+| `ConnectionStrings__DefaultConnection` | Conexión a TiDB Cloud con SSL obligatorio |
+| `Authentication__Jwt__Secret` y `Authentication__Jwt__ExpirationMinutes` | Firma y vigencia de los tokens JWT (máximo 15 minutos) |
+| `Authentication__Admin__Email` y `Authentication__Admin__Password` | Cuenta administradora inicial |
+| `Cors__AllowedOrigins__0..n` | Orígenes autorizados (Web Application y entorno local) |
+| `Culqi__SecretKey` | Llave secreta de Culqi para el cobro de suscripciones |
+
+**Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)  
+**Base URL:** [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1)  
+**API Documentation (Scalar):** [https://vitalita-api.onrender.com/scalar/v1](https://vitalita-api.onrender.com/scalar/v1)
 
 ---
 
