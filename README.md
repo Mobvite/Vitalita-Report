@@ -1676,7 +1676,7 @@ El diagrama general de base de datos presenta una vista consolidada de la persis
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
-En este capítulo se documenta la configuración del entorno de desarrollo, la gestión del código fuente, las convenciones de implementación, el despliegue y las evidencias correspondientes al primer Sprint de Vitalita. Para AV1, el incremento implementado y desplegado corresponde a la primera versión del **Landing Page**.
+En este capítulo se documenta la configuración del entorno de desarrollo, la gestión del código fuente, las convenciones de implementación, el despliegue y las evidencias correspondientes a los cuatro Sprints de Vitalita: Landing Page (Sprint 1), Web Application (Sprint 2), RESTful API (Sprint 3) y versión final integrada (Sprint 4).
 
 ---
 
@@ -1984,7 +1984,7 @@ La configuración se define solo con variables de entorno de Render, nunca en el
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
-En esta sección se documenta la implementación progresiva de los productos de Vitalita mediante Sprints. Para AV1, el incremento implementado corresponde al Landing Page, mientras que los Web Services y la Web Application serán incorporados posteriormente.
+En esta sección se documenta la implementación progresiva de los productos de Vitalita mediante cuatro Sprints: Landing Page (Sprint 1), Web Application (Sprint 2), RESTful API (Sprint 3) y versión final integrada (Sprint 4).
 
 ### 5.2.1. Sprint 1
 
