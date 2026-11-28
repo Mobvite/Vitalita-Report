@@ -1491,7 +1491,7 @@ El diagrama de contenedores descompone el sistema en sus unidades de despliegue 
 | Landing Page    | HTML5, CSS3, JavaScript           | Presenta el modelo de negocio y redirige a la aplicación. |
 | Web Application | Vue 3, PrimeVue, Axios            | Interfaz de cuidadoras y familiares.                      |
 | Vitalita API    | ASP.NET Core 10, EF Core, MediatR | Lógica de dominio y servicios RESTful.                    |
-| Database        | MySQL 8.4 LTS                     | Persistencia de la solución.                              |
+| Database        | TiDB Cloud (compatible con MySQL) | Persistencia de la solución.                              |
 
 La Web Application nunca accede a la base de datos: toda comunicación ocurre mediante JSON sobre HTTPS con autenticación por token JWT. La API persiste con Entity Framework Core y encapsula cada proveedor externo en un adaptador.
 
