@@ -40,6 +40,8 @@ Producto: **Vitalita**
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
     - [AV1](#av1)
     - [TB1](#tb1)
+    - [AV2](#av2)
+    - [TB2](#tb2)
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
   - [1.1. Startup Profile](#11-startup-profile)
@@ -190,7 +192,7 @@ Producto: **Vitalita**
 
 **Repositorio del informe:** [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)
 
-El informe se elabora como Docs-as-Code en Markdown sobre la rama `main`, aplicando Conventional Commits. Cada integrante asume las secciones asignadas en la reunión de planificación y registra sus aportes mediante commits propios, lo que permite contrastar la participación con el Registro de Versiones.
+El informe se elabora como Docs-as-Code en Markdown y aplica Conventional Commits. Hasta AV2 los aportes se integraban directamente en la rama `main`. A partir de TB2, atendiendo la retroalimentación de AV2, el repositorio sigue GitFlow: la rama `develop` concentra el trabajo en curso, cada cambio se desarrolla en una rama `docs/*`, `fix/*` o `chore/*` creada desde `develop` y se integra mediante un pull request, y la versión entregada se publica en `main` al cerrar la entrega. Así cada aporte queda asociado a su autor, a su rama y a su revisión.
 
 ### AV1
 
@@ -202,7 +204,7 @@ _Figura 1. Contributors del repositorio del informe durante AV1._
 
 ### TB1
 
-Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. [Describir la distribución real de secciones.]
+Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. Alicia Navarro incorporó las correcciones de AV1 en la carátula, el potencial demográfico de los segmentos y los precios del benchmark. Jack Roque documentó el Sprint 2, separó las Technical Stories e incorporó las nuevas User Stories. Gabriel Yanac elaboró los diagramas generales de clases y de base de datos y actualizó los proveedores externos. Jorge Videla dividió las historias de 8 Story Points y consolidó las conclusiones, la bibliografía y los anexos. La sección de desarrollo del frontend fue elaborada por todo el equipo.
 
 ![Contributors TB1](assets/images/others/contributors-tb1.png)
 
@@ -211,6 +213,14 @@ _Figura 2. Contributors del repositorio del informe durante TB1._
 ![Commits TB1](assets/images/others/commits-report-tb1.png)
 
 _Figura 3. Actividad de commits del repositorio del informe durante TB1._
+
+### AV2
+
+Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despliegue público en Render, la persistencia en TiDB Cloud y la documentación de los endpoints con OpenAPI.
+
+### TB2
+
+Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
 
 # Student Outcome
 
