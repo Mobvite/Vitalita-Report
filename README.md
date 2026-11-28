@@ -40,6 +40,8 @@ Producto: **Vitalita**
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
     - [AV1](#av1)
     - [TB1](#tb1)
+    - [AV2](#av2)
+    - [TB2](#tb2)
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
   - [1.1. Startup Profile](#11-startup-profile)
@@ -179,6 +181,10 @@ Producto: **Vitalita**
 | v1.5.0  | 2026-10-04 | Todos                         | Desarrollo frontend de Vitalita                                                                                           |
 | v2.0.0  | 2026-10-05 | Todos                         | Entrega TB1.                                                                                                              |
 | v2.1.0  | 2026-11-13 | Todos                         | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI.                  |
+| v3.0.0  | 2026-11-13 | Todos                         | Entrega AV2.                                                                                                              |
+| v3.1.0  | 2026-11-26 | Navarro Chang, Alicia Avril   | Conclusiones, recomendaciones y bibliografía en APA; numeración de figuras, tabla de contenido y corrección de encabezados; adopción de GitFlow (develop y pull requests) en el repositorio del informe. |
+| v3.2.0  | 2026-11-30 | Todos                         | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management. |
+| v4.0.0  | 2026-12-01 | Todos                         | Entrega TB2.                                                                                                              |
 
 ---
 
@@ -186,7 +192,7 @@ Producto: **Vitalita**
 
 **Repositorio del informe:** [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)
 
-El informe se elabora como Docs-as-Code en Markdown sobre la rama `main`, aplicando Conventional Commits. Cada integrante asume las secciones asignadas en la reunión de planificación y registra sus aportes mediante commits propios, lo que permite contrastar la participación con el Registro de Versiones.
+El informe se elabora como Docs-as-Code en Markdown y aplica Conventional Commits. Hasta AV2 los aportes se integraban directamente en la rama `main`. A partir de TB2, atendiendo la retroalimentación de AV2, el repositorio sigue GitFlow: la rama `develop` concentra el trabajo en curso, cada cambio se desarrolla en una rama `docs/*`, `fix/*` o `chore/*` creada desde `develop` y se integra mediante un pull request, y la versión entregada se publica en `main` al cerrar la entrega. Así cada aporte queda asociado a su autor, a su rama y a su revisión.
 
 ### AV1
 
@@ -198,7 +204,7 @@ _Figura 1. Contributors del repositorio del informe durante AV1._
 
 ### TB1
 
-Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. [Describir la distribución real de secciones.]
+Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. Alicia Navarro incorporó las correcciones de AV1 en la carátula, el potencial demográfico de los segmentos y los precios del benchmark. Jack Roque documentó el Sprint 2, separó las Technical Stories e incorporó las nuevas User Stories. Gabriel Yanac elaboró los diagramas generales de clases y de base de datos y actualizó los proveedores externos. Jorge Videla dividió las historias de 8 Story Points y consolidó las conclusiones, la bibliografía y los anexos. La sección de desarrollo del frontend fue elaborada por todo el equipo.
 
 ![Contributors TB1](assets/images/others/contributors-tb1.png)
 
@@ -207,6 +213,14 @@ _Figura 2. Contributors del repositorio del informe durante TB1._
 ![Commits TB1](assets/images/others/commits-report-tb1.png)
 
 _Figura 3. Actividad de commits del repositorio del informe durante TB1._
+
+### AV2
+
+Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despliegue público en Render, la persistencia en TiDB Cloud y la documentación de los endpoints con OpenAPI.
+
+### TB2
+
+Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
 
 # Student Outcome
 
@@ -1477,7 +1491,7 @@ El diagrama de contenedores descompone el sistema en sus unidades de despliegue 
 | Landing Page    | HTML5, CSS3, JavaScript           | Presenta el modelo de negocio y redirige a la aplicación. |
 | Web Application | Vue 3, PrimeVue, Axios            | Interfaz de cuidadoras y familiares.                      |
 | Vitalita API    | ASP.NET Core 10, EF Core, MediatR | Lógica de dominio y servicios RESTful.                    |
-| Database        | MySQL 8.4 LTS                     | Persistencia de la solución.                              |
+| Database        | TiDB Cloud (compatible con MySQL) | Persistencia de la solución.                              |
 
 La Web Application nunca accede a la base de datos: toda comunicación ocurre mediante JSON sobre HTTPS con autenticación por token JWT. La API persiste con Entity Framework Core y encapsula cada proveedor externo en un adaptador.
 
@@ -1662,7 +1676,7 @@ El diagrama general de base de datos presenta una vista consolidada de la persis
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
-En este capítulo se documenta la configuración del entorno de desarrollo, la gestión del código fuente, las convenciones de implementación, el despliegue y las evidencias correspondientes al primer Sprint de Vitalita. Para AV1, el incremento implementado y desplegado corresponde a la primera versión del **Landing Page**.
+En este capítulo se documenta la configuración del entorno de desarrollo, la gestión del código fuente, las convenciones de implementación, el despliegue y las evidencias correspondientes a los cuatro Sprints de Vitalita: Landing Page (Sprint 1), Web Application (Sprint 2), RESTful API (Sprint 3) y versión final integrada (Sprint 4).
 
 ---
 
@@ -1693,32 +1707,37 @@ Las herramientas empleadas por el equipo se organizan de acuerdo con su propósi
 
 #### Software Development
 
-- **WebStorm (Application):** IDE utilizado principalmente para el desarrollo del Landing Page y, posteriormente, de la Web Application basada en Vue 3.
-
-- **Rider (Application):** IDE utilizado para el desarrollo del backend de Vitalita mediante C#, ASP.NET Core y Entity Framework Core.
-
-- **Git (Application):** sistema de control de versiones distribuido utilizado para mantener el historial de cambios del código y la documentación.
-
-- **GitHub (SaaS):** plataforma utilizada para alojar los repositorios de la organización Mobvite, gestionar commits y mantener de forma colaborativa el código y el Project Report.  
+- **WebStorm e IntelliJ IDEA (Application):** IDE utilizados para el desarrollo del Landing Page y de la Web Application.
+- **Rider (Application):** IDE utilizado para el desarrollo de Vitalita API con C#, ASP.NET Core y Entity Framework Core.
+- **Vue 3, Vite, Pinia, Vue Router, Vue I18n, PrimeVue y Axios:** framework y librerías de la Web Application, organizada por bounded contexts con capas domain, application, infrastructure y presentation.
+- **.NET 10 y ASP.NET Core:** plataforma de Vitalita API, organizada por bounded contexts (IAM, Profiles, Monitoring, Subscriptions, entre otros) con arquitectura en capas y DDD.
+- **Entity Framework Core 10 con MySql.EntityFrameworkCore:** ORM utilizado para la persistencia y las migraciones, que se aplican automáticamente al iniciar la API.
+- **Git (Application):** sistema de control de versiones distribuido.
+- **GitHub (SaaS):** alojamiento de los cuatro repositorios de la organización Mobvite, pull requests y revisión de cambios.  
   **Organization:** [https://github.com/Mobvite](https://github.com/Mobvite)
 
 #### Database Management
 
-- **MySQL 8.4 LTS:** sistema de gestión de base de datos relacional seleccionado para la persistencia de Vitalita.
-
-- **DataGrip / MySQL Workbench:** herramientas utilizadas para consultar, visualizar y administrar la base de datos durante el desarrollo.
+- **TiDB Cloud Starter (SaaS):** base de datos relacional compatible con MySQL, alojada en AWS (us-west-2), utilizada como persistencia de Vitalita API en producción. Se utiliza además una base separada para pruebas de desarrollo, de modo que las migraciones nuevas se validan antes de llegar a producción.
 
 #### Software Testing
 
-- **Google Chrome:** navegador utilizado para validar el comportamiento visual, navegación, responsive design y ejecución del Landing Page.
-
-- **Chrome DevTools:** herramientas utilizadas para inspeccionar HTML/CSS, revisar el diseño responsive, detectar errores de JavaScript y validar recursos cargados por el sitio.
+- **xUnit y Microsoft.AspNetCore.Mvc.Testing:** pruebas unitarias y de integración de Vitalita API.
+- **Node.js Test Runner (`node --test`):** pruebas unitarias de assemblers, stores y flujos de la Web Application.
+- **Google Chrome y Chrome DevTools:** validación visual, responsive, de red y de consola del Landing Page y de la Web Application.
 
 #### Software Documentation
 
 - **Markdown:** formato utilizado para mantener la documentación del proyecto como Docs-as-Code dentro del repositorio `Vitalita-Report`.
 
 - **GitHub:** plataforma utilizada también como repositorio principal de la documentación y de sus assets.
+
+#### Deployment & Integration
+
+- **GitHub Pages:** publicación del Landing Page.
+- **Render (PaaS):** publicación de la Web Application y de Vitalita API; la API se construye con Docker.
+- **Culqi (SaaS):** pasarela de pagos peruana para el cobro de suscripciones con tarjeta y Yape. La llave secreta se configura solo en el servidor.
+- **Scalar y OpenAPI:** documentación interactiva de los endpoints de Vitalita API.
 
 ---
 
@@ -1732,27 +1751,41 @@ Vitalita utiliza **Git** como sistema de control de versiones y **GitHub** como 
 
 **Landing Page Repository:** [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)
 
-Para organizar la evolución del producto se adopta **GitFlow** como estrategia de referencia.
+**Web Application Repository:** [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)
+
+**RESTful API Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)
+
+Cada producto se mantiene en un repositorio propio y todos aplican **GitFlow**.
 
 #### Main Branches
 
-- `main`: contiene versiones estables e integradas del producto.
-- `develop`: rama de integración para funcionalidades desarrolladas durante un Sprint.
+- `main`: versión estable y desplegada. Render y GitHub Pages publican desde esta rama.
+- `develop`: rama de integración del Sprint. Toda funcionalidad llega a ella mediante un pull request.
 
 #### Supporting Branches
 
-- `feature/<feature-name>`: desarrollo de una nueva funcionalidad o sección.
-- `release/vX.Y.Z`: preparación de una versión antes de su publicación.
-- `hotfix/<description>`: corrección urgente sobre una versión estable.
+- `feature/<context>-<description>`: nueva funcionalidad, creada desde `develop`.
+- `fix/<description>`: corrección sobre `develop`.
+- `docs/<description>` y `chore/<description>`: documentación y mantenimiento.
+- `release/vX.Y.Z` y `hotfix/<description>`: preparación de una versión y corrección urgente sobre `main`.
 
-Ejemplos:
+#### Flujo de trabajo
+
+1. Se crea la rama de apoyo desde `develop` actualizado.
+2. Se trabaja con commits pequeños que siguen Conventional Commits.
+3. Se abre un pull request hacia `develop`, con la descripción de los cambios y las pruebas realizadas.
+4. Tras la revisión se integra el pull request y se elimina la rama.
+5. Al cerrar el incremento, `develop` se integra en `main` mediante un pull request, lo que dispara el despliegue.
+
+Ejemplos reales de ramas:
 
 ```text
-feature/landing-page-hero
-feature/pricing-section
-feature/about-team
-release/v0.1.0
-hotfix/mobile-navigation
+feature/backend-api-integration
+feature/profiles-monitoring-api
+feature/subscriptions
+feature/scalar-api-docs
+docs/report-cleanup
+chore/remove-outdated-docs
 ```
 
 #### Semantic Versioning
@@ -1788,10 +1821,12 @@ Tipos principales:
 Ejemplos:
 
 ```text
-feat: add pricing carousel functionality with navigation
-fix: move project files out of the .idea folder to the project root
-docs: update readme and trim comments
-chore: add members photos
+feat(iam): sign in against the vitalita api
+feat(subscriptions): add culqi payment gateway and simulated fallback
+fix(profiles): share concurrent profile loads
+test(subscriptions): add domain, command service and gateway unit tests
+docs(report): number figures in order of appearance
+chore(report): remove outdated docs folder
 ```
 
 ---
@@ -1888,7 +1923,10 @@ public interface IOlderAdultRepository
 - Endpoints en minúsculas.
 - Respuestas HTTP acordes al resultado de la operación.
 - Intercambio de información en JSON.
-- Documentación mediante OpenAPI/Swagger cuando los Web Services ingresen al alcance de implementación.
+- Rutas en plural y en kebab-case bajo `/api/v1` (por ejemplo, `/older-adults`, `/family-access`).
+- Errores con el formato ProblemDetails (RFC 7807) y mensajes localizados en inglés y español.
+- Sin DELETE para los datos clínicos: los registros se archivan, revocan o desactivan con PUT para conservar el historial.
+- Documentación con OpenAPI y Scalar.
 
 ---
 
@@ -1916,13 +1954,37 @@ El flujo de despliegue utilizado consiste en:
 
 _Figura 4. Configuración de despliegue del Landing Page mediante GitHub Pages._
 
-Los despliegues correspondientes a la **Web Application** y **Vitalita API** serán documentados en los Sprints en los que dichos productos ingresen al alcance de implementación.
+#### Web Application
+
+La Web Application se publica en **Render** desde la rama `main` del repositorio `vitalita-frontend`. Render ejecuta `npm install` y `npm run build`, y sirve el contenido generado por Vite. La URL de la API se define con la variable `VITE_VITALITA_API_URL` del archivo `.env.production`.
+
+**Repository:** [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)  
+**Deployment URL:** [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)
+
+#### Vitalita API
+
+Vitalita API se publica en **Render** como servicio web a partir del `Dockerfile` del repositorio, en dos etapas: compilación con el SDK de .NET 10 e imagen final con el runtime de ASP.NET Core. Cada integración en `main` dispara un nuevo despliegue. Al iniciar, la API aplica las migraciones pendientes sobre TiDB Cloud.
+
+La configuración se define solo con variables de entorno de Render, nunca en el repositorio:
+
+| Variable | Propósito |
+| --- | --- |
+| `ConnectionStrings__DefaultConnection` | Conexión a TiDB Cloud con SSL obligatorio |
+| `Authentication__Jwt__Secret` y `Authentication__Jwt__ExpirationMinutes` | Firma y vigencia de los tokens JWT (máximo 15 minutos) |
+| `Authentication__Admin__Email` y `Authentication__Admin__Password` | Cuenta administradora inicial |
+| `Cors__AllowedOrigins__0..n` | Orígenes autorizados (Web Application y entorno local) |
+| `Culqi__SecretKey` | Llave secreta de Culqi para el cobro de suscripciones |
+
+**Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)  
+**Base URL:** [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1)  
+**API Documentation (Scalar):** [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)  
+**OpenAPI Document:** [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json)
 
 ---
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
-En esta sección se documenta la implementación progresiva de los productos de Vitalita mediante Sprints. Para AV1, el incremento implementado corresponde al Landing Page, mientras que los Web Services y la Web Application serán incorporados posteriormente.
+En esta sección se documenta la implementación progresiva de los productos de Vitalita mediante cuatro Sprints: Landing Page (Sprint 1), Web Application (Sprint 2), RESTful API (Sprint 3) y versión final integrada (Sprint 4).
 
 ### 5.2.1. Sprint 1
 
@@ -2286,7 +2348,8 @@ La tabla reúne commits representativos y verificables de los repositorios [vita
 | vitalita-frontend | fix/planning-subscriptions-integration | [79a705a](https://github.com/Mobvite/vitalita-frontend/commit/79a705a718bfbe64449ec596660b01ff8085e79a) | feat: add suscriptions, i18n, document environment variables, add culqi simulated payment gateway, add subscribe and payment history to the store, add payments endopoints and assembler                                                                                                                 | UPC-Skylar | 30/09/2026 | US28, US29, US38             |
 | vitalita-frontend | feature/app-configuration              | [20d03ae](https://github.com/Mobvite/vitalita-frontend/commit/20d03ae20376a0de0f64531b25cfe9c03dcec3ff) | feat(i18n): add i18n setup with english and spanish locales                                                                                                                                                                                                                                              | UPC-Skylar | 29/09/2026 | US39                         |
 | vitalita-frontend | feature/shared-layout                  | [9d66df1](https://github.com/Mobvite/vitalita-frontend/commit/9d66df127c0c768a0a926c8284629786e8b5af0c) | feat(shared): add header and footer                                                                                                                                                                                                                                                                      | UPC-Skylar | 29/09/2026 | US40                         |
-| vitalita-frontend | fix/iam-session-inactivity-timeout     | [6430154](https://github.com/Mobvite/vitalita-frontend/commit/643015421b04110cfd7e6e5e70832cb574828563) | fix(iam): expire sessions after 30 minutes of inactivity                                                                                                                                                                                                                                                 | UPC-Skylar | 05/10/2026 | US06                         || langing-page | feature/landing-course-requirements | [06d27f6](https://github.com/Mobvite/langing-page/commit/06d27f6f7fb2b8e176bad68a5eb5ee64a8f22ea5) | fix(i18n): add missing translation attributes to all sections | Alice-keys | 2026-10-05 | US39 |
+| vitalita-frontend | fix/iam-session-inactivity-timeout     | [6430154](https://github.com/Mobvite/vitalita-frontend/commit/643015421b04110cfd7e6e5e70832cb574828563) | fix(iam): expire sessions after 30 minutes of inactivity                                                                                                                                                                                                                                                 | UPC-Skylar | 05/10/2026 | US06                         |
+| langing-page | feature/landing-course-requirements | [06d27f6](https://github.com/Mobvite/langing-page/commit/06d27f6f7fb2b8e176bad68a5eb5ee64a8f22ea5) | fix(i18n): add missing translation attributes to all sections | Alice-keys | 2026-10-05 | US39 |
 | langing-page | feature/landing-course-requirements | [5e1d990](https://github.com/Mobvite/langing-page/commit/5e1d990f8dde955f3230d9150b403949ec03a512) | fix(footer): give placeholder links a real target | Alice-keys | 2026-10-05 | US40 |
 | langing-page | feature/landing-course-requirements | [f4a4d1c](https://github.com/Mobvite/langing-page/commit/f4a4d1c7b306d5852a92294df6c73c097a13188b) | feat: add product overview and call-to-action sections | Alice-keys | 2026-10-05 | US01, US02 |
 | langing-page | feature/landing-course-requirements | [07f4e65](https://github.com/Mobvite/langing-page/commit/07f4e656764d832edc8fb8d07578839a80e01aec) | fix(responsive): fix navbar wrapping and hero overflow | Alice-keys | 2026-10-05 | US01 |
@@ -2703,8 +2766,8 @@ La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums co
 | --- | --- |
 | API pública | [https://vitalita-api.onrender.com](https://vitalita-api.onrender.com) |
 | Health check público | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) |
-| Swagger UI público | [https://vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) |
-| OpenAPI JSON público | [https://vitalita-api.onrender.com/swagger/v1/swagger.json](https://vitalita-api.onrender.com/swagger/v1/swagger.json) |
+| Scalar público | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| OpenAPI JSON público | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
 | API REST pública | `https://vitalita-api.onrender.com/api/v1` |
 | Swagger UI | [http://localhost:5240/swagger](http://localhost:5240/swagger) |
 | OpenAPI JSON | [http://localhost:5240/swagger/v1/swagger.json](http://localhost:5240/swagger/v1/swagger.json) |
@@ -2716,6 +2779,8 @@ La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums co
 | Localización | `Accept-Language: es` o `en` |
 | Errores | `application/problem+json` con extensión `message` |
 
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
+
 El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ownership y acceso familiar sin duplicar la lógica de Profiles. Los scripts y ejemplos HTTP permiten repetir los flujos contra `API_URL=http://localhost:5240`.
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
@@ -2724,13 +2789,15 @@ El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ow
 | --- | --- | --- | --- |
 | Backend ASP.NET Core | Render | [vitalita-api.onrender.com](https://vitalita-api.onrender.com) | Publicado desde `origin/main` |
 | Health check | Render | [vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) | Verificado con HTTP `200` |
-| Swagger UI | Render | [vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) | Publicado |
-| OpenAPI JSON | Render | [vitalita-api.onrender.com/swagger/v1/swagger.json](https://vitalita-api.onrender.com/swagger/v1/swagger.json) | Publicado |
+| Scalar | Render | [vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) | Publicado |
+| OpenAPI JSON | Render | [vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado |
 | Persistencia | TiDB Cloud Starter | Instancia `vitalita`, AWS Oregon (`us-west-2`) | Activa y compatible con MySQL |
 | Backend ASP.NET Core (desarrollo) | Entorno local | `http://localhost:5240` | Verificado localmente |
 | Frontend Web Application | Render | [vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) | Publicado |
 | API provisional del frontend | Render | [vitalita-fake-api.onrender.com/api/v1/older-adults](https://vitalita-fake-api.onrender.com/api/v1/older-adults) | Publicada; se conserva durante la integración progresiva |
 | Landing Page | GitHub Pages | [mobvite.github.io/langing-page](https://mobvite.github.io/langing-page/) | Publicado |
+
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
 
 El despliegue público se generó desde `origin/main` después de integrar `develop` mediante el commit [`07259bcc62e890e780c9c3537fed613f2b158a4e`](https://github.com/Mobvite/vitalita-backend/commit/07259bcc62e890e780c9c3537fed613f2b158a4e). Render completó correctamente el primer despliegue y publicó el servicio en `https://vitalita-api.onrender.com`. La aplicación utiliza TiDB Cloud como persistencia administrada compatible con MySQL.
 
@@ -3124,4 +3191,7 @@ Para el equipo, se recomienda distribuir la autoría técnica mediante programac
 | Repositorio del Frontend                   | [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend) |
 | Frontend Desplegado                        | [https://vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) |
 | Repositorio del Backend                    | [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)                                                                                                     |
-| Backend Desplegado (Swagger Documentation) | [https://vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) |
+| Backend Desplegado (Scalar Documentation) | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| Documento OpenAPI | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
+
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
