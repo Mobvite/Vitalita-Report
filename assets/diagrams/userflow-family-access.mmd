@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph C["1. Cuidadora: invitar"]
+        direction TB
+        A["Familiares<br/>/profiles/family-members"] --> I[Diálogo de invitación]
+        I --> E{¿Correo válido?}
+        E -->|No| EE[Mensaje de validación] --> I
+        E -->|Sí| L{¿El plan permite otro?<br/>Freemium: 2}
+        L -->|No| LE[Aviso de límite] -->|Mejorar plan| PL["Planes<br/>/subscriptions/plans"]
+        L -->|Sí| D{¿Ya fue invitado?}
+        D -->|Sí| DE[Aviso de invitación existente] --> I
+        D -->|No| CO[Código y enlace:<br/>copiar o enviar por WhatsApp]
+    end
+    subgraph F["2. Familiar: aceptar, y revocación"]
+        direction TB
+        FS["Registro de familiar<br/>/iam/family-sign-up?code=..."] --> V{¿Invitación pendiente<br/>y vigente?}
+        V -->|No| VE[Vencida, revocada o inexistente:<br/>pedir una nueva]
+        V -->|Sí| M{¿Datos válidos y<br/>correo invitado?}
+        M -->|No| ME[Mensajes de validación] --> FS
+        M -->|Sí| P["Panel de solo lectura<br/>/dashboard/home"]
+        P --> RV{¿La cuidadora revoca<br/>y confirma?}
+        RV -->|No| P
+        RV -->|Sí| X[Acceso revocado:<br/>sin acceso al paciente]
+    end
+    C -->|Código o enlace| F

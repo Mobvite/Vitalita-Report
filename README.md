@@ -837,6 +837,38 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 ### 2.3.3. User Journey Mapping.
 
+El Journey Mapping conecta los hallazgos de entrevistas con los momentos críticos de cada segmento. Las oportunidades identificadas se convierten en historias del Product Backlog.
+
+Cada tabla se acompaña de su diagrama. El puntaje del 1 al 5 que usa el diagrama es una lectura cualitativa de la emoción registrada en la tabla, no una medición; las acciones se abrevian para que sean legibles.
+
+#### Enfermera o cuidadora
+
+| Etapa | Acción | Necesidad o dificultad | Emoción | Oportunidad para Vitalita |
+| --- | --- | --- | --- | --- |
+| Inicio del turno | Revisa cuadernos, mensajes y pendientes | La información está distribuida y puede quedar desactualizada | Preocupación | Resumen único por adulto mayor y recordatorios priorizados |
+| Registro diario | Anota signos vitales, medicación y observaciones | Repetición de datos y riesgo de omisiones | Tensión | Formularios guiados, validación y línea de tiempo |
+| Coordinación clínica | Registra citas, exámenes y evidencias | Resultados y fotografías quedan en canales distintos | Sobrecarga | Historial clínico centralizado con evidencias |
+| Comunicación | Informa novedades a familiares | Debe responder las mismas preguntas varias veces | Fatiga | Panel familiar de solo lectura y notificaciones |
+| Emergencia | Busca antecedentes relevantes | El acceso manual consume tiempo crítico | Urgencia | Resumen de emergencia exportable en PDF |
+
+![Journey de la cuidadora](assets/images/ux/journey-caregiver.png)
+
+_Figura 4. Journey Map de la enfermera o cuidadora._
+
+#### Familiar del adulto mayor
+
+| Etapa | Acción | Necesidad o dificultad | Emoción | Oportunidad para Vitalita |
+| --- | --- | --- | --- | --- |
+| Invitación | Recibe acceso de la cuidadora | Necesita confiar en el origen y alcance del acceso | Cautela | Registro mediante código de invitación y permisos explícitos |
+| Consulta diaria | Pregunta por el estado del adulto mayor | Depende de llamadas o mensajes sin contexto completo | Ansiedad | Dashboard actualizado de solo lectura |
+| Seguimiento clínico | Revisa citas, exámenes y medicación | La información histórica es difícil de comparar | Incertidumbre | Historial filtrable por fecha y categoría |
+| Cambio relevante | Espera aviso de una novedad | Puede enterarse tarde de un evento importante | Preocupación | Notificaciones dentro de la aplicación |
+| Emergencia | Comparte antecedentes con personal médico | Debe reunir datos desde varias fuentes | Urgencia | Resumen clínico consolidado y exportable |
+
+![Journey del familiar](assets/images/ux/journey-family.png)
+
+_Figura 5. Journey Map del familiar del adulto mayor._
+
 ### 2.3.4. Empathy Mapping.
 
 ### **Primer segmento objetivo:**
@@ -1410,6 +1442,32 @@ El diseño está orientado a los dos segmentos principales del sistema: enfermer
 
 ### 4.4.2. Web Applications Wireflow Diagrams.
 
+El wireflow describe cómo se enlazan las pantallas principales mediante los wireframes de 4.4.1 y la acción del usuario que lleva de una a otra. Las pantallas que esos wireframes no cubren aparecen como cajas punteadas con el texto "Sin wireframe en 4.4.1".
+
+#### Cuidadora: del registro al seguimiento diario
+
+Parte del acceso con selección de rol, continúa con el registro y llega al resumen de salud y a las notas del paciente. No hay wireframe del registro de la cuidadora ni del registro del adulto mayor. El resumen de salud muestra los signos vitales, pero no hay wireframe del formulario para registrarlos.
+
+![Wireflow de la cuidadora](assets/images/ux/wireflow-caregiver.png)
+
+_Figura 6. Wireflow de la cuidadora: registro, adulto mayor, reporte diario y signos vitales._
+
+#### Familiar: de la invitación al panel de solo lectura
+
+La cuidadora inicia el recorrido desde la opción "Familiares" de su menú. No hay wireframe de la invitación, del registro con código ni del panel de solo lectura. El wireframe de acceso incluye la opción "Familiar" para los ingresos posteriores.
+
+![Wireflow del familiar](assets/images/ux/wireflow-family.png)
+
+_Figura 7. Wireflow del familiar: invitación, registro con código y panel de solo lectura._
+
+#### Suscripción: de los planes al resultado del pago
+
+Los wireframes de 4.4.1 no cubren ninguna pantalla de este recorrido (planes, checkout, confirmación o rechazo), por lo que el diagrama solo representa la secuencia y las acciones. Ante un rechazo, la cuidadora puede reintentar el pago.
+
+![Wireflow de la suscripción](assets/images/ux/wireflow-subscription.png)
+
+_Figura 8. Wireflow de la suscripción: planes, checkout y confirmación o rechazo._
+
 ### 4.4.3. Web Applications Mock-ups.
 
 ![Mockup Protito 1](assets/images/figures/Mockup-prototipo1.png)
@@ -1436,7 +1494,49 @@ El diseño está orientado a los dos segmentos principales del sistema: enfermer
 
 ### 4.4.4. Web Applications User Flow Diagrams.
 
+Los user flows detallan las decisiones y los caminos de error de los recorridos principales, con los nombres de pantalla y las rutas de la Web Application.
+
+#### Registro e inicio de sesión por rol
+
+Cubre el alta de la cuidadora, el alta del familiar por invitación y el ingreso según el rol (US05, US06 y US31).
+
+![User flow de registro e inicio de sesión](assets/images/ux/userflow-access.png)
+
+_Figura 9. User flow de registro e inicio de sesión por rol._
+
+#### Adulto mayor y monitoreo diario
+
+Cubre el registro del adulto mayor con el límite de uno en el plan Freemium y el registro de reportes diarios y signos vitales (US07, US10, US13 y US14).
+
+![User flow de adulto mayor y monitoreo](assets/images/ux/userflow-monitoring.png)
+
+_Figura 10. User flow de adulto mayor y monitoreo diario._
+
+#### Invitación, aceptación y revocación de familiares
+
+Cubre la invitación, la creación de la cuenta con código, el acceso de solo lectura y su revocación (US11, US22, US31 y US32).
+
+![User flow de acceso familiar](assets/images/ux/userflow-family-access.png)
+
+_Figura 11. User flow de invitación, aceptación y revocación de familiares._
+
+#### Mejora de plan y pago con Culqi
+
+Cubre la elección del plan, el pago aprobado o rechazado, con reintento sobre la misma suscripción pendiente, y la consulta de la suscripción (US28, US29 y US38).
+
+![User flow de pago con Culqi](assets/images/ux/userflow-payment.png)
+
+_Figura 12. User flow de mejora de plan y pago con Culqi._
+
 ## 4.5. Web Applications Prototyping.
+
+El diseño se prototipó primero en Figma, a partir de wireframes y mock-ups. El archivo enlazado contiene los wireframes y mock-ups del Landing Page; no incluye las pantallas de la Web Application.
+
+**Figma:** [https://www.figma.com/design/mfSbwTWIgd56pQFabKXE20/Landing-Page?node-id=0-1&p=f](https://www.figma.com/design/mfSbwTWIgd56pQFabKXE20/Landing-Page?node-id=0-1&p=f)
+
+En el caso de la Web Application, cuyo punto de partida son los wireframes y mock-ups de 4.4, el diseño se refinó después directamente en el código (Vue 3 y PrimeVue), iterando sobre los componentes reales en lugar de mantener el archivo de Figma. Por eso la versión final difiere del diseño inicial.
+
+El prototipo de alta fidelidad final es la Web Application desplegada ([https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)), integrada con Vitalita API. Cubre los recorridos de la cuidadora (registro, adultos mayores, monitoreo diario, invitación de familiares, planes y pago) y del familiar (registro con código y panel de solo lectura). Las evidencias correspondientes se presentan en el Sprint 4 (sección 5.2.4.5).
 
 ## 4.6. Domain-Driven Software Architecture
 
@@ -1953,7 +2053,7 @@ El flujo de despliegue utilizado consiste en:
 
 ![GitHub Pages Configuration](assets/images/others/github-pages.png)
 
-_Figura 4. Configuración de despliegue del Landing Page mediante GitHub Pages._
+_Figura 13. Configuración de despliegue del Landing Page mediante GitHub Pages._
 
 #### Web Application
 
@@ -2054,7 +2154,7 @@ El Sprint Backlog 1 reúne las tareas necesarias para cumplir las User Stories U
 
 ![Sprint 1 Trello](assets/images/others/Trello-Sprint-1.png)
 
-_Figura 5. Sprint 1 Board de Vitalita en Trello._
+_Figura 14. Sprint 1 Board de Vitalita en Trello._
 
 | **Story ID** | **Story Title**                           | **Task ID** | **Task Title**                    | **Task Description**                                                                                | **Estimation (Hours)** | **Assigned To** | **Status** |
 | ------------ | ----------------------------------------- | ----------- | --------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------: | --------------- | ---------- |
@@ -2098,7 +2198,7 @@ Durante el Sprint 1 se realizaron commits relacionados con la estructura base, n
 
 ![Development Evidence - Commits](assets/images/others/commits.png)
 
-_Figura 6. Historial de commits del Landing Page durante Sprint 1._
+_Figura 15. Historial de commits del Landing Page durante Sprint 1._
 
 ---
 
@@ -2132,23 +2232,23 @@ Entre las funcionalidades y secciones implementadas se encuentran:
 
 ![Landing Page Evidence 1](assets/images/others/lpevidencia1.png)
 
-_Figura 7. Evidencia de ejecución del Landing Page - vista 1._
+_Figura 16. Evidencia de ejecución del Landing Page - vista 1._
 
 ![Landing Page Evidence 2](assets/images/others/lpevidencia2.png)
 
-_Figura 8. Evidencia de ejecución del Landing Page - vista 2._
+_Figura 17. Evidencia de ejecución del Landing Page - vista 2._
 
 ![Landing Page Evidence 3](assets/images/others/lpevidencia3.png)
 
-_Figura 9. Evidencia de ejecución del Landing Page - vista 3._
+_Figura 18. Evidencia de ejecución del Landing Page - vista 3._
 
 ![Landing Page Evidence 4](assets/images/others/lpevidencia4.png)
 
-_Figura 10. Evidencia de ejecución del Landing Page - vista 4._
+_Figura 19. Evidencia de ejecución del Landing Page - vista 4._
 
 ![Landing Page Evidence 5](assets/images/others/lpevidencia5.png)
 
-_Figura 11. Evidencia de ejecución del Landing Page - vista 5._
+_Figura 20. Evidencia de ejecución del Landing Page - vista 5._
 
 ---
 
@@ -2187,7 +2287,7 @@ El deployment permite acceder públicamente al incremento desarrollado durante S
 
 ![GitHub Pages Deployment Evidence](assets/images/others/github-pages.png)
 
-_Figura 12. Evidencia de configuración y despliegue mediante GitHub Pages._
+_Figura 21. Evidencia de configuración y despliegue mediante GitHub Pages._
 
 El procedimiento de despliegue aplicado fue:
 
@@ -2219,25 +2319,25 @@ El historial del repositorio evidencia contribuciones relacionadas con estructur
 
 ![Landing Page Contributors](assets/images/others/contributors.png)
 
-_Figura 13. Contributors del repositorio del Landing Page._
+_Figura 22. Contributors del repositorio del Landing Page._
 
 ##### Project Report Collaboration
 
 ![Project Report Contributors](assets/images/others/contributors1.png)
 
-_Figura 14. Contributors del repositorio de documentación Vitalita-Report._
+_Figura 23. Contributors del repositorio de documentación Vitalita-Report._
 
 ##### Commit Activity
 
 ![Sprint 1 Commit Activity](assets/images/others/commits.png)
 
-_Figura 15. Actividad de commits registrada durante Sprint 1._
+_Figura 24. Actividad de commits registrada durante Sprint 1._
 
 ##### Trello Collaboration
 
 ![Sprint 1 Trello](assets/images/others/Trello-Sprint-1.png)
 
-_Figura 16. Tablero utilizado para el seguimiento colaborativo de Sprint 1._
+_Figura 25. Tablero utilizado para el seguimiento colaborativo de Sprint 1._
 
 Las evidencias anteriores permiten contrastar la participación registrada en GitHub con las tareas planificadas en Trello y con la distribución presentada en la matriz de Aspect Leaders and Collaborators.
 
@@ -2379,112 +2479,112 @@ Las siguientes capturas corresponden a los dos productos desplegados durante est
 
 ![Vitalita sign-in](assets/images/sprint-02/sign-in.png)
 
-_Figura 17. Inicio de sesión con selección de rol, evidencia de US06._
+_Figura 26. Inicio de sesión con selección de rol, evidencia de US06._
 
 ##### Caregiver Health Summary
 
 ![Caregiver health summary](assets/images/sprint-02/caregiver-health-summary.png)
 
-_Figura 18. Resumen de salud del paciente con signos vitales, medicación, actividad y recordatorios; evidencia de US14, US15 y US25._
+_Figura 27. Resumen de salud del paciente con signos vitales, medicación, actividad y recordatorios; evidencia de US14, US15 y US25._
 
 ##### Daily Monitoring
 
 ![Patient notes](assets/images/sprint-02/patient-notes.png)
 
-_Figura 19. Registro diario y línea de tiempo de cuidados; evidencia de US13, US15 y US20._
+_Figura 28. Registro diario y línea de tiempo de cuidados; evidencia de US13, US15 y US20._
 
 ![Clinical records](assets/images/sprint-02/clinical-records.png)
 
-_Figura 20. Registro de citas, exámenes y evidencias clínicas; evidencia de US16, US17, US18 y US19._
+_Figura 29. Registro de citas, exámenes y evidencias clínicas; evidencia de US16, US17, US18 y US19._
 
 ![Patient history](assets/images/sprint-02/patient-history.png)
 
-_Figura 21. Historial centralizado con filtros de búsqueda; evidencia de US23 y US36._
+_Figura 30. Historial centralizado con filtros de búsqueda; evidencia de US23 y US36._
 
 ##### Care Planning
 
 ![Care calendar and reminders](assets/images/sprint-02/care-calendar-reminders.png)
 
-_Figura 22. Calendario de cuidado y recordatorios; evidencia de US25, US33 y US34._
+_Figura 31. Calendario de cuidado y recordatorios; evidencia de US25, US33 y US34._
 
 ##### Profiles and Family Access
 
 ![Caregiver family members](assets/images/sprint-02/caregiver-family-members.png)
 
-_Figura 23. Gestión de familiares autorizados; evidencia de US11 y US32._
+_Figura 32. Gestión de familiares autorizados; evidencia de US11 y US32._
 
 ![Caregiver professional profile](assets/images/sprint-02/caregiver-profile.png)
 
-_Figura 24. Perfil profesional de la cuidadora; evidencia de US35._
+_Figura 33. Perfil profesional de la cuidadora; evidencia de US35._
 
 ##### Subscription Management
 
 ![Subscription status](assets/images/sprint-02/subscription-status.png)
 
-_Figura 25. Estado de la suscripción y registro de pagos; evidencia de US28 y US38._
+_Figura 34. Estado de la suscripción y registro de pagos; evidencia de US28 y US38._
 
 ##### Emergency Information
 
 ![Emergency summary](assets/images/sprint-02/emergency-summary.png)
 
-_Figura 26. Resumen de emergencia con exportación a PDF; evidencia de US26 y US37._
+_Figura 35. Resumen de emergencia con exportación a PDF; evidencia de US26 y US37._
 
 ##### Family Experience
 
 ![Family dashboard](assets/images/sprint-02/family-dashboard.png)
 
-_Figura 27. Panel familiar de solo lectura; evidencia de US22._
+_Figura 36. Panel familiar de solo lectura; evidencia de US22._
 
 ![Caregiver information for family](assets/images/sprint-02/family-caregiver-profile.png)
 
-_Figura 28. Visualización familiar de la información profesional de la cuidadora._
+_Figura 37. Visualización familiar de la información profesional de la cuidadora._
 
 Las historias que no poseen una captura exclusiva se respaldan mediante la evidencia de desarrollo y la integración observada en estos recorridos.
 ##### Landing Page
 
 ![Landing Page hero](assets/images/sprint-02/landing1.jpeg)
 
-_Figura 29. Sección principal del Landing Page con la propuesta de valor y los call-to-action diferenciados por segmento objetivo; evidencia de US01 y US04._
+_Figura 38. Sección principal del Landing Page con la propuesta de valor y los call-to-action diferenciados por segmento objetivo; evidencia de US01 y US04._
 
 ![Landing Page propósito de la plataforma](assets/images/sprint-02/landing2.jpeg)
 
-_Figura 30. Explicación del propósito de la plataforma dirigida al visitante; evidencia de US01._
+_Figura 39. Explicación del propósito de la plataforma dirigida al visitante; evidencia de US01._
 
 ![Landing Page galería de producto](assets/images/sprint-02/landing3.jpeg)
 
-_Figura 31. Galería de capturas de la Web Application incorporada al Landing Page; evidencia de US02._
+_Figura 40. Galería de capturas de la Web Application incorporada al Landing Page; evidencia de US02._
 
 ![Landing Page beneficios](assets/images/sprint-02/landing4.jpeg)
 
-_Figura 32. Beneficios de la solución frente al registro en papel, derivados de los hallazgos del proceso de needfinding; evidencia de US01._
+_Figura 41. Beneficios de la solución frente al registro en papel, derivados de los hallazgos del proceso de needfinding; evidencia de US01._
 
 ![Landing Page segmento de cuidadoras](assets/images/sprint-02/landing5.jpeg)
 
-_Figura 33. Sección dirigida a enfermeras y cuidadoras, con call-to-action hacia el registro de cuenta profesional de la Web Application; evidencia de US04._
+_Figura 42. Sección dirigida a enfermeras y cuidadoras, con call-to-action hacia el registro de cuenta profesional de la Web Application; evidencia de US04._
 
 ![Landing Page segmento de familiares](assets/images/sprint-02/landing6.jpeg)
 
-_Figura 34. Sección dirigida a familias, con call-to-action hacia el acceso por invitación de la Web Application; evidencia de US04._
+_Figura 43. Sección dirigida a familias, con call-to-action hacia el acceso por invitación de la Web Application; evidencia de US04._
 
 ![Landing Page planes](assets/images/sprint-02/landing7.jpeg)
 
-_Figura 35. Planes Freemium, Pro y Agencia del Landing Page, alineados con los de la Web Application; evidencia de US03._
+_Figura 44. Planes Freemium, Pro y Agencia del Landing Page, alineados con los de la Web Application; evidencia de US03._
 
 ![Landing Page sobre Vitalita](assets/images/sprint-02/landing8.jpeg)
 
-_Figura 36. Presentación de la startup y de los integrantes del equipo; evidencia de US01._
+_Figura 45. Presentación de la startup y de los integrantes del equipo; evidencia de US01._
 
 ![Landing Page preguntas frecuentes](assets/images/sprint-02/landing9.jpeg)
 
-_Figura 37. Contenido de preguntas frecuentes sobre planes, vinculación familiar y controles de acceso a la información del adulto mayor; evidencia de US01._
+_Figura 46. Contenido de preguntas frecuentes sobre planes, vinculación familiar y controles de acceso a la información del adulto mayor; evidencia de US01._
 
 ![Landing Page llamado a la acción final](assets/images/sprint-02/landing10.jpeg)
 
-_Figura 38. Llamado a la acción de cierre con redirección a la Web Application; evidencia de US04._
+_Figura 47. Llamado a la acción de cierre con redirección a la Web Application; evidencia de US04._
 
 ![Landing Page footer](assets/images/sprint-02/landing11.jpeg)
 
-_Figura 39. Footer con navegación corregida, accesos a redes sociales, información de contacto y enlaces a términos y política de privacidad; evidencia de US40._
+_Figura 48. Footer con navegación corregida, accesos a redes sociales, información de contacto y enlaces a términos y política de privacidad; evidencia de US40._
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -2521,7 +2621,7 @@ Ejemplo verificado durante la revisión:
 
 ![JSON Server older adults response](assets/images/sprint-02/json-server-older-adults.png)
 
-_Figura 40. Respuesta HTTP 200 del recurso older-adults en el JSON Server local._
+_Figura 49. Respuesta HTTP 200 del recurso older-adults en el JSON Server local._
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -2535,7 +2635,7 @@ URL desplegada: [https://vitalita-frontend.onrender.com](https://vitalita-fronte
 
 ![Web Application desplegada](assets/images/sprint-02/frontend-deployment-sign-in.png)
 
-_Figura 41. Web Application desplegada en Render, accesible desde su URL pública._
+_Figura 50. Web Application desplegada en Render, accesible desde su URL pública._
 
 **API provisional**
 
@@ -2545,7 +2645,7 @@ URL desplegada: [https://vitalita-fake-api.onrender.com/api/v1](https://vitalita
 
 ![API provisional desplegada en Render](assets/images/sprint-02/json-server-render-older-adults.png)
 
-_Figura 42. Respuesta de la API provisional desplegada en Render, consumida por la Web Application en producción._
+_Figura 51. Respuesta de la API provisional desplegada en Render, consumida por la Web Application en producción._
 
 **Landing Page**
 
@@ -2555,7 +2655,7 @@ URL desplegada: [https://mobvite.github.io/langing-page/](https://mobvite.github
 
 ![Despliegue del Landing Page](assets/images/sprint-02/landing1.jpeg)
 
-_Figura 43. Publicación del Landing Page tras la integración de las correcciones del Sprint 2._
+_Figura 52. Publicación del Landing Page tras la integración de las correcciones del Sprint 2._
 
 **Resumen de productos desplegados**
 
@@ -2578,6 +2678,16 @@ La colaboración se organizó por áreas funcionales para cubrir el alcance comp
 | Gabriel Yanac   | Assets, Dashboard & Emergency         | Definición de evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia.                |
 
 El equipo trabajó con una separación por bounded contexts y revisiones cruzadas entre líderes y colaboradores. La integración final se validó localmente ejecutando el frontend junto con JSON Server y recorriendo los flujos documentados en las evidencias de ejecución.
+
+La matriz de responsabilidades expresa coordinación funcional; la tabla siguiente registra evidencia de autoría en Git. Ambas vistas son complementarias y no deben confundirse.
+
+| **Team Member** | **Responsabilidad principal** | **Evidencia verificable** |
+| --- | --- | --- |
+| Paul Espinoza | Monitoring & Clinical Records; consolidación del informe | [`9025611`](https://github.com/Mobvite/Vitalita-Report/commit/9025611), [`c1211c0`](https://github.com/Mobvite/Vitalita-Report/commit/c1211c0) y [`45c22d0`](https://github.com/Mobvite/Vitalita-Report/commit/45c22d0) actualizan evidencias de Trello. |
+| Alicia Navarro | IAM & Shared Experience; Landing Page | [`d3ac3ce`](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f) incorpora contenido legal bilingüe en la versión desplegada. |
+| Jack Roque | Planning, Subscriptions & Integration; integración técnica | [`878de7e`](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) integra monitoreo y [`3e149ab`](https://github.com/Mobvite/Vitalita-Report/commit/3e149ab) corrige trazabilidad arquitectónica. |
+| Jorge Videla | Profiles & Family Access; evidencia de Sprint | [`a2eb39f`](https://github.com/Mobvite/Vitalita-Report/commit/a2eb39f) documenta las evidencias del Sprint 2. |
+| Gabriel Yanac | Assets, Dashboard & Emergency; diagramas | [`c82128e`](https://github.com/Mobvite/Vitalita-Report/commit/c82128e) y [`cf476bc`](https://github.com/Mobvite/Vitalita-Report/commit/cf476bc) corrigen diagramas generales. |
 
 ### 5.2.3. Sprint 3
 
@@ -2619,12 +2729,11 @@ La organización del Sprint 3 se realizó por bounded contexts y capacidades tra
 | Documentación y Swagger | Jorge Videla | Paul Espinoza, Jack Roque | OpenAPI, ejemplos HTTP, scripts y localización. |
 | Integración frontend/backend | Equipo Vitalita | Todos los integrantes | Sustitución gradual del API provisional mediante contratos compatibles. |
 
-La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: el historial disponible concentra la implementación del backend en `UPC-Skylar` y registra integraciones de `Jack Tello`.
+La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: en el historial disponible, la implementación del backend y las integraciones de ramas corresponden a Jack Roque, que figura en Git como `UPC-Skylar` y `Jack Tello`.
 
 | Integrante / autor Git | Evidencia verificable | Alcance observado |
 | --- | --- | --- |
-| UPC-Skylar | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas. |
-| Jack Tello | Merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Integración de ramas de IAM, Profiles y Monitoring. |
+| Jack Roque (`UPC-Skylar` / `Jack Tello`) | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`; merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas, e integración de ramas de IAM, Profiles y Monitoring. |
 | Equipo Vitalita | Matriz de planificación, contratos y revisión del informe. | Coordinación de responsabilidades y preparación de la integración frontend. |
 
 #### 5.2.3.3. Sprint Backlog 3
@@ -2702,19 +2811,19 @@ Al término del Sprint 3, el backend local se validó con una instancia MySQL ai
 
 ![Swagger UI - overview](assets/images/sprint-03/swagger-overview.png)
 
-_Figura 44. Vista general de Vitalita API v1 en Swagger UI, con servidor local y autorización disponible._
+_Figura 53. Vista general de Vitalita API v1 en Swagger UI, con servidor local y autorización disponible._
 
 ![Swagger UI - family access and profiles](assets/images/sprint-03/swagger-family-access-profiles.png)
 
-_Figura 45. Endpoints de Family Access y Family Member Profiles documentados en Swagger._
+_Figura 54. Endpoints de Family Access y Family Member Profiles documentados en Swagger._
 
 ![Swagger UI - older adults and daily reports](assets/images/sprint-03/swagger-older-adults-daily-reports.png)
 
-_Figura 46. Endpoints de Older Adults y Daily Reports para gestionar información del adulto mayor._
+_Figura 55. Endpoints de Older Adults y Daily Reports para gestionar información del adulto mayor._
 
 ![Swagger UI - medications and vital signs](assets/images/sprint-03/swagger-medications-vital-signs.png)
 
-_Figura 47. Endpoints de Medications y Vital Signs para registrar el monitoreo clínico._
+_Figura 56. Endpoints de Medications y Vital Signs para registrar el monitoreo clínico._
 
 ![OpenAPI JSON local](assets/images/sprint-03/openapi-json-local.png)
 
@@ -2806,15 +2915,15 @@ El entorno local se mantiene como alternativa reproducible para desarrollo: inic
 
 ![Render backend deployment](assets/images/sprint-03/render-backend-deployment.png)
 
-_Figura 48. Despliegue exitoso del backend Vitalita en Render desde la rama `main`, con la URL pública del servicio._
+_Figura 57. Despliegue exitoso del backend Vitalita en Render desde la rama `main`, con la URL pública del servicio._
 
 ![Public Swagger on Render](assets/images/sprint-03/swagger-public-render.png)
 
-_Figura 49. Swagger UI de Vitalita API v1 disponible públicamente en Render._
+_Figura 58. Swagger UI de Vitalita API v1 disponible públicamente en Render._
 
 ![TiDB Cloud production overview](assets/images/sprint-03/tidb-cloud-production-overview.png)
 
-_Figura 50. Instancia `vitalita` activa en TiDB Cloud Starter, compatible con MySQL y desplegada en AWS Oregon (`us-west-2`)._
+_Figura 59. Instancia `vitalita` activa en TiDB Cloud Starter, compatible con MySQL y desplegada en AWS Oregon (`us-west-2`)._
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 

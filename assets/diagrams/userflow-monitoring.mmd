@@ -1,0 +1,26 @@
+flowchart LR
+    subgraph R["1. Adulto mayor"]
+        direction TB
+        A["Adultos mayores<br/>/profiles/older-adults"] --> L{¿El plan permite otro?<br/>Freemium: 1}
+        L -->|No| LM[Registro deshabilitado y<br/>aviso de límite del plan]
+        LM -->|Mejorar plan| PL["Planes<br/>/subscriptions/plans"]
+        L -->|Sí| N["Nuevo adulto mayor<br/>/profiles/older-adults/new"]
+        N --> V{¿Datos válidos?}
+        V -->|No| VE[Mensajes de validación] --> N
+        V -->|Sí| G{¿La API guardó?}
+        G -->|No| GE[Mensaje de error] --> N
+        G -->|Sí| SEL[Seleccionar adulto mayor]
+        LM -->|Usar el registrado| SEL
+    end
+    subgraph M["2. Monitoreo diario"]
+        direction TB
+        SUM["Resumen de salud<br/>/monitoring/summary"]
+        SUM --> VS[Diálogo de signos vitales]
+        SUM --> NT["Notas del paciente<br/>/monitoring/notes"]
+        NT --> DR[Diálogo de reporte diario]
+        VS --> OK{¿Válido y guardado?}
+        DR --> OK
+        OK -->|No| ER[Mostrar error] -->|Corregir y reintentar| SUM
+        OK -->|Sí| UP[Resumen e historial<br/>actualizados]
+    end
+    R -->|Adulto mayor seleccionado| M
