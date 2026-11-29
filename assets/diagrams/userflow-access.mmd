@@ -1,0 +1,22 @@
+flowchart TD
+    A([Abrir Vitalita]) --> B{¿Tiene cuenta?}
+    B -->|No, es cuidadora| R["Registro de cuidadora<br/>/iam/sign-up"]
+    B -->|No, es familiar| F["Registro de familiar<br/>/iam/family-sign-up"]
+    B -->|Sí| S["Inicio de sesión con rol<br/>/iam/sign-in"]
+    R --> RV{¿Datos válidos y<br/>términos aceptados?}
+    RV -->|No| RE[Mensajes de validación] --> R
+    RV -->|Sí| P{¿Se guardó el perfil?}
+    P -->|No| CP["Completar perfil<br/>/profiles/caregiver-profile"]
+    P -->|Sí| H["/home"]
+    F --> FI{¿Invitación vigente?}
+    FI -->|No| FE[Invitación vencida, revocada o inexistente] --> F
+    FI -->|Sí| H
+    S --> SV{¿Credenciales correctas?}
+    SV -->|No| SE[Correo o contraseña incorrectos] --> S
+    SV -->|Sí| RO{¿El rol coincide?}
+    RO -->|No| ROE[La cuenta no corresponde al perfil] --> S
+    RO -->|Sí| H
+    H --> T{Rol}
+    T -->|Cuidadora| CH["Resumen de salud<br/>/monitoring/summary"]
+    T -->|Familiar| FH["Panel familiar<br/>/dashboard/home"]
+    CP --> CH

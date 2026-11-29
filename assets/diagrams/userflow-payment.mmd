@@ -1,0 +1,23 @@
+flowchart LR
+    subgraph E["1. Elegir plan"]
+        direction TB
+        A["Planes<br/>/subscriptions/plans"] --> PE[Periodo mensual o anual]
+        PE --> FI{¿Sus adultos mayores<br/>caben en el plan?}
+        FI -->|No| FE[Plan no disponible] --> A
+        FI -->|Sí| C["Checkout<br/>/subscriptions/checkout/:planId"]
+        C --> S[Suscripción pendiente]
+    end
+    subgraph PG["2. Pagar con Culqi"]
+        direction TB
+        Q[Culqi Checkout:<br/>tarjeta o Yape] --> T{¿Se genera el token?}
+        T -->|No: reintentar| Q
+        T -->|Sí| API["POST /api/v1/payments"]
+        API --> R{Resultado del cobro}
+        R -->|201 aprobado| OK[Suscripción activa]
+        OK --> MS["Mi suscripción<br/>/subscriptions/my-subscription"]
+        R -->|402 rechazado| NO[Mensaje de la pasarela,<br/>pago rechazado registrado<br/>y plan vigente sin cambios]
+        NO -->|Reintentar sobre la misma<br/>suscripción pendiente| Q
+        R -->|Pasarela no disponible| U[No se registra el pago]
+        U -->|Reintentar| Q
+    end
+    E -->|Suscripción pendiente| PG
