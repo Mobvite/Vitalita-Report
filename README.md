@@ -1692,7 +1692,7 @@ Las herramientas empleadas por el equipo se organizan de acuerdo con su propósi
 #### Project Management
 
 - **Trello (SaaS/Application):** herramienta utilizada para organizar el Product Backlog, Sprint Backlog y las tareas correspondientes a cada integrante mediante un tablero Kanban.  
-  **Vitalita Board:** [https://trello.com/b/DgEMr8w7/vitalita](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+  **Vitalita Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
 - **Zoom (SaaS/Application):** plataforma utilizada para realizar reuniones virtuales de planificación, coordinación y revisión del avance del equipo.
 
@@ -2873,7 +2873,7 @@ La organización del Sprint 4 se realizó por bounded contexts y capacidades tra
 
 El Sprint Backlog 4 descompone las Technical Stories TS05, TS06, TS08, TS09 y TS10 y las User Stories que integran la Web Application en work items con estimación en horas, responsable y estado, siguiendo los estados To-do, In-Process, To-Review y Done del tablero del equipo.
 
-**Trello Board:** [https://trello.com/b/DgEMr8w7/vitalita](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+**Trello Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
 | User Story / TS | Work-Item ID | Title | Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | ---: | --- | --- |
