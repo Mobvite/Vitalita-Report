@@ -2679,6 +2679,16 @@ La colaboración se organizó por áreas funcionales para cubrir el alcance comp
 
 El equipo trabajó con una separación por bounded contexts y revisiones cruzadas entre líderes y colaboradores. La integración final se validó localmente ejecutando el frontend junto con JSON Server y recorriendo los flujos documentados en las evidencias de ejecución.
 
+La matriz de responsabilidades expresa coordinación funcional; la tabla siguiente registra evidencia de autoría en Git. Ambas vistas son complementarias y no deben confundirse.
+
+| **Team Member** | **Responsabilidad principal** | **Evidencia verificable** |
+| --- | --- | --- |
+| Paul Espinoza | Monitoring & Clinical Records; consolidación del informe | [`9025611`](https://github.com/Mobvite/Vitalita-Report/commit/9025611), [`c1211c0`](https://github.com/Mobvite/Vitalita-Report/commit/c1211c0) y [`45c22d0`](https://github.com/Mobvite/Vitalita-Report/commit/45c22d0) actualizan evidencias de Trello. |
+| Alicia Navarro | IAM & Shared Experience; Landing Page | [`d3ac3ce`](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f) incorpora contenido legal bilingüe en la versión desplegada. |
+| Jack Roque | Planning, Subscriptions & Integration; integración técnica | [`878de7e`](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) integra monitoreo y [`3e149ab`](https://github.com/Mobvite/Vitalita-Report/commit/3e149ab) corrige trazabilidad arquitectónica. |
+| Jorge Videla | Profiles & Family Access; evidencia de Sprint | [`a2eb39f`](https://github.com/Mobvite/Vitalita-Report/commit/a2eb39f) documenta las evidencias del Sprint 2. |
+| Gabriel Yanac | Assets, Dashboard & Emergency; diagramas | [`c82128e`](https://github.com/Mobvite/Vitalita-Report/commit/c82128e) y [`cf476bc`](https://github.com/Mobvite/Vitalita-Report/commit/cf476bc) corrigen diagramas generales. |
+
 ### 5.2.3. Sprint 3
 
 El Sprint 3 se enfocó en reemplazar progresivamente la API provisional por el backend real de Vitalita. El incremento se implementó con ASP.NET Core y .NET 10, aplicando DDD, bounded contexts, Entity Framework Core, MySQL, autenticación JWT, autorización por roles, localización de errores, pruebas automatizadas y documentación OpenAPI. La evidencia de desarrollo se consultó en `origin/develop` del repositorio [Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend/tree/develop).
