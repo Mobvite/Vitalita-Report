@@ -2849,8 +2849,10 @@ El Sprint 4 cierra la versión final de Vitalita para TB2. Integra la Web Applic
 | Sprint 3 Review Summary | Se implementaron en el backend real los contextos IAM, Profiles, Family Access y Monitoring (reportes diarios, signos vitales y medicamentos), con persistencia, JWT, pruebas y documentación OpenAPI, y se desplegó la API en Render con TiDB Cloud. La Web Application seguía consumiendo la API provisional. |
 | Sprint 3 Retrospective Summary | El equipo identificó que faltaba integrar la Web Application con la API real, completar los contextos pendientes y aplicar GitFlow también en el repositorio del informe, en línea con la retroalimentación de AV2. |
 | Sprint 4 Goal | Our focus is on delivering the final, integrated version of Vitalita. We believe it gives caregivers and family members a single, reliable record of daily care backed by a persistent API, with paid plans charged through a real payment gateway. This will be confirmed when a caregiver can register, manage an older adult's care, invite a family member and upgrade to a paid plan with Culqi on the deployed application. |
-| Sprint 4 Velocity | **40 Story Points** |
-| Sum of Story Points | **40 Story Points** |
+| Sprint 4 Velocity | **23 Story Points** |
+| Sum of Story Points | **23 Story Points** |
+
+_En el Sprint 4 se comprometen las Technical Stories TS05, TS06, TS08, TS09 y TS10 (23 Story Points). Las User Stories ya se contabilizaron en el Sprint 2, contra la API provisional, y aquí solo se citan por trazabilidad._
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
