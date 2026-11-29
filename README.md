@@ -2871,7 +2871,7 @@ La organización del Sprint 4 se realizó por bounded contexts y capacidades tra
 
 #### 5.2.4.3. Sprint Backlog 4
 
-El Sprint Backlog 4 descompone las Technical Stories TS05 a TS10 y las User Stories que integran la Web Application en work items con estimación en horas, responsable y estado, siguiendo los estados To-do, In-Process, To-Review y Done del tablero del equipo.
+El Sprint Backlog 4 descompone las Technical Stories TS05, TS06, TS08, TS09 y TS10 y las User Stories que integran la Web Application en work items con estimación en horas, responsable y estado, siguiendo los estados To-do, In-Process, To-Review y Done del tablero del equipo.
 
 **Trello Board:** [https://trello.com/b/DgEMr8w7/vitalita](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
