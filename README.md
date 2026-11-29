@@ -2729,12 +2729,11 @@ La organización del Sprint 3 se realizó por bounded contexts y capacidades tra
 | Documentación y Swagger | Jorge Videla | Paul Espinoza, Jack Roque | OpenAPI, ejemplos HTTP, scripts y localización. |
 | Integración frontend/backend | Equipo Vitalita | Todos los integrantes | Sustitución gradual del API provisional mediante contratos compatibles. |
 
-La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: el historial disponible concentra la implementación del backend en `UPC-Skylar` y registra integraciones de `Jack Tello`.
+La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: en el historial disponible, la implementación del backend y las integraciones de ramas corresponden a Jack Roque, que figura en Git como `UPC-Skylar` y `Jack Tello`.
 
 | Integrante / autor Git | Evidencia verificable | Alcance observado |
 | --- | --- | --- |
-| UPC-Skylar | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas. |
-| Jack Tello | Merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Integración de ramas de IAM, Profiles y Monitoring. |
+| Jack Roque (`UPC-Skylar` / `Jack Tello`) | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`; merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas, e integración de ramas de IAM, Profiles y Monitoring. |
 | Equipo Vitalita | Matriz de planificación, contratos y revisión del informe. | Coordinación de responsabilidades y preparación de la integración frontend. |
 
 #### 5.2.3.3. Sprint Backlog 3
