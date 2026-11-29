@@ -143,6 +143,7 @@ Producto: **Vitalita**
     - [5.2.1. Sprint 1](#521-sprint-1)
     - [5.2.2. Sprint 2](#522-sprint-2)
     - [5.2.3. Sprint 3](#523-sprint-3)
+    - [5.2.4. Sprint 4](#524-sprint-4)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -2830,6 +2831,70 @@ El Sprint 3 combinó liderazgo planificado por bounded context con integración 
 Evidencia de contribuidores: 
 
 ![InterviewValidation1](assets/images/others/contributors3.png)
+
+### 5.2.4. Sprint 4
+
+El Sprint 4 cierra la versión final de Vitalita para TB2. Integra la Web Application con Vitalita API en reemplazo de la API provisional, implementa los bounded contexts pendientes (Subscriptions con cobro real mediante Culqi, Monitoring restante, Planning y Asset Management), atiende las observaciones de AV2 (documentación con Scalar y GitFlow) y despliega la versión final de los tres productos.
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Detalle |
+| --- | --- |
+| Sprint | Sprint 4 |
+| Fecha de inicio | [Pendiente: fecha] |
+| Fecha de cierre | 30/11/2026 |
+| Lugar | [Pendiente: lugar] |
+| Prepared By | Navarro Chang, Alicia Avril |
+| Participantes | Alicia Navarro y Jack Roque (desarrollo); Paul Espinoza, Jorge Videla y Gabriel Yanac (revisión y exposición) |
+| Sprint 3 Review Summary | Se implementaron en el backend real los contextos IAM, Profiles, Family Access y Monitoring (reportes diarios, signos vitales y medicamentos), con persistencia, JWT, pruebas y documentación OpenAPI, y se desplegó la API en Render con TiDB Cloud. La Web Application seguía consumiendo la API provisional. |
+| Sprint 3 Retrospective Summary | El equipo identificó que faltaba integrar la Web Application con la API real, completar los contextos pendientes y aplicar GitFlow también en el repositorio del informe, en línea con la retroalimentación de AV2. |
+| Sprint 4 Goal | Our focus is on delivering the final, integrated version of Vitalita. We believe it gives caregivers and family members a single, reliable record of daily care backed by a persistent API, with paid plans charged through a real payment gateway. This will be confirmed when a caregiver can register, manage an older adult's care, invite a family member and upgrade to a paid plan with Culqi on the deployed application. |
+| Sprint 4 Velocity | **40 Story Points** |
+| Sum of Story Points | **40 Story Points** |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+La organización del Sprint 4 se realizó por bounded contexts y capacidades transversales. La matriz siguiente representa responsabilidades de planificación; la autoría efectiva se verifica por separado mediante Git.
+
+| Bounded context / aspecto | Líder | Colaboradores | Resultado esperado |
+| --- | --- | --- | --- |
+| Integración frontend/backend (IAM, Profiles, Monitoring) | Alicia Navarro | Jack Roque | Web Application conectada a Vitalita API con JWT y renovación de sesión. |
+| Subscriptions y pagos (Culqi) | Alicia Navarro | Jack Roque | Planes, suscripciones y cobro real con Culqi. |
+| Documentación de la API (Scalar) | Alicia Navarro | Jack Roque | OpenAPI nativo y Scalar en reemplazo de Swagger UI. |
+| Monitoring restante | Jack Roque | Alicia Navarro | Dosis, citas médicas, exámenes y actividades de cuidado. |
+| Planning | Jack Roque | Alicia Navarro | Recordatorios y notificaciones. |
+| Asset Management | Jack Roque | Alicia Navarro | Evidencias de exámenes, activos clínicos y reporte de emergencia. |
+| Despliegue final | Jack Roque | Alicia Navarro | Backend y frontend finales en Render, variables de entorno y datos de demostración. |
+| Informe y exposición | Alicia Navarro | Todos los integrantes | Informe, keynote y video de exposición de TB2. |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone las Technical Stories TS05 a TS10 y las User Stories que integran la Web Application en work items con estimación en horas, responsable y estado, siguiendo los estados To-do, In-Process, To-Review y Done del tablero del equipo.
+
+**Trello Board:** [https://trello.com/b/DgEMr8w7/vitalita](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+
+| User Story / TS | Work-Item ID | Title | Description | Estimation (Hours) | Assigned To | Status |
+| --- | --- | --- | --- | ---: | --- | --- |
+| US05, US06 | WI04-01 | Conexión base con la API | Cliente HTTP con token Bearer, idioma, renovación de sesión y errores ProblemDetails; sign-in contra la API. | 4 | Alicia Navarro | Done |
+| US05, US31 | WI04-02 | Registro de cuidadora y familiar | Registro de cuidadora y de familiar por código de invitación contra la API. | 3 | Alicia Navarro | Done |
+| US07, US08, US09, US35 | WI04-03 | Perfiles y adultos mayores | Carga y edición de perfiles; registro, edición y archivo de adultos mayores. | 4 | Alicia Navarro | Done |
+| US11, US32 | WI04-04 | Acceso familiar | Invitaciones generadas por la API, listado y revocación de accesos. | 3 | Alicia Navarro | Done |
+| US13, US14 | WI04-05 | Monitoreo en la Web Application | Reportes diarios, signos vitales (presión sistólica/diastólica) y medicamentos contra la API. | 4 | Alicia Navarro | Done |
+| TS09 | WI04-06 | Bounded context Subscriptions | Dominio, persistencia, migración y endpoints de planes y suscripciones con los cinco planes precargados. | 6 | Alicia Navarro | Done |
+| TS10 | WI04-07 | Cobro con Culqi | Adaptador de Culqi (anticorrupción), pasarela simulada y endpoint de pagos con monto calculado desde el plan. | 5 | Alicia Navarro | Done |
+| US28, US29 | WI04-08 | Pantallas de planes y pago | Catálogo de planes, checkout con Culqi e historial de pagos contra la API. | 4 | Alicia Navarro | In-Process |
+| — | WI04-09 | Documentación con Scalar | Reemplazo de Swagger UI por OpenAPI nativo y Scalar; limpieza de configuraciones heredadas. | 2 | Alicia Navarro | To-Review |
+| TS05, US15 | WI04-10 | Administración de medicamentos | Endpoints y pantalla de registro de dosis. | 4 | Jack Roque | In-Process |
+| TS05, US16, US17, US18 | WI04-11 | Citas y exámenes | Endpoints y pantallas de citas médicas, resultados y exámenes. | 6 | Jack Roque | In-Process |
+| TS05, US20 | WI04-12 | Actividades de cuidado | Endpoints y pantalla de terapias y actividades. | 3 | Jack Roque | To-do |
+| TS06, US19, US26 | WI04-13 | Asset Management | Evidencias de exámenes, activos clínicos y reporte de emergencia. | 6 | Jack Roque | To-do |
+| TS08, US24, US25, US34 | WI04-14 | Planning | Recordatorios y notificaciones. | 5 | Jack Roque | To-do |
+| — | WI04-15 | Despliegue final y datos de demostración | Integración develop→main, despliegue en Render, variables de entorno y datos demo. | 3 | Jack Roque, Alicia Navarro | To-do |
+| **Total** |  |  |  | **62** |  |  |
+
+_Los estados reflejan el tablero al 28/11/2026 y se actualizan al cierre del Sprint._
+
+<!-- Pendiente: captura del tablero de Trello del Sprint 4 (assets/images/sprint-04/trello-board-sprint-4.png) -->
 
 ---
 
