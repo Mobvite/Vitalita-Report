@@ -1530,6 +1530,14 @@ _Figura 12. User flow de mejora de plan y pago con Culqi._
 
 ## 4.5. Web Applications Prototyping.
 
+El diseño se prototipó primero en Figma, a partir de wireframes y mock-ups. El archivo enlazado contiene los wireframes y mock-ups del Landing Page; no incluye las pantallas de la Web Application.
+
+**Figma:** [https://www.figma.com/design/mfSbwTWIgd56pQFabKXE20/Landing-Page?node-id=0-1&p=f](https://www.figma.com/design/mfSbwTWIgd56pQFabKXE20/Landing-Page?node-id=0-1&p=f)
+
+En el caso de la Web Application, cuyo punto de partida son los wireframes y mock-ups de 4.4, el diseño se refinó después directamente en el código (Vue 3 y PrimeVue), iterando sobre los componentes reales en lugar de mantener el archivo de Figma. Por eso la versión final difiere del diseño inicial.
+
+El prototipo de alta fidelidad final es la Web Application desplegada ([https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)), integrada con Vitalita API. Cubre los recorridos de la cuidadora (registro, adultos mayores, monitoreo diario, invitación de familiares, planes y pago) y del familiar (registro con código y panel de solo lectura). Las evidencias correspondientes se presentan en el Sprint 4 (sección 5.2.4.5).
+
 ## 4.6. Domain-Driven Software Architecture
 
 En esta sección se presenta el modelado del dominio de Vitalita y la representación de su arquitectura de software aplicando C4 Model. El punto de partida es el Big Picture EventStorming del capítulo II, sobre el cual se profundiza hasta identificar bounded contexts, aggregates, commands, policies y read models.
