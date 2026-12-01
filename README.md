@@ -808,16 +808,52 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 #### Segundo segmento: Familiares del adulto mayor (n = 3)
 
-| Característica                                     | Resultado                                                |               Porcentaje |
-| -------------------------------------------------- | -------------------------------------------------------- | -----------------------: |
-| Rango de edad                                      | 24 a 43 años en los casos con datos                      |   [actualizar con Mateo] |
-| Distrito                                           | San Borja, Independencia, Surquillo                      | 100 % Lima Metropolitana |
-| Canal principal de información                     | WhatsApp                                                 |                     95 % |
-| Información dispersa entre mensajes, fotos y papel | Reportado como problema                                  |                     95 % |
-| Dificultad para acceder a documentos médicos       | Resultados de laboratorio, epicrisis, historias clínicas |                     88 % |
-| Interés en un lugar único de consulta              | Lo consideran útil                                       |                     92 % |
+| Característica                                     | Resultado                                                                                            |               Porcentaje |
+| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | -----------------------: |
+| Rango de edad                                      | 24 a 43 años                                                                                         |                        — |
+| Distrito                                           | San Borja, Independencia y Surquillo                                                                 | 100 % Lima Metropolitana |
+| Uso de WhatsApp como canal de comunicación         | Los tres entrevistados utilizan WhatsApp para mantenerse informados                                  |                    100 % |
+| Información dispersa entre mensajes, fotos y papel | Dos entrevistados reportan dificultades relacionadas con la dispersión de información                |                     67 % |
+| Dificultad para acceder a documentos médicos       | Problemas para localizar o conseguir resultados de exámenes, registros de citas e historias clínicas |                    100 % |
+| Interés en un lugar único de consulta              | Los tres entrevistados consideran útil una plataforma que centralice la información                  |                    100 % |
+| Frecuencia de seguimiento del adulto mayor         | Los tres entrevistados se mantienen informados diariamente                                           |                    100 % |
 
-**Hallazgos principales.** El familiar depende de lo que la cuidadora recuerde comunicar. El canal es WhatsApp, y la información útil queda enterrada entre conversaciones: el caso de los resultados de laboratorio que tomaron dos días en encontrarse resume el problema que Vitalita resuelve.
+**Hallazgos principales.** Los familiares necesitan mantenerse
+informados sobre el estado de salud del adulto mayor,
+especialmente en relación con la administración de medicamentos,
+los signos vitales, las citas médicas y los resultados de
+exámenes.
+
+WhatsApp constituye un canal habitual de comunicación entre
+los familiares y las cuidadoras. Sin embargo, la distribución
+de información entre conversaciones, fotografías, anotaciones
+y documentos físicos dificulta su organización y recuperación.
+Esta problemática se evidencia en el caso de una entrevistada
+que necesitó aproximadamente dos días para localizar un
+resultado de laboratorio y en el caso de Mateo, cuya familia
+presenta dificultades para encontrar documentos de citas
+anteriores.
+
+Asimismo, se identificaron dificultades para acceder a
+documentación médica emitida por establecimientos de salud,
+como historias clínicas e informes hospitalarios.
+
+Los tres entrevistados consideran beneficiosa una solución
+digital que permita centralizar y consultar la información
+del adulto mayor. También se identificó la necesidad de
+proporcionar una interfaz intuitiva, con accesos sencillos
+a los registros más relevantes, considerando los distintos
+niveles de familiaridad de los usuarios con la tecnología.
+
+Los resultados respaldan la propuesta de valor de Vitalita
+y orientan el desarrollo de funcionalidades relacionadas
+con el historial del adulto mayor, el seguimiento diario,
+la gestión de medicamentos y la consulta de información
+por parte de familiares autorizados.
+
+Los porcentajes presentados corresponden exclusivamente
+a la muestra de tres entrevistados y no representan una
+generalización estadística de la población objetivo.
 
 # 2.3. Needfinding
 
