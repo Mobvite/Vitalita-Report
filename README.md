@@ -159,6 +159,7 @@ Producto: **Vitalita**
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
     - [Conclusiones](#conclusiones-1)
     - [Recomendaciones](#recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
   - [Contexto del problema y marco normativo](#contexto-del-problema-y-marco-normativo)
   - [Experiencia de usuario y validación](#experiencia-de-usuario-y-validación)
@@ -222,6 +223,15 @@ Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despli
 ### TB2
 
 Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
+
+Como evidencia de la colaboración durante la entrega se revisaron los gráficos de **Contributors** y los **Pull Requests cerrados** de los cuatro repositorios del producto. Estas capturas permiten contrastar la participación registrada en Git con la integración de cambios mediante revisión de ramas.
+
+| Repositorio | Contributors — TB2 | Pull Requests cerrados — TB2 |
+| --- | --- | --- |
+| **Vitalita-Report** | ![Contributors TB2 del informe](assets/images/others/contributors-tb2.png) | ![Pull Requests cerrados TB2 del informe](assets/images/others/pull-requests-tb2.png) |
+| **vitalita-frontend** | ![Contributors TB2 del frontend](assets/images/others/contributors-vitalita-frontend-tb2.png) | ![Pull Requests cerrados TB2 del frontend](assets/images/others/pull-requests-vitalita-frontend-tb2.png) |
+| **vitalita-backend** | ![Contributors TB2 del backend](assets/images/others/contributors-vitalita-backend-tb2.png) | ![Pull Requests cerrados TB2 del backend](assets/images/others/pull-requests-vitalita-backend-tb2.png) |
+| **langing-page** | ![Contributors TB2 del Landing Page](assets/images/others/contributors-langing-page-tb2.png) | ![Pull Requests cerrados TB2 del Landing Page](assets/images/others/pull-requests-langing-page-tb2.png) |
 
 # Student Outcome
 
@@ -3286,6 +3296,30 @@ Las recomendaciones para el Roadmap de los productos digitales de Vitalita se or
 
 Para el equipo, se recomienda distribuir la autoría técnica mediante programación en pares y revisiones cruzadas de Pull Requests, y actualizar el tablero de gestión durante el Sprint y no solo al cerrarlo.
 
+## Video About-the-Team
+
+El video **About the team** presenta a los cinco integrantes de Mobvite y resume sus responsabilidades, aportes técnicos y aprendizajes durante el desarrollo de Vitalita. Cada participación relaciona el trabajo individual con el resultado colaborativo: planificación y coordinación, investigación con usuarios, implementación del frontend, integración de servicios, documentación y organización de los artefactos del proyecto.
+
+| Sección | Responsable | Contenido principal | Inicio | Fin |
+| --- | --- | --- | --- | --- |
+| Presentación y coordinación del trabajo | Paul Alexandro Espinoza Lopez | Organización del equipo, distribución de tareas, comunicación y seguimiento de los entregables | `00:00:00` | `00:03:13` |
+| Investigación, experiencia de usuario y Landing Page | Alicia Avril Navarro Chang | Entrevistas, análisis de usuarios, decisiones de diseño y aportes al Landing Page | `00:03:14` | `00:04:51` |
+| Implementación e integración de la Web Application | Jack Eddie Roque Tello | Desarrollo del frontend con Vue, integración de bounded contexts y servicios externos | `00:04:52` | `00:05:58` |
+| Apoyo en artefactos y consolidación del informe | Jorge Joseph Videla Ventura | Participación en la organización de artefactos y documentación del proyecto | `00:05:59` | `00:06:05` |
+| Arquitectura, documentación y cierre | Gabriel Stefano Yanac Flores | Planificación, diseño, documentación técnica y relación entre autenticación, perfiles y monitoreo | `00:06:06` | `00:07:14` |
+
+![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
+
+_Figura 60. Captura del Video About-the-Team de Mobvite._
+
+| Campo | Detalle |
+| --- | --- |
+| Título | About the team |
+| Plataforma | YouTube |
+| URL | [https://www.youtube.com/watch?v=bSnPePx1Fz0](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
+| Duración | `00:07:14` |
+| Público objetivo | Docentes, evaluadores, usuarios y visitantes interesados en conocer al equipo responsable de Vitalita |
+
 # Bibliografía
 
 ## Contexto del problema y marco normativo
@@ -3352,7 +3386,7 @@ Para el equipo, se recomienda distribuir la autoría técnica mediante programac
 | Diagrama                      | Enlace al diagrama                                                                                                                                                                |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%25E2%2580%2594-Vitalita-BC-Corregidos?node-id=0-1&t=V7E9hCmnzgNpmGT9-0) |
-| **DesignLevel EventStorming** | [DesignLevel EventStorming]()                                                                                                                                                     |
+| **DesignLevel EventStorming** | [Pendiente de incorporar la URL del tablero](#461-design-level-eventstorming)                                                                                                     |
 | **Class Diagram**             | [Class Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-class-diagram.png)                                                            |
 | **Database Diagram**          | [Database Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-database-diagram.png)                                                      |
 
@@ -3371,3 +3405,10 @@ Para el equipo, se recomienda distribuir la autoría técnica mediante programac
 | Documento OpenAPI | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
 
 _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
+
+**Anexo C. Videos de Exposiciones**
+
+| Video | Contenido | Duración | Microsoft Stream | YouTube |
+| --- | --- | --- | --- | --- |
+| **Video About-the-Product** | Problema, segmentos objetivo, propuesta de valor y recorrido por las funciones principales de Vitalita | `00:02:02` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/hL29tWQcrhQ) |
+| **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Pendiente de publicación | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
