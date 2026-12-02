@@ -3931,6 +3931,30 @@ siguiente escala de severidad:
 | 3 | Mayor | Problema que dificulta considerablemente una tarea importante. |
 | 4 | Crítico | Problema grave que requiere una corrección prioritaria. |
 
+#### Datos de la evaluación
+
+| Campo | Detalle |
+| --- | --- |
+| **Carrera** | Ingeniería de Software |
+| **Curso** | Aplicaciones Web |
+| **Sección** | 8074 |
+| **Profesores** | Docente del curso |
+| **Auditor** | Mobvite (Gabriel Yanac) |
+| **Clientes** | Participantes de la validación ([5.3.2](#532-registro-de-entrevistas)): Alvaro Salazar, Jennifer Riveros y Winnie Merino (cuidadoras) y Kiara Poma, Luis Cisneros y Matthew Okuhama (familiares de adultos mayores) |
+| **Site o App a evaluar** | Landing Page: [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/)<br>Web Application: [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com) |
+
+**Tareas a evaluar**
+
+1. Landing Page: navegación entre secciones, cambio de idioma, carrusel de planes, botones de registro e inicio de sesión, preguntas frecuentes, navegación con teclado y enlaces del footer, en escritorio y en vista móvil.
+2. Web Application, con cuentas de prueba de cuidadora y de familiar: autenticación, gestión de adultos mayores, resumen de salud, reportes diarios, historial, acceso familiar, resumen de emergencia, suscripciones y actualización de perfiles.
+3. Validación de campos obligatorios, registro de información, cancelación de formularios, filtrado de registros, cambio de idioma y navegación con teclado.
+
+**Tareas no incluidas en esta versión de la evaluación**
+
+1. Funciones del rol administrador.
+2. Pagos con tarjetas reales: Culqi opera en modo prueba.
+3. Uso directo de Vitalita API, documentada en la sección 5.2.4.6.
+
 #### Evaluación heurística del Landing Page
 
 Se evaluó la versión desplegada del Landing Page de Vitalita,
@@ -4331,17 +4355,17 @@ niveles de familiaridad con la tecnología.
 
 ## 5.4. Video About-the-Product
 
-El video **About-the-Product** presenta la versión final de Vitalita en 5:00 minutos. Inicia con el problema de la información dispersa en el cuidado de adultos mayores y expone la propuesta de valor de Vitalita, junto con el Landing Page: un registro único del cuidado diario compartido entre la cuidadora y la familia. Luego muestra el recorrido de la cuidadora en la Web Application y el recorrido del familiar que accede por invitación al seguimiento. A continuación presenta los testimonios de Winnie Merino, cuidadora, y Matthew Okuhama, familiar, ambos participantes de las entrevistas de validación descritas en el [apartado 5.3.2](#532-registro-de-entrevistas). Finalmente, presenta los planes de suscripción y termina con un cierre que resume la propuesta.
+El video **About-the-Product** presenta la versión final de Vitalita en 2:53 minutos. Inicia con el problema de la información dispersa en el cuidado de adultos mayores y expone la propuesta de valor de Vitalita, junto con el Landing Page: un registro único del cuidado diario compartido entre la cuidadora y la familia. Luego muestra el recorrido de la cuidadora en la Web Application y el recorrido del familiar que accede por invitación al seguimiento. A continuación presenta los testimonios de Winnie Merino, cuidadora, y Matthew Okuhama, familiar, ambos participantes de las entrevistas de validación descritas en el [apartado 5.3.2](#532-registro-de-entrevistas). Finalmente, presenta los planes de suscripción y termina con un cierre que resume la propuesta.
 
 | Inicio aproximado | Sección |
 | --- | --- |
 | `00:00` | Problema |
-| `00:13` | Propuesta de valor y Landing Page |
+| `00:13` | Propuesta de valor |
 | `00:24` | Recorrido de la cuidadora |
 | `01:07` | Recorrido del familiar |
 | `01:23` | Testimonios |
-| `04:37` | Planes |
-| `04:52` | Cierre |
+| `02:30` | Planes |
+| `02:45` | Cierre |
 
 ![Captura del Video About-the-Product](assets/images/others/about-the-product-tb2.jpg)
 
@@ -4353,7 +4377,7 @@ _Figura 101. Captura del Video About-the-Product: testimonio de Winnie Merino, c
 | URL | [Video About the product](https://youtu.be/d3d6P8uDLns) |
 | Plataforma | Clipcharm |
 | URL | [Video About the product](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) |
-| Duración | 5:00 min |
+| Duración | 2:53 min |
 | Participantes | Equipo Vitalita |
 
 # Conclusiones
@@ -4517,5 +4541,12 @@ _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se 
 
 | Video | Contenido | Duración | Microsoft Stream | YouTube |
 | --- | --- | --- | --- | --- |
-| **Video About-the-Product** | Problema, propuesta de valor, recorrido de la cuidadora y del familiar, testimonios de usuarios y planes de Vitalita | `00:05:00` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/d3d6P8uDLns) |
+| **Video About-the-Product** | Problema, propuesta de valor, recorrido de la cuidadora y del familiar, testimonios de usuarios y planes de Vitalita | `00:02:53` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/d3d6P8uDLns) |
 | **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Publicado | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
+
+| Entrega | Título | Enlace Stream |
+| --- | --- | --- |
+| AV1 | Exposición AV1 — Mobvite | <!-- Enlace de Microsoft Stream de la exposición AV1 --> |
+| TB1 | Exposición TB1 — Mobvite | <!-- Enlace de Microsoft Stream de la exposición TB1 --> |
+| AV2 | Exposición AV2 — Mobvite | <!-- Enlace de Microsoft Stream de la exposición AV2 --> |
+| TB2 | Exposición TB2 — Mobvite | <!-- Enlace de Microsoft Stream de la exposición TB2 --> |
