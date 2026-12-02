@@ -2891,7 +2891,7 @@ _Evidencia visual adicional 3. Respuesta `401 Unauthorized` al consultar adultos
 - `GET /api/v1/users?email=admin@vitalita.local`: respuesta `200 OK` con búsqueda pública por correo.
 - `GET /api/v1/older-adults` sin token: respuesta `401 Unauthorized` con `application/problem+json`.
 - Swagger UI y OpenAPI JSON: disponibles localmente y con los recursos agrupados por tag.
-- Los escenarios `400` por validación de rangos y `403` por ownership deben conservarse como pendientes hasta disponer de una captura o prueba reproducible específica; no se presentan como ejecutados en esta evidencia.
+- Los escenarios `400` por validación y `403` por ownership de Monitoring no forman parte de la evidencia ejecutada en este Sprint; en el Sprint 4 quedaron cubiertos por las pruebas de integración de la rama `develop` de `vitalita-backend`: [`MonitoringEndpointsTests.cs`](https://github.com/Mobvite/vitalita-backend/blob/develop/Vitalita.API.IntegrationTests/MonitoringEndpointsTests.cs) (commit `a8e5419`, 13/11/2026), con `VitalSign_OutOfRangeOrWithoutDiastolic_Returns400WithTheFieldMessage` y `FutureReportDate_AndInvalidMedicationData_Return400` para `400`, y `FamilyMember_CannotWriteRecords` y `AnotherCaregiver_IsForbidden_AndAnUnknownOlderAdultIs403Not404` para `403`; y [`MonitoringRecordsEndpointsTests.cs`](https://github.com/Mobvite/vitalita-backend/blob/develop/Vitalita.API.IntegrationTests/MonitoringRecordsEndpointsTests.cs) (commit `9ad0b35`, 02/12/2026), con `Dose_WithAMedicationOfAnotherOlderAdult_Returns400_AndAnInvalidTimeReturns400` e `InvalidEnumsAndMovingARecord_Return400And409` para `400`, y `FamilyMember_ReadsButCannotWrite_AndOthersAreForbidden` para `403`.
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
