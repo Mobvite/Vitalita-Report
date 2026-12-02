@@ -3236,55 +3236,389 @@ _Figura 82. Inicio de sesión en la versión móvil, con el selector de idioma e
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-La documentación de Vitalita API se genera con OpenAPI nativo de ASP.NET Core y se publica con Scalar en [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar). La tabla se obtuvo del documento [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json), que registra **45 rutas y 83 operaciones** organizadas en 22 tags. Las rutas siguen el formato `api/v1/<kebab-case-plural>`, requieren `Authorization: Bearer <token>` salvo el registro, el inicio de sesión, la consulta del catálogo de planes y el health check, y devuelven los errores como `application/problem+json`.
+**Repositorio:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)
 
-| Bounded context | Recurso (tag) | Endpoint | Método(s) | Descripción |
+La documentación de Vitalita API se genera con OpenAPI nativo de ASP.NET Core y se publica con Scalar en [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar). El documento [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) registra **45 rutas y 83 operaciones** organizadas en 22 tags. Las rutas siguen el formato `api/v1/<kebab-case-plural>`, el JSON usa `camelCase`, los enums viajan como texto y los errores se devuelven como `application/problem+json`. Salvo el registro, el inicio de sesión, la consulta del catálogo de planes y el health check, todas las operaciones requieren `Authorization: Bearer <token>`.
+
+##### Interacción con Scalar
+
+Las capturas se tomaron el 02/12/2026 sobre la API desplegada en Render, con la cuenta de demostración `prueba@vitalita.pe` (rol Caregiver) y su adulto mayor de muestra. Solo se ejecutaron consultas de lectura; no se crearon ni modificaron datos. En las capturas se cubrió la contraseña y se ocultó el token JWT.
+
+![Scalar overview](assets/images/sprint-04/scalar-overview.png)
+
+_Figura 83. Vista general de Vitalita API en Scalar, con el documento OpenAPI 3.1.1, el servidor de Render, el esquema Bearer y los 22 tags en la barra lateral._
+
+![Scalar sign-in](assets/images/sprint-04/scalar-sign-in.png)
+
+_Figura 84. `POST /api/v1/authentication/sign-in` ejecutado desde el cliente de Scalar: la API responde `200 OK` con el id, el correo, el rol, el estado y el token del usuario (contraseña cubierta y token oculto)._
+
+![Scalar bearer token](assets/images/sprint-04/scalar-bearer-token.png)
+
+_Figura 85. El token obtenido se coloca en el campo Bearer Token de Scalar, que lo envía en la cabecera `Authorization` de las siguientes solicitudes._
+
+![Scalar 403 example](assets/images/sprint-04/scalar-forbidden.png)
+
+_Figura 86. Ejemplo de error: `GET /api/v1/older-adults` sin filtros está reservado a administradores, por lo que la API responde `403 Forbidden` con un cuerpo `application/problem+json` y el mensaje localizado._
+
+![Scalar caregiver profile](assets/images/sprint-04/scalar-caregiver-profile.png)
+
+_Figura 87. `GET /api/v1/caregiver-profiles?userId=60002` devuelve el perfil de cuidadora del usuario autenticado, cuyo id se usa para consultar sus adultos mayores._
+
+![Scalar older adults](assets/images/sprint-04/scalar-older-adults.png)
+
+_Figura 88. `GET /api/v1/older-adults?caregiverId=30001` devuelve los adultos mayores a cargo de la cuidadora, con sus datos de salud y su contacto de emergencia._
+
+![Scalar vital signs](assets/images/sprint-04/scalar-vital-signs.png)
+
+_Figura 89. `GET /api/v1/vital-signs?olderAdultId=1` devuelve los signos vitales del adulto mayor: frecuencia cardiaca y presión arterial con su valor diastólico._
+
+![Scalar medical exams](assets/images/sprint-04/scalar-medical-exams.png)
+
+_Figura 90. `GET /api/v1/medical-exams?olderAdultId=1` devuelve los exámenes del adulto mayor con su categoría, fecha, resultado y estado._
+
+![Scalar reminders](assets/images/sprint-04/scalar-reminders.png)
+
+_Figura 91. `GET /api/v1/reminders?olderAdultId=1` (Planning) devuelve los recordatorios pendientes de medicación y de cita, ordenados por fecha._
+
+![Scalar exam evidences](assets/images/sprint-04/scalar-exam-evidences.png)
+
+_Figura 92. `GET /api/v1/exam-evidences?examId=60001` (Asset Management) devuelve la evidencia vinculada al examen y el archivo clínico que la respalda._
+
+![Scalar plans](assets/images/sprint-04/scalar-plans.png)
+
+_Figura 93. `GET /api/v1/plans` (Subscriptions) es público y devuelve el catálogo de planes con su precio, periodo de facturación y límites._
+
+##### Endpoints por bounded context
+
+La tabla se obtuvo del documento OpenAPI publicado. La columna Sintaxis de llamada muestra el verbo, la ruta y, en las consultas, el filtro principal; Parámetros distingue los de ruta (path), de consulta (query) y el cuerpo (body) con el nombre del recurso y sus campos; Response indica el código y el recurso devuelto en caso de éxito, seguido de los códigos de error documentados.
+
+
+| Bounded context | Verbo | Sintaxis de llamada | Parámetros | Response | Explicación |
+| --- | --- | --- | --- | --- | --- |
+| IAM | POST | `POST /api/v1/authentication/sign-up` | Body: `SignUpResource` (email, password, role) | `201` `UserResource`; errores 400, 409, 500 | Registra una cuenta de cuidadora o de familiar. |
+| IAM | POST | `POST /api/v1/authentication/sign-in` | Body: `SignInResource` (email, password) | `200` `AuthenticatedUserResource`; errores 400, 401 | Autentica con correo y contraseña y devuelve el usuario y su JWT. |
+| IAM | GET | `GET /api/v1/authentication/me` | — | `200` `UserResource`; errores 401 | Devuelve el usuario asociado al token. |
+| IAM | POST | `POST /api/v1/authentication/refresh` | — | `200` `AuthenticatedUserResource`; errores 401 | Emite un token nuevo a partir de uno vigente. |
+| IAM | GET | `GET /api/v1/users?email={email}` | Query: `email` | `200` `UserResource[]`; errores 400, 401, 403 | Busca un usuario por correo o lista todos los usuarios (administradores). |
+| IAM | POST | `POST /api/v1/users` | Body: `CreateUserResource` (email, password, role) | `201` `UserResource`; errores 400, 401, 403, 409, 500 | Crea un usuario (solo administradores). |
+| IAM | GET | `GET /api/v1/users/{id}` | Path: `id` | `200` `UserResource`; errores 401, 403, 404 | Devuelve un usuario. |
+| IAM | PUT | `PUT /api/v1/users/{id}` | Path: `id`; Body: `UpdateUserResource` (email, role, status, password) | `200` `UserResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza un usuario. |
+| IAM | DELETE | `DELETE /api/v1/users/{id}` | Path: `id` | `204` sin contenido; errores 401, 403, 404, 409 | Desactiva lógicamente un usuario (solo administradores). |
+| Profiles | GET | `GET /api/v1/caregiver-profiles?userId={userId}` | Query: `userId` | `200` `CaregiverProfileResource[]`; errores 400, 401, 403 | Con `userId`, devuelve el perfil de cuidadora de ese usuario; sin filtros, solo administradores. |
+| Profiles | POST | `POST /api/v1/caregiver-profiles` | Body: `SaveCaregiverProfileResource` (userId, firstName, lastName, phoneNumber, professionalTitle, bio, photoUrl, certifications) | `201` `CaregiverProfileResource`; errores 400, 401, 403, 409, 500 | Crea el perfil de cuidadora del usuario. |
+| Profiles | GET | `GET /api/v1/caregiver-profiles/{id}` | Path: `id` | `200` `CaregiverProfileResource`; errores 401, 403, 404 | Devuelve un perfil de cuidadora. |
+| Profiles | PUT | `PUT /api/v1/caregiver-profiles/{id}` | Path: `id`; Body: `SaveCaregiverProfileResource` (userId, firstName, lastName, phoneNumber, professionalTitle, bio, photoUrl, certifications) | `200` `CaregiverProfileResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza los datos del perfil de cuidadora. |
+| Profiles | GET | `GET /api/v1/family-access?invitationCode={invitationCode}` | Query: `invitationCode`, `olderAdultId`, `familyMemberId`, `status` | `200` `FamilyAccessResource[]`; errores 400, 401, 403 | Busca una invitación por código o lista los accesos familiares de un adulto mayor. |
+| Profiles | POST | `POST /api/v1/family-access` | Body: `CreateFamilyAccessResource` (olderAdultId, invitedEmail, relationship) | `201` `FamilyAccessResource`; errores 400, 401, 403, 409, 500 | Genera una invitación de acceso de solo lectura para un familiar. |
+| Profiles | GET | `GET /api/v1/family-access/{id}` | Path: `id` | `200` `FamilyAccessResource`; errores 401, 403, 404 | Devuelve un acceso familiar. |
+| Profiles | PUT | `PUT /api/v1/family-access/{id}` | Path: `id`; Body: `UpdateFamilyAccessResource` (status, familyMemberId, relationship) | `200` `FamilyAccessResource`; errores 400, 401, 403, 404, 409, 500 | Acepta, revoca o actualiza un acceso familiar. |
+| Profiles | GET | `GET /api/v1/family-member-profiles?id={id}` | Query: `id`, `userId` | `200` `FamilyMemberProfileResource[]`; errores 400, 401, 403 | Con `userId`, devuelve el perfil de familiar de ese usuario. |
+| Profiles | POST | `POST /api/v1/family-member-profiles` | Body: `SaveFamilyMemberProfileResource` (userId, firstName, lastName, phoneNumber, photoUrl) | `201` `FamilyMemberProfileResource`; errores 400, 401, 403, 409, 500 | Crea el perfil de familiar del usuario. |
+| Profiles | GET | `GET /api/v1/family-member-profiles/{id}` | Path: `id` | `200` `FamilyMemberProfileResource`; errores 401, 403, 404 | Devuelve un perfil de familiar. |
+| Profiles | PUT | `PUT /api/v1/family-member-profiles/{id}` | Path: `id`; Body: `SaveFamilyMemberProfileResource` (userId, firstName, lastName, phoneNumber, photoUrl) | `200` `FamilyMemberProfileResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza el perfil de familiar, incluida su foto. |
+| Profiles | GET | `GET /api/v1/older-adults?id={id}` | Query: `id`, `caregiverId` | `200` `OlderAdultResource[]`; errores 400, 401, 403 | Con `caregiverId` o `id`, lista los adultos mayores que el usuario puede leer. |
+| Profiles | POST | `POST /api/v1/older-adults` | Body: `SaveOlderAdultResource` (caregiverId, firstName, lastName, birthDate, documentNumber, bloodType, allergies, chronicConditions, emergencyContact, observations, status, photoUrl) | `201` `OlderAdultResource`; errores 400, 401, 403, 500 | Registra un adulto mayor a cargo de la cuidadora, dentro del límite del plan. |
+| Profiles | GET | `GET /api/v1/older-adults/{id}` | Path: `id` | `200` `OlderAdultResource`; errores 401, 403, 404 | Devuelve un adulto mayor. |
+| Profiles | PUT | `PUT /api/v1/older-adults/{id}` | Path: `id`; Body: `SaveOlderAdultResource` (caregiverId, firstName, lastName, birthDate, documentNumber, bloodType, allergies, chronicConditions, emergencyContact, observations, status, photoUrl) | `200` `OlderAdultResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza los datos de salud y el contacto de emergencia. |
+| Monitoring | GET | `GET /api/v1/care-activities?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `activityType` | `200` `CareActivityResource[]`; errores 400, 401, 403 | Lista las actividades de cuidado de un adulto mayor. |
+| Monitoring | POST | `POST /api/v1/care-activities` | Body: `SaveCareActivityResource` (olderAdultId, activityType, description, performedAt, completed) | `201` `CareActivityResource`; errores 400, 401, 403, 409, 500 | Registra una actividad de cuidado (terapia, alimentación, síntoma u otra). |
+| Monitoring | GET | `GET /api/v1/care-activities/{id}` | Path: `id` | `200` `CareActivityResource`; errores 401, 403, 404 | Devuelve una actividad de cuidado. |
+| Monitoring | PUT | `PUT /api/v1/care-activities/{id}` | Path: `id`; Body: `SaveCareActivityResource` (olderAdultId, activityType, description, performedAt, completed) | `200` `CareActivityResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza una actividad de cuidado. |
+| Monitoring | GET | `GET /api/v1/daily-reports?olderAdultId={olderAdultId}` | Query: `olderAdultId` | `200` `DailyReportResource[]`; errores 400, 401, 403 | Lista los reportes diarios de un adulto mayor. |
+| Monitoring | POST | `POST /api/v1/daily-reports` | Body: `SaveDailyReportResource` (olderAdultId, reportDate, mood, generalCondition, observations) | `201` `DailyReportResource`; errores 400, 401, 403, 500 | Registra el reporte diario con estado de ánimo, condición y observaciones. |
+| Monitoring | GET | `GET /api/v1/daily-reports/{id}` | Path: `id` | `200` `DailyReportResource`; errores 401, 403, 404 | Devuelve un reporte diario. |
+| Monitoring | PUT | `PUT /api/v1/daily-reports/{id}` | Path: `id`; Body: `SaveDailyReportResource` (olderAdultId, reportDate, mood, generalCondition, observations) | `200` `DailyReportResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza un reporte diario. |
+| Monitoring | GET | `GET /api/v1/medical-appointments?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `status` | `200` `MedicalAppointmentResource[]`; errores 400, 401, 403 | Lista las citas médicas de un adulto mayor. |
+| Monitoring | POST | `POST /api/v1/medical-appointments` | Body: `SaveMedicalAppointmentResource` (olderAdultId, specialty, scheduledAt, status, doctorName, location, result, observations) | `201` `MedicalAppointmentResource`; errores 400, 401, 403, 409, 500 | Registra una cita médica. |
+| Monitoring | GET | `GET /api/v1/medical-appointments/{id}` | Path: `id` | `200` `MedicalAppointmentResource`; errores 401, 403, 404 | Devuelve una cita médica. |
+| Monitoring | PUT | `PUT /api/v1/medical-appointments/{id}` | Path: `id`; Body: `SaveMedicalAppointmentResource` (olderAdultId, specialty, scheduledAt, status, doctorName, location, result, observations) | `200` `MedicalAppointmentResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza, completa o cancela una cita médica. |
+| Monitoring | GET | `GET /api/v1/medical-exams?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `category`, `status` | `200` `MedicalExamResource[]`; errores 400, 401, 403 | Lista los exámenes de un adulto mayor; admite filtros por categoría y estado. |
+| Monitoring | POST | `POST /api/v1/medical-exams` | Body: `SaveMedicalExamResource` (olderAdultId, examType, category, performedAt, status, resultSummary) | `201` `MedicalExamResource`; errores 400, 401, 403, 409, 500 | Registra un examen médico. |
+| Monitoring | GET | `GET /api/v1/medical-exams/{id}` | Path: `id` | `200` `MedicalExamResource`; errores 401, 403, 404 | Devuelve un examen médico. |
+| Monitoring | PUT | `PUT /api/v1/medical-exams/{id}` | Path: `id`; Body: `SaveMedicalExamResource` (olderAdultId, examType, category, performedAt, status, resultSummary) | `200` `MedicalExamResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza un examen o registra su resultado. |
+| Monitoring | GET | `GET /api/v1/medication-administrations?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `medicationId` | `200` `MedicationAdministrationResource[]`; errores 400, 401, 403 | Lista las dosis administradas u omitidas. |
+| Monitoring | POST | `POST /api/v1/medication-administrations` | Body: `SaveMedicationAdministrationResource` (medicationId, olderAdultId, scheduledTime, administeredAt, status, dosageGiven) | `201` `MedicationAdministrationResource`; errores 400, 401, 403, 409, 500 | Registra una dosis; la misma dosis dos veces devuelve 409. |
+| Monitoring | GET | `GET /api/v1/medication-administrations/{id}` | Path: `id` | `200` `MedicationAdministrationResource`; errores 401, 403, 404 | Devuelve una dosis registrada. |
+| Monitoring | PUT | `PUT /api/v1/medication-administrations/{id}` | Path: `id`; Body: `SaveMedicationAdministrationResource` (medicationId, olderAdultId, scheduledTime, administeredAt, status, dosageGiven) | `200` `MedicationAdministrationResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza el estado de una dosis. |
+| Monitoring | GET | `GET /api/v1/medications?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `active` | `200` `MedicationResource[]`; errores 400, 401, 403 | Lista los medicamentos de un adulto mayor. |
+| Monitoring | POST | `POST /api/v1/medications` | Body: `SaveMedicationResource` (olderAdultId, name, dosage, scheduleTimes, frequency, instructions, active) | `201` `MedicationResource`; errores 400, 401, 403, 500 | Registra un medicamento con su dosis y horarios. |
+| Monitoring | GET | `GET /api/v1/medications/{id}` | Path: `id` | `200` `MedicationResource`; errores 401, 403, 404 | Devuelve un medicamento. |
+| Monitoring | PUT | `PUT /api/v1/medications/{id}` | Path: `id`; Body: `SaveMedicationResource` (olderAdultId, name, dosage, scheduleTimes, frequency, instructions, active) | `200` `MedicationResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza o desactiva un medicamento. |
+| Monitoring | GET | `GET /api/v1/vital-signs?olderAdultId={olderAdultId}` | Query: `olderAdultId` | `200` `VitalSignResource[]`; errores 400, 401, 403 | Lista los signos vitales de un adulto mayor. |
+| Monitoring | POST | `POST /api/v1/vital-signs` | Body: `SaveVitalSignResource` (olderAdultId, type, value, secondaryValue, measuredAt) | `201` `VitalSignResource`; errores 400, 401, 403, 500 | Registra un signo vital validando su rango; la presión requiere el valor diastólico. |
+| Monitoring | GET | `GET /api/v1/vital-signs/{id}` | Path: `id` | `200` `VitalSignResource`; errores 401, 403, 404 | Devuelve un signo vital. |
+| Monitoring | PUT | `PUT /api/v1/vital-signs/{id}` | Path: `id`; Body: `SaveVitalSignResource` (olderAdultId, type, value, secondaryValue, measuredAt) | `200` `VitalSignResource`; errores 400, 401, 403, 404, 409, 500 | Corrige un signo vital registrado. |
+| Planning | GET | `GET /api/v1/notifications?recipientUserId={recipientUserId}` | Query: `recipientUserId`, `status` | `200` `NotificationResource[]`; errores 400, 401, 403 | Lista las notificaciones de un usuario, de la más reciente a la más antigua. |
+| Planning | POST | `POST /api/v1/notifications` | Body: `CreateNotificationResource` (recipientUserId, olderAdultId, type, title, message) | `201` `NotificationResource`; errores 400, 401, 403, 500 | Envía una notificación a un usuario. |
+| Planning | GET | `GET /api/v1/notifications/{id}` | Path: `id` | `200` `NotificationResource`; errores 401, 403, 404 | Devuelve una notificación. |
+| Planning | PUT | `PUT /api/v1/notifications/{id}` | Path: `id`; Body: `UpdateNotificationResource` (status) | `200` `NotificationResource`; errores 400, 401, 403, 404, 409, 500 | Marca una notificación como leída. |
+| Planning | GET | `GET /api/v1/reminders?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `status`, `type` | `200` `ReminderResource[]`; errores 400, 401, 403 | Lista los recordatorios de un adulto mayor ordenados por fecha. |
+| Planning | POST | `POST /api/v1/reminders` | Body: `SaveReminderResource` (olderAdultId, type, message, scheduledAt, status, relatedRecordId) | `201` `ReminderResource`; errores 400, 401, 403, 500 | Programa un recordatorio de medicación, cita o actividad. |
+| Planning | GET | `GET /api/v1/reminders/{id}` | Path: `id` | `200` `ReminderResource`; errores 401, 403, 404 | Devuelve un recordatorio. |
+| Planning | PUT | `PUT /api/v1/reminders/{id}` | Path: `id`; Body: `SaveReminderResource` (olderAdultId, type, message, scheduledAt, status, relatedRecordId) | `200` `ReminderResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza, marca como revisado o cancela un recordatorio. |
+| Asset Management | GET | `GET /api/v1/clinical-assets?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `assetType` | `200` `ClinicalAssetResource[]`; errores 400, 401, 403 | Lista los archivos clínicos de un adulto mayor. |
+| Asset Management | POST | `POST /api/v1/clinical-assets` | Body: `SaveClinicalAssetResource` (olderAdultId, fileName, storageUrl, contentType, assetType) | `201` `ClinicalAssetResource`; errores 400, 401, 403, 415, 500 | Registra un archivo clínico (imagen o PDF). |
+| Asset Management | GET | `GET /api/v1/clinical-assets/{id}` | Path: `id` | `200` `ClinicalAssetResource`; errores 401, 403, 404 | Devuelve un archivo clínico. |
+| Asset Management | PUT | `PUT /api/v1/clinical-assets/{id}` | Path: `id`; Body: `SaveClinicalAssetResource` (olderAdultId, fileName, storageUrl, contentType, assetType) | `200` `ClinicalAssetResource`; errores 400, 401, 403, 404, 409, 415, 500 | Actualiza los datos de un archivo clínico. |
+| Asset Management | GET | `GET /api/v1/emergency-reports?olderAdultId={olderAdultId}` | Query: `olderAdultId`, `status` | `200` `EmergencyReportResource[]`; errores 400, 401, 403 | Lista los reportes de emergencia de un adulto mayor. |
+| Asset Management | POST | `POST /api/v1/emergency-reports` | Body: `SaveEmergencyReportResource` (olderAdultId, status, fileUrl) | `201` `EmergencyReportResource`; errores 400, 401, 403, 500 | Registra un reporte de emergencia. |
+| Asset Management | GET | `GET /api/v1/emergency-reports/{id}` | Path: `id` | `200` `EmergencyReportResource`; errores 401, 403, 404 | Devuelve un reporte de emergencia. |
+| Asset Management | PUT | `PUT /api/v1/emergency-reports/{id}` | Path: `id`; Body: `SaveEmergencyReportResource` (olderAdultId, status, fileUrl) | `200` `EmergencyReportResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza un reporte de emergencia. |
+| Asset Management | GET | `GET /api/v1/exam-evidences?examId={examId}` | Query: `examId` | `200` `ExamEvidenceResource[]`; errores 400, 401, 403 | Con `examId`, lista las evidencias de esos exámenes. |
+| Asset Management | POST | `POST /api/v1/exam-evidences` | Body: `SaveExamEvidenceResource` (examId, assetId, description) | `201` `ExamEvidenceResource`; errores 400, 401, 403, 409, 500 | Vincula un archivo clínico a un examen como evidencia. |
+| Asset Management | GET | `GET /api/v1/exam-evidences/{id}` | Path: `id` | `200` `ExamEvidenceResource`; errores 401, 403, 404 | Devuelve una evidencia de examen. |
+| Asset Management | PUT | `PUT /api/v1/exam-evidences/{id}` | Path: `id`; Body: `SaveExamEvidenceResource` (examId, assetId, description) | `200` `ExamEvidenceResource`; errores 400, 401, 403, 404, 409, 500 | Actualiza la descripción de una evidencia. |
+| Subscriptions | GET | `GET /api/v1/payments?subscriptionId={subscriptionId}` | Query: `subscriptionId` | `200` `PaymentResource[]`; errores 400, 401, 403 | Lista los pagos de las suscripciones del usuario autenticado. |
+| Subscriptions | POST | `POST /api/v1/payments` | Body: `CreatePaymentResource` (subscriptionId, paymentMethod, token) | `201` `PaymentResource`; errores 400, 401, 402, 403, 409, 500, 502 | Cobra una suscripción pendiente con el token de tarjeta generado por Culqi; el monto se calcula desde el plan. |
+| Subscriptions | GET | `GET /api/v1/payments/{id}` | Path: `id` | `200` `PaymentResource`; errores 401, 403, 404 | Devuelve un pago del usuario. |
+| Subscriptions | GET | `GET /api/v1/plans?active={active}` | Query: `active` | `200` `PlanResource[]`; errores 400 | Lista el catálogo público de planes con precios y límites. |
+| Subscriptions | GET | `GET /api/v1/plans/{id}` | Path: `id` | `200` `PlanResource`; errores 404 | Devuelve un plan del catálogo. |
+| Subscriptions | GET | `GET /api/v1/subscriptions?userId={userId}` | Query: `userId` | `200` `SubscriptionResource[]`; errores 400, 401, 403 | Lista las suscripciones del usuario autenticado. |
+| Subscriptions | POST | `POST /api/v1/subscriptions` | Body: `CreateSubscriptionResource` (planId, userId) | `201` `SubscriptionResource`; errores 400, 401, 403, 404, 409, 500 | Crea una suscripción pendiente de pago al plan indicado. |
+| Subscriptions | GET | `GET /api/v1/subscriptions/{id}` | Path: `id` | `200` `SubscriptionResource`; errores 401, 403, 404 | Devuelve una suscripción del usuario. |
+| Subscriptions | PUT | `PUT /api/v1/subscriptions/{id}` | Path: `id`; Body: `UpdateSubscriptionResource` (status, userId, planId) | `200` `SubscriptionResource`; errores 400, 401, 403, 404, 409, 500 | Cancela una suscripción del usuario. |
+| Shared | GET | `GET /health` | — | `200` `HealthResource` | Indica si el servicio está disponible. |
+
+
+##### Ejemplos de request y response
+
+Cada bounded context se ilustra con una solicitud real ejecutada desde Scalar y su respuesta.
+
+
+**IAM — iniciar sesión**
+
+```http
+POST /api/v1/authentication/sign-in
+Content-Type: application/json
+
+{
+  "email": "prueba@vitalita.pe",
+  "password": "********"
+}
+```
+
+Response `200`:
+
+```json
+{
+  "id": 60002,
+  "email": "prueba@vitalita.pe",
+  "role": "Caregiver",
+  "status": "Active",
+  "token": "eyJhbGciOiJI…[token oculto]"
+}
+```
+
+La API valida las credenciales y devuelve el usuario con su JWT, que se envía después como `Authorization: Bearer <token>`. El token se renueva con `POST /api/v1/authentication/refresh`.
+
+**Profiles — adultos mayores de la cuidadora**
+
+```http
+GET /api/v1/older-adults?caregiverId=30001
+Authorization: Bearer <token>
+```
+
+Response `200`:
+
+```json
+[
+  {
+    "id": 1,
+    "caregiverId": 30001,
+    "firstName": "Rosa",
+    "lastName": "Demo",
+    "birthDate": "1948-03-09",
+    "documentNumber": "",
+    "bloodType": "",
+    "allergies": [],
+    "chronicConditions": [],
+    "emergencyContact": {
+      "name": "Lucía Demo",
+      "phoneNumber": "999888777",
+      "relationship": "Son"
+    },
+    "observations": "",
+    "status": "Active",
+    "photoUrl": ""
+  }
+]
+```
+
+Solo se devuelven los adultos mayores del perfil de la propia cuidadora; con otro `caregiverId` la respuesta es `403`.
+
+**Monitoring — signos vitales**
+
+```http
+GET /api/v1/vital-signs?olderAdultId=1
+Authorization: Bearer <token>
+```
+
+Response `200`:
+
+```json
+[
+  {
+    "id": 1,
+    "olderAdultId": 1,
+    "type": "HeartRate",
+    "value": 72,
+    "secondaryValue": null,
+    "unit": "bpm",
+    "measuredAt": "2026-11-27T00:49:36.763Z"
+  },
+  {
+    "id": 2,
+    "olderAdultId": 1,
+    "type": "BloodPressure",
+    "value": 130,
+    "secondaryValue": 85,
+    "unit": "mmHg",
+    "measuredAt": "2026-11-27T00:49:36.763Z"
+  }
+]
+```
+
+La unidad se deriva del tipo de signo vital y la presión arterial conserva el valor diastólico en `secondaryValue`.
+
+**Planning — recordatorios**
+
+```http
+GET /api/v1/reminders?olderAdultId=1
+Authorization: Bearer <token>
+```
+
+Response `200`:
+
+```json
+[
+  {
+    "id": 60002,
+    "olderAdultId": 1,
+    "userId": 60002,
+    "relatedRecordId": null,
+    "type": "Medication",
+    "message": "Dar Losartán 50 mg con el desayuno",
+    "scheduledAt": "2026-12-03T13:00:00Z",
+    "status": "Pending",
+    "reviewedAt": null
+  },
+  {
+    "id": 60001,
+    "olderAdultId": 1,
+    "userId": 60002,
+    "relatedRecordId": 60001,
+    "type": "Appointment",
+    "message": "Geriatría",
+    "scheduledAt": "2026-12-08T14:00:00Z",
+    "status": "Pending",
+    "reviewedAt": null
+  }
+]
+```
+
+Los recordatorios se ordenan por `scheduledAt`; `relatedRecordId` enlaza el recordatorio de cita con la cita médica correspondiente.
+
+**Asset Management — evidencias de un examen**
+
+```http
+GET /api/v1/exam-evidences?examId=60001
+Authorization: Bearer <token>
+```
+
+Response `200`:
+
+```json
+[
+  {
+    "id": 30001,
+    "examId": 60001,
+    "assetId": 30001,
+    "description": "Resultado de laboratorio – ejemplo de demostración"
+  }
+]
+```
+
+La evidencia vincula el examen con el archivo clínico (`assetId`) cargado por la cuidadora.
+
+**Subscriptions — catálogo de planes**
+
+```http
+GET /api/v1/plans
+```
+
+Response `200` (se muestran 2 de 5 elementos):
+
+```json
+[
+  {
+    "id": 1,
+    "name": "Freemium",
+    "type": "Freemium",
+    "price": 0.0,
+    "billingPeriod": "Monthly",
+    "maxOlderAdults": 1,
+    "maxFamilyMembers": 2,
+    "maxStorageMb": 100,
+    "pdfExport": false,
+    "emailReminders": false,
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Pro",
+    "type": "Pro",
+    "price": 19.9,
+    "billingPeriod": "Monthly",
+    "maxOlderAdults": 3,
+    "maxFamilyMembers": 5,
+    "maxStorageMb": 2048,
+    "pdfExport": true,
+    "emailReminders": true,
+    "active": true
+  }
+]
+```
+
+El catálogo es público y precarga los cinco planes (Freemium, Pro y Agencia en periodo mensual o anual); cada plan define su precio, su periodo de facturación y sus límites de adultos mayores, familiares y almacenamiento.
+
+**Error — consulta no autorizada**
+
+```http
+GET /api/v1/older-adults
+Authorization: Bearer <token>
+```
+
+Response `403`:
+
+```json
+{
+  "type": "https://tools.ietf.org/html/rfc9110#section-15.5.4",
+  "title": "No tienes acceso a este recurso.",
+  "status": 403,
+  "traceId": "00-f2138570d51a85754043fd8d473906ab-c84eee171e246fd9-00",
+  "message": "No tienes acceso a este recurso."
+}
+```
+
+Las listas sin filtros están reservadas a administradores; la API responde con `application/problem+json` y un mensaje en español.
+
+##### Commits de documentación del Sprint 4
+
+Commits de `Mobvite/vitalita-backend` (rama `develop`, desde el 26/11/2026) relacionados con la documentación OpenAPI y Scalar, obtenidos con `git log`.
+
+
+| Commit | Autor Git | Fecha | Mensaje | Archivos de documentación |
 | --- | --- | --- | --- | --- |
-| IAM | Authentication | `/api/v1/authentication/sign-up` | POST | Registrar una cuenta de cuidadora o de familiar. |
-| IAM | Authentication | `/api/v1/authentication/sign-in` | POST | Autenticar y devolver un JWT. |
-| IAM | Authentication | `/api/v1/authentication/me` | GET | Obtener el usuario asociado al token. |
-| IAM | Authentication | `/api/v1/authentication/refresh` | POST | Renovar el token de acceso. |
-| IAM | Users | `/api/v1/users` | GET, POST | Buscar usuarios por correo, listarlos o crear uno (Admin). |
-| IAM | Users | `/api/v1/users/{id}` | GET, PUT, DELETE | Consultar, actualizar o desactivar un usuario (Admin). |
-| Profiles | Caregiver Profiles | `/api/v1/caregiver-profiles` | GET, POST | Listar o crear perfiles de cuidadora. |
-| Profiles | Caregiver Profiles | `/api/v1/caregiver-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de cuidadora. |
-| Profiles | Family Access | `/api/v1/family-access` | GET, POST | Buscar una invitación, listar accesos o invitar a un familiar. |
-| Profiles | Family Access | `/api/v1/family-access/{id}` | GET, PUT | Consultar, aceptar, revocar o actualizar un acceso familiar. |
-| Profiles | Family Member Profiles | `/api/v1/family-member-profiles` | GET, POST | Listar o crear perfiles de familiar. |
-| Profiles | Family Member Profiles | `/api/v1/family-member-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de familiar. |
-| Profiles | Older Adults | `/api/v1/older-adults` | GET, POST | Listar o registrar adultos mayores. |
-| Profiles | Older Adults | `/api/v1/older-adults/{id}` | GET, PUT | Consultar o actualizar un adulto mayor. |
-| Monitoring | Care Activities | `/api/v1/care-activities` | GET, POST | Listar o registrar actividades de cuidado. |
-| Monitoring | Care Activities | `/api/v1/care-activities/{id}` | GET, PUT | Consultar o actualizar una actividad de cuidado. |
-| Monitoring | Daily Reports | `/api/v1/daily-reports` | GET, POST | Listar o registrar reportes diarios. |
-| Monitoring | Daily Reports | `/api/v1/daily-reports/{id}` | GET, PUT | Consultar o actualizar un reporte diario. |
-| Monitoring | Medical Appointments | `/api/v1/medical-appointments` | GET, POST | Listar o registrar citas médicas. |
-| Monitoring | Medical Appointments | `/api/v1/medical-appointments/{id}` | GET, PUT | Consultar, actualizar, completar o cancelar una cita. |
-| Monitoring | Medical Exams | `/api/v1/medical-exams` | GET, POST | Listar o registrar exámenes médicos. |
-| Monitoring | Medical Exams | `/api/v1/medical-exams/{id}` | GET, PUT | Consultar o actualizar un examen y registrar su resultado. |
-| Monitoring | Medication Administrations | `/api/v1/medication-administrations` | GET, POST | Listar o registrar dosis administradas. |
-| Monitoring | Medication Administrations | `/api/v1/medication-administrations/{id}` | GET, PUT | Consultar o actualizar una dosis administrada. |
-| Monitoring | Medications | `/api/v1/medications` | GET, POST | Listar o registrar medicamentos. |
-| Monitoring | Medications | `/api/v1/medications/{id}` | GET, PUT | Consultar, actualizar o desactivar un medicamento. |
-| Monitoring | Vital Signs | `/api/v1/vital-signs` | GET, POST | Listar o registrar signos vitales. |
-| Monitoring | Vital Signs | `/api/v1/vital-signs/{id}` | GET, PUT | Consultar o corregir un signo vital. |
-| Planning | Notifications | `/api/v1/notifications` | GET, POST | Listar o enviar notificaciones. |
-| Planning | Notifications | `/api/v1/notifications/{id}` | GET, PUT | Consultar una notificación o marcarla como leída. |
-| Planning | Reminders | `/api/v1/reminders` | GET, POST | Listar o crear recordatorios. |
-| Planning | Reminders | `/api/v1/reminders/{id}` | GET, PUT | Consultar, actualizar, revisar o cancelar un recordatorio. |
-| Asset Management | Clinical Assets | `/api/v1/clinical-assets` | GET, POST | Listar o registrar activos clínicos. |
-| Asset Management | Clinical Assets | `/api/v1/clinical-assets/{id}` | GET, PUT | Consultar o actualizar un activo clínico. |
-| Asset Management | Emergency Reports | `/api/v1/emergency-reports` | GET, POST | Listar o registrar reportes de emergencia. |
-| Asset Management | Emergency Reports | `/api/v1/emergency-reports/{id}` | GET, PUT | Consultar o actualizar un reporte de emergencia. |
-| Asset Management | Exam Evidences | `/api/v1/exam-evidences` | GET, POST | Listar evidencias o vincular un archivo a un examen. |
-| Asset Management | Exam Evidences | `/api/v1/exam-evidences/{id}` | GET, PUT | Consultar o actualizar una evidencia de examen. |
-| Subscriptions | Payments | `/api/v1/payments` | GET, POST | Listar mis pagos o pagar una suscripción con Culqi. |
-| Subscriptions | Payments | `/api/v1/payments/{id}` | GET | Consultar un pago. |
-| Subscriptions | Plans | `/api/v1/plans` | GET | Listar el catálogo de planes. |
-| Subscriptions | Plans | `/api/v1/plans/{id}` | GET | Consultar un plan. |
-| Subscriptions | Subscriptions | `/api/v1/subscriptions` | GET, POST | Listar mis suscripciones o suscribirse a un plan. |
-| Subscriptions | Subscriptions | `/api/v1/subscriptions/{id}` | GET, PUT | Consultar o cancelar una suscripción. |
-| Shared | Health | `/health` | GET | Verificar la disponibilidad del servicio. |
+| [823cfa5](https://github.com/Mobvite/vitalita-backend/commit/823cfa5) | `Alice-keys` | 27/11/2026 | `docs(subscriptions): document endpoints and culqi secret key` | README.md, endpoints.md |
+| [53e273e](https://github.com/Mobvite/vitalita-backend/commit/53e273e) | `Alice-keys` | 28/11/2026 | `refactor(shared): replace swagger ui with scalar api reference` | Program.cs, Vitalita.API.http |
+| [822cd1c](https://github.com/Mobvite/vitalita-backend/commit/822cd1c) | `Alice-keys` | 28/11/2026 | `test(shared): cover openapi document, security and scalar` | HealthAndDocsTests.cs (pruebas del documento OpenAPI y de Scalar) |
+| [7e2874b](https://github.com/Mobvite/vitalita-backend/commit/7e2874b) | `Alice-keys` | 28/11/2026 | `docs(shared): point api documentation links to scalar` | CONTRIBUTING.md, README.md, architecture.md, endpoints.md |
+| [7cc3d22](https://github.com/Mobvite/vitalita-backend/commit/7cc3d22) | `Alice-keys` | 28/11/2026 | `fix(shared): stop documenting request bodies with the cancellation token comment` | Program.cs |
+| [7b31608](https://github.com/Mobvite/vitalita-backend/commit/7b31608) | `Alice-keys` | 28/11/2026 | `docs(shared): clean up the http request file and add subscriptions` | Vitalita.API.http |
+| [bc9e7bc](https://github.com/Mobvite/vitalita-backend/commit/bc9e7bc) | `UPC-Skylar` | 02/12/2026 | `docs(shared): use title case for the new openapi tags` | Tags `[Tags]` de 7 controladores (Monitoring y Asset Management) |
+
+
+Además, los commits que incorporaron nuevos bounded contexts documentaron sus endpoints en OpenAPI y en `Vitalita.API.http`: [dae5528](https://github.com/Mobvite/vitalita-backend/commit/dae5528) (Subscriptions), [9ad0b35](https://github.com/Mobvite/vitalita-backend/commit/9ad0b35) (Monitoring), [ba9bfb5](https://github.com/Mobvite/vitalita-backend/commit/ba9bfb5) (Planning) y [5a521ea](https://github.com/Mobvite/vitalita-backend/commit/5a521ea) (Asset Management).
 
 En el Sprint 4 se incorporaron los recursos de Subscriptions (Plans, Subscriptions y Payments), los recursos restantes de Monitoring (Medication Administrations, Medical Appointments, Medical Exams y Care Activities), Planning (Reminders y Notifications) y Asset Management (Clinical Assets, Exam Evidences y Emergency Reports).
 
@@ -3949,7 +4283,7 @@ El video **About-the-Product** presenta la versión final de Vitalita en 5:00 mi
 
 ![Captura del Video About-the-Product](assets/images/others/about-the-product-tb2.jpg)
 
-_Figura 83. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
+_Figura 94. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
 
 | Campo | Estado |
 | --- | --- |
@@ -4022,7 +4356,7 @@ El video **About the team** presenta a los cinco integrantes de Mobvite y resume
 
 ![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
 
-_Figura 84. Captura del Video About-the-Team de Mobvite._
+_Figura 95. Captura del Video About-the-Team de Mobvite._
 
 | Campo | Detalle |
 | --- | --- |
