@@ -22,13 +22,13 @@ Producto: **Vitalita**
 
 **Integrantes**
 
-|   Código   |         Apellidos y Nombres          |
-| :--------: | :----------------------------------: |
+| Código | Apellidos y Nombres |
+| :---: | :---: |
 | U20241E321 | Espinoza Lopez, Paul Alexandro Angel |
-| U20231D637 |     Navarro Chang, Alicia Avril      |
-| U20221C448 |       Roque Tello, Jack Eddie        |
-| U202220648 |     Videla Ventura, Jorge Joseph     |
-| U20241D945 |    Yanac Flores, Gabriel Stefano     |
+| U20231D637 | Navarro Chang, Alicia Avril |
+| U20221C448 | Roque Tello, Jack Eddie |
+| U202220648 | Videla Ventura, Jorge Joseph |
+| U20241D945 | Yanac Flores, Gabriel Stefano |
 
 **Octubre 2026**
 
@@ -36,18 +36,22 @@ Producto: **Vitalita**
 
 # Registro de Versiones del Informe
 
-| Versión | Fecha      | Autor                         | Descripción de modificación                                                                                               |
-| ------- | ---------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| v0.1.0  | 2026-09-01 | Espinoza Lopez, Paul          | Estructura inicial del documento.                                                                                         |
-| v0.2.0  | 2026-09-10 | Todos                         | Capítulos I a IV y Sprint 1 para AV1.                                                                                     |
-| v1.0.0  | 2026-09-18 | Todos                         | Entrega AV1.                                                                                                              |
-| v1.1.0  | 2026-09-28 | Navarro Chang, Alicia Avril   | Corrección de la carátula, potencial demográfico de los segmentos y precios del benchmark según retroalimentación de AV1. |
-| v1.2.0  | 2026-09-29 | Roque Tello, Jack Eddie       | Sprint 2, Separación de Technical Stories y nuevas User Stories.                                                          |
-| v1.3.0  | 2026-09-30 | Gabriel Stefano, Yanac Flores | Diagramas generales de clases y de base de datos; actualización de proveedores externos.                                  |
-| v1.4.0  | 2026-10-02 | Videla Ventura, Jorge Joseph  | división de historias de 8 SP, conclusiones, bibliografía y anexos.                                                       |
-| v1.5.0  | 2026-10-04 | Todos                         | Desarrollo frontend de Vitalita                                                                                           |
-| v2.0.0  | 2026-10-05 | Todos                         | Entrega TB1.                                                                                                              |
-| v2.1.0  | 2026-11-13 | Todos                         | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI.                  |
+| Versión | Fecha | Autor | Descripción de modificación |
+| --- | --- | --- | --- |
+| v0.1.0 | 2026-09-01 | Espinoza Lopez, Paul | Estructura inicial del documento. |
+| v0.2.0 | 2026-09-10 | Todos | Capítulos I a IV y Sprint 1 para AV1. |
+| v1.0.0 | 2026-09-18 | Todos | Entrega AV1. |
+| v1.1.0 | 2026-09-28 | Navarro Chang, Alicia Avril | Corrección de la carátula, potencial demográfico de los segmentos y precios del benchmark según retroalimentación de AV1. |
+| v1.2.0 | 2026-09-29 | Roque Tello, Jack Eddie | Sprint 2, Separación de Technical Stories y nuevas User Stories. |
+| v1.3.0 | 2026-09-30 | Gabriel Stefano, Yanac Flores | Diagramas generales de clases y de base de datos; actualización de proveedores externos. |
+| v1.4.0 | 2026-10-02 | Videla Ventura, Jorge Joseph | división de historias de 8 SP, conclusiones, bibliografía y anexos. |
+| v1.5.0 | 2026-10-04 | Todos | Desarrollo frontend de Vitalita |
+| v2.0.0 | 2026-10-05 | Todos | Entrega TB1. |
+| v2.1.0 | 2026-11-13 | Todos | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI. |
+| v3.0.0 | 2026-11-13 | Todos | Entrega AV2. |
+| v3.1.0 | 2026-11-26 | Navarro Chang, Alicia Avril | Conclusiones, recomendaciones y bibliografía en APA; numeración de figuras, tabla de contenido y corrección de encabezados; adopción de GitFlow (develop y pull requests) en el repositorio del informe. |
+| v3.2.0 | 2026-11-30 | Todos | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management. |
+| v4.0.0 | 2026-12-02 | Todos | Entrega TB2. |
 
 ---
 
@@ -55,7 +59,7 @@ Producto: **Vitalita**
 
 **Repositorio del informe:** [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)
 
-El informe se elabora como Docs-as-Code en Markdown sobre la rama `main`, aplicando Conventional Commits. Cada integrante asume las secciones asignadas en la reunión de planificación y registra sus aportes mediante commits propios, lo que permite contrastar la participación con el Registro de Versiones.
+El informe se elabora como Docs-as-Code en Markdown y aplica Conventional Commits. Hasta AV2 los aportes se integraban directamente en la rama `main`. A partir de TB2, atendiendo la retroalimentación de AV2, el repositorio sigue GitFlow: la rama `develop` concentra el trabajo en curso, cada cambio se desarrolla en una rama `docs/*`, `fix/*` o `chore/*` creada desde `develop` y se integra mediante un pull request, y la versión entregada se publica en `main` al cerrar la entrega. Así cada aporte queda asociado a su autor, a su rama y a su revisión.
 
 ### AV1
 
@@ -67,7 +71,7 @@ _Figura 1. Contributors del repositorio del informe durante AV1._
 
 ### TB1
 
-Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. [Describir la distribución real de secciones.]
+Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. Alicia Navarro incorporó las correcciones de AV1 en la carátula, el potencial demográfico de los segmentos y los precios del benchmark. Jack Roque documentó el Sprint 2, separó las Technical Stories e incorporó las nuevas User Stories. Gabriel Yanac elaboró los diagramas generales de clases y de base de datos y actualizó los proveedores externos. Jorge Videla dividió las historias de 8 Story Points y consolidó las conclusiones, la bibliografía y los anexos. La sección de desarrollo del frontend fue elaborada por todo el equipo.
 
 ![Contributors TB1](assets/images/others/contributors-tb1.png)
 
@@ -76,6 +80,158 @@ _Figura 2. Contributors del repositorio del informe durante TB1._
 ![Commits TB1](assets/images/others/commits-report-tb1.png)
 
 _Figura 3. Actividad de commits del repositorio del informe durante TB1._
+
+### AV2
+
+Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despliegue público en Render, la persistencia en TiDB Cloud y la documentación de los endpoints con OpenAPI.
+
+### TB2
+
+Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
+
+Como evidencia de la colaboración durante la entrega se revisaron los gráficos de **Contributors** y los **Pull Requests cerrados** de los cuatro repositorios del producto. Estas capturas permiten contrastar la participación registrada en Git con la integración de cambios mediante revisión de ramas.
+
+| Repositorio | Contributors — TB2 | Pull Requests cerrados — TB2 |
+| --- | --- | --- |
+| **Vitalita-Report** | ![Contributors TB2 del informe](assets/images/others/contributors-tb2.png) | ![Pull Requests cerrados TB2 del informe](assets/images/others/pull-requests-tb2.png) |
+| **vitalita-frontend** | ![Contributors TB2 del frontend](assets/images/others/contributors-vitalita-frontend-tb2.png) | ![Pull Requests cerrados TB2 del frontend](assets/images/others/pull-requests-vitalita-frontend-tb2.png) |
+| **vitalita-backend** | ![Contributors TB2 del backend](assets/images/others/contributors-vitalita-backend-tb2.png) | ![Pull Requests cerrados TB2 del backend](assets/images/others/pull-requests-vitalita-backend-tb2.png) |
+| **langing-page** | ![Contributors TB2 del Landing Page](assets/images/others/contributors-langing-page-tb2.png) | ![Pull Requests cerrados TB2 del Landing Page](assets/images/others/pull-requests-langing-page-tb2.png) |
+
+# Tabla de contenido
+
+- [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
+- [Project Report Collaboration Insights](#project-report-collaboration-insights)
+  - [AV1](#av1)
+  - [TB1](#tb1)
+  - [AV2](#av2)
+  - [TB2](#tb2)
+- [Student Outcome](#student-outcome)
+- [Capítulo I: Introducción](#capítulo-i-introducción)
+  - [1.1. Startup Profile](#11-startup-profile)
+    - [1.1.1. Descripción de la startup.](#111-descripción-de-la-startup)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+  - [1.2. Solution Profile](#12-solution-profile)
+    - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
+  - [1.2.2. Lean UX Process](#122-lean-ux-process)
+    - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
+    - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
+    - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
+    - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
+  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
+    - [Primer segmento objetivo: Enfermeras o cuidadores de adulto mayor](#primer-segmento-objetivo-enfermeras-o-cuidadores-de-adulto-mayor)
+    - [Segundo segmento objetivo: Familiares del adulto mayor](#segundo-segmento-objetivo-familiares-del-adulto-mayor)
+- [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
+  - [2.1. Competidores](#21-competidores)
+    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
+  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+    - [Segmento 1°: Enfermeras y Cuidadoras de adultos mayores](#segmento-1-enfermeras-y-cuidadoras-de-adultos-mayores)
+      - [Perfil y background](#perfil-y-background)
+      - [Rutina y tareas](#rutina-y-tareas)
+      - [Registro de información](#registro-de-información)
+      - [Comunicación con la familia](#comunicación-con-la-familia)
+      - [Emergencias](#emergencias)
+      - [Tecnología y canales](#tecnología-y-canales)
+      - [Objetivos, frustraciones y pago](#objetivos-frustraciones-y-pago)
+      - [Cierre](#cierre)
+    - [Segmento 2°: Familiares del adulto mayor](#segmento-2-familiares-del-adulto-mayor)
+      - [Necesidades durante el día](#necesidades-durante-el-día)
+      - [Seguimiento](#seguimiento)
+      - [Citas y exámenes](#citas-y-exámenes)
+      - [Información por parte de la enfermera](#información-por-parte-de-la-enfermera)
+      - [Disponibilidad de información](#disponibilidad-de-información)
+      - [Cierre e invitación](#cierre-e-invitación)
+      - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
+    - [Primer Segmento Objetivo: Enfermeras o Cuidadores de adulto mayor](#primer-segmento-objetivo-enfermeras-o-cuidadores-de-adulto-mayor-1)
+      - [Entrevista 1](#entrevista-1)
+      - [Entrevista 2](#entrevista-2)
+      - [Entrevista 3](#entrevista-3)
+    - [Segundo Segmento Objetivo: Familiares del adulto mayor](#segundo-segmento-objetivo-familiares-del-adulto-mayor-1)
+      - [Entrevista 1](#entrevista-1-1)
+      - [Entrevista 2](#entrevista-2-1)
+      - [Entrevista 3](#entrevista-3-1)
+      - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+  - [2.3. Needfinding](#23-needfinding)
+    - [2.3.1. User Personas](#231-user-personas)
+    - [2.3.2. User Task Matrix](#232-user-task-matrix)
+    - [2.3.3. User Journey Mapping.](#233-user-journey-mapping)
+    - [2.3.4. Empathy Mapping.](#234-empathy-mapping)
+    - [Primer segmento objetivo:](#primer-segmento-objetivo)
+    - [Segundo segmento objetivo:](#segundo-segmento-objetivo)
+  - [2.4. Big Picture EventStorming.](#24-big-picture-eventstorming)
+  - [2.5. Ubiquitous Language.](#25-ubiquitous-language)
+- [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
+  - [3.1. User Stories](#31-user-stories)
+    - [Epics](#epics)
+    - [User Stories](#user-stories)
+    - [Technical Stories](#technical-stories)
+  - [3.2. Impact Mapping](#32-impact-mapping)
+  - [3.3. Product Backlog](#33-product-backlog)
+- [Capítulo IV: Product Design](#capítulo-iv-product-design)
+  - [4.1. Style Guidelines.](#41-style-guidelines)
+    - [4.1.1. General Style Guidelines.](#411-general-style-guidelines)
+    - [4.1.2. Web Style Guidelines.](#412-web-style-guidelines)
+  - [4.2. Information Architecture.](#42-information-architecture)
+    - [4.2.1. Organization Systems.](#421-organization-systems)
+    - [4.2.2. Labeling Systems.](#422-labeling-systems)
+    - [4.2.3. SEO Tags and Meta Tags.](#423-seo-tags-and-meta-tags)
+    - [4.2.4. Searching Systems.](#424-searching-systems)
+    - [4.2.5. Navigation Systems.](#425-navigation-systems)
+  - [4.3 Landing Page UI Design](#43-landing-page-ui-design)
+    - [4.3.1 Landing Page Wireframe](#431-landing-page-wireframe)
+    - [4.3.2 Landing Page Mock-up](#432-landing-page-mock-up)
+  - [4.4. Web Applications UX/UI Design.](#44-web-applications-uxui-design)
+    - [4.4.1. Web Applications Wireframes.](#441-web-applications-wireframes)
+    - [4.4.2. Web Applications Wireflow Diagrams.](#442-web-applications-wireflow-diagrams)
+    - [4.4.3. Web Applications Mock-ups.](#443-web-applications-mock-ups)
+    - [4.4.4. Web Applications User Flow Diagrams.](#444-web-applications-user-flow-diagrams)
+  - [4.5. Web Applications Prototyping.](#45-web-applications-prototyping)
+  - [4.6. Domain-Driven Software Architecture](#46-domain-driven-software-architecture)
+    - [4.6.1. Design-Level EventStorming](#461-design-level-eventstorming)
+    - [4.6.2. Software Architecture Context Diagram](#462-software-architecture-context-diagram)
+    - [4.6.3. Software Architecture Container Diagrams](#463-software-architecture-container-diagrams)
+    - [4.6.4. Software Architecture Components Diagrams](#464-software-architecture-components-diagrams)
+  - [4.7. Software Object-Oriented Design](#47-software-object-oriented-design)
+    - [4.7.1. Class Diagrams](#471-class-diagrams)
+  - [4.8. Database Design](#48-database-design)
+    - [4.8.1. Database Diagrams](#481-database-diagrams)
+- [Capítulo V: Product Implementation, Validation & Deployment](#capítulo-v-product-implementation-validation--deployment)
+  - [5.1. Software Configuration Management](#51-software-configuration-management)
+    - [5.1.1. Software Development Environment Configuration](#511-software-development-environment-configuration)
+    - [5.1.2. Source Code Management](#512-source-code-management)
+    - [5.1.3. Source Code Style Guide & Conventions](#513-source-code-style-guide--conventions)
+    - [5.1.4. Software Deployment Configuration](#514-software-deployment-configuration)
+  - [5.2. Landing Page, Services & Applications Implementation](#52-landing-page-services--applications-implementation)
+    - [5.2.1. Sprint 1](#521-sprint-1)
+    - [5.2.2. Sprint 2](#522-sprint-2)
+    - [5.2.3. Sprint 3](#523-sprint-3)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+  - [5.3. Validation Interviews](#53-validation-interviews)
+    - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
+    - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
+    - [Entrevista N.º1](#entrevista-nº1)
+    - [Entrevista N.º2](#entrevista-nº2)
+    - [Entrevista N.º3](#entrevista-nº3)
+    - [Entrevista N.º4](#entrevista-nº4)
+    - [Entrevista N.º5](#entrevista-nº5)
+    - [Entrevista N.º6](#entrevista-nº6)
+    - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+  - [5.4. Video About-the-Product](#54-video-about-the-product)
+- [Conclusiones](#conclusiones)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+    - [Conclusiones](#conclusiones-1)
+    - [Recomendaciones](#recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
+- [Bibliografía](#bibliografía)
+  - [Contexto del problema y marco normativo](#contexto-del-problema-y-marco-normativo)
+  - [Experiencia de usuario y validación](#experiencia-de-usuario-y-validación)
+  - [Arquitectura de software](#arquitectura-de-software)
+  - [Desarrollo del Landing Page y la Web Application](#desarrollo-del-landing-page-y-la-web-application)
+  - [Desarrollo del RESTful API](#desarrollo-del-restful-api)
+  - [Gestión del proyecto, código fuente y despliegue](#gestión-del-proyecto-código-fuente-y-despliegue)
+- [Anexos](#anexos)
 
 # Student Outcome
 
@@ -87,8 +243,9 @@ En el siguiente cuadro se describen las acciones realizadas y las conclusiones a
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | --- | --- | --- |
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Preparó y condujo la reunión de Sprint Planning 1, en la que el equipo acordó el Sprint Goal y la velocidad del Sprint. Lideró las secciones de beneficios y segmentos del Landing Page y condujo entrevistas a ambos segmentos objetivo, compartiendo los resultados con el equipo para apoyar la construcción de los artefactos de análisis de usuarios.<br>**TB1:** Lideró el área **Monitoring & Clinical Records** durante el Sprint 2, coordinando la definición y validación de reportes diarios, signos vitales, medicación, citas, exámenes y actividades de cuidado. Participó además en revisiones cruzadas para validar la integración con los demás módulos.<br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Lideró la estructura base, navegación e integración del Landing Page, consolidando en una sola versión los aportes desarrollados por los demás integrantes. Condujo la entrevista a una enfermera con más de veinte años de experiencia, cuyo hallazgo sobre el Kardex aportó información relevante para orientar la propuesta del producto.<br>**TB1:** Lideró el área **IAM & Shared Experience**, coordinando el acceso por roles, registro de usuarios, internacionalización, navegación compartida y contenido legal. Supervisó que los elementos compartidos mantuvieran una experiencia coherente entre los diferentes módulos. Condujo además la revisión del Landing Page frente a la retroalimentación recibida, identificando contenido sin completar que había sido publicado en el sitio, y lideró la integración de las correcciones, validando cada publicación sobre el entorno desplegado antes de darla por concluida.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Lideró la sección About & Team del Landing Page. Propuso el modelado de bounded contexts y los diagramas C4, coordinándolos con los diagramas de clases para mantener consistencia entre el modelo de dominio y la arquitectura. También condujo una entrevista correspondiente al segundo segmento objetivo.<br>**TB1:** Lideró el área **Planning, Subscriptions & Integration**, coordinando calendario, recordatorios, notificaciones, suscripciones e integración transversal de la aplicación. Asumió además la mayor parte de la implementación de la Web Application, desarrollando los bounded contexts de autenticación, perfiles, monitoreo, recursos, dashboard, planificación y suscripciones, y condujo la integración entre ellos mediante revisiones cruzadas con los líderes de cada área. Lideró también el despliegue de la solución, publicando la Web Application y la API provisional en el entorno de operación. Participó en la reorganización del Product Backlog y en la separación de Technical Stories.<br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Participó en la elaboración e integración del Big Picture EventStorming, Ubiquitous Language y artefactos correspondientes al segundo segmento objetivo.<br>**TB1:** Lideró el área **Profiles & Family Access**, coordinando la definición de perfiles de adultos mayores y cuidadoras, invitaciones y control de acceso de familiares autorizados. Participó además en la revisión y división de User Stories de mayor tamaño.<br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Lideró la sección de planes y precios del Landing Page, incluyendo los métodos de pago y el carrusel de planes. Desarrolló y coordinó artefactos como User Stories, Impact Mapping, Product Backlog, Class Diagrams y Database Diagrams, manteniendo coherencia con la arquitectura definida por el equipo.<br>**TB1:** Lideró el área **Assets, Dashboard & Emergency**, coordinando evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia. Elaboró además los diagramas generales simplificados de clases y base de datos e incorporó las correcciones relacionadas con los proveedores externos de la arquitectura. | **AV1:** El liderazgo fue distribuido entre las diferentes áreas del Landing Page y los artefactos del informe, permitiendo que los integrantes asumieran responsabilidades principales de acuerdo con las necesidades del producto y colaboraran de manera cruzada en las demás actividades.<br><br>La integración de los aportes de desarrollo, análisis de usuarios y arquitectura en un único incremento evidenció la capacidad del equipo para combinar responsabilidades individuales en un resultado común.<br><br>**TB1:** Durante el Sprint 2 se estableció un líder para cada una de las cinco áreas funcionales principales, mientras que los demás integrantes participaron como colaboradores y revisores cruzados.<br><br>Esta distribución permitió integrar en una misma aplicación los módulos de autenticación, perfiles, seguimiento clínico, recursos, dashboard, planificación y suscripciones, manteniendo responsabilidades claras y un objetivo común. |
-| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Mantuvo el Registro de Versiones del informe, permitiendo al equipo contrastar los avances realizados con la planificación acordada. Participó en la organización del Sprint Planning 1 y en la definición del Sprint Goal, Story Points y tareas necesarias para completar el Landing Page.<br>**TB1:** Participó en la planificación y validación del Sprint 2 y colaboró con las demás áreas funcionales además de su responsabilidad principal en Monitoring & Clinical Records. Validó que los registros clínicos pudieran integrarse con perfiles, dashboard y planificación del cuidado.<br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Preparó la estructura compartida del Landing Page, incluyendo navegación, estilos base, comportamiento responsive y elementos interactivos, proporcionando una base común sobre la cual los demás integrantes incorporaron sus respectivas secciones. También colaboró en la integración final antes del despliegue.<br>**TB1:** Incorporó correcciones derivadas de la retroalimentación de AV1, incluyendo ajustes en la carátula, potencial demográfico de los segmentos y precios del benchmark. También colaboró con las demás áreas para mantener consistencia en navegación, acceso por roles, internacionalización y elementos compartidos. En el Landing Page integró los call-to-action con la Web Application desplegada, de modo que cada segmento objetivo accede a la vista que le corresponde; completó la cobertura de internacionalización y estableció el inglés como idioma por defecto; corrigió la navegación del footer y los accesos a contacto, redes sociales y documentos legales; alineó los planes publicados con los definidos en la aplicación; completó el contenido de la sección de preguntas frecuentes; e incorporó una galería con capturas reales del producto. Documentó además en el informe la evidencia de Sprint Backlog, desarrollo, ejecución y despliegue correspondiente al Landing Page.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Participó en la documentación del Sprint Planning, la matriz de Aspect Leaders and Collaborators y el Sprint Backlog, contribuyendo a hacer explícita la distribución de responsabilidades y el seguimiento de las tareas. Coordinó además sus artefactos de arquitectura con los modelos elaborados por otros integrantes.<br>**TB1:** Organizó la documentación correspondiente al Sprint 2 y participó en la separación de Technical Stories y en la incorporación de nuevas User Stories. Implementó la mayor parte de las User Stories comprometidas en el Sprint, integrando los aportes definidos por cada líder de área en una aplicación funcional. Configuró el despliegue de la Web Application y de la API provisional en Render, incluyendo las variables de entorno que permiten que la aplicación opere en producción sin depender de la ejecución local, con lo que el equipo dejó de requerir un entorno propio para demostrar la solución. Coordinó además la integración transversal entre planificación, notificaciones y suscripciones.<br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Integró artefactos de EventStorming, Ubiquitous Language y análisis del segundo segmento en el repositorio colaborativo. También realizó ajustes en imágenes y rutas de los artefactos.<br>**TB1:** Participó en la revisión y división de historias estimadas inicialmente con un tamaño elevado, contribuyendo a mantener tareas más manejables y trazables. También colaboró en la consolidación de conclusiones, bibliografía, anexos y evidencias del Sprint 2.<br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Mantuvo la trazabilidad entre User Stories, Impact Mapping y Product Backlog, y coordinó los diagramas de clases y base de datos con la arquitectura definida en los bounded contexts. Sus aportes fueron integrados progresivamente al repositorio compartido mediante commits independientes.<br>**TB1:** Incorporó las correcciones solicitadas mediante la elaboración de vistas generales simplificadas de clases y base de datos, manteniendo los diagramas detallados por bounded context. También colaboró en la actualización de proveedores externos y en la integración del área Assets, Dashboard & Emergency. | **AV1:** El equipo definió un Sprint Goal común, organizó las actividades mediante una matriz de responsables y un Sprint Backlog registrado en Trello, y completó las cuatro User Stories comprometidas, correspondientes a **10 de 10 Story Points**.<br><br>El uso de reuniones virtuales, repositorios compartidos y revisión cruzada permitió que los integrantes trabajaran sobre responsabilidades distintas manteniendo comunicación y trazabilidad sobre un mismo incremento del producto.<br><br>**TB1:** El Sprint 2 tuvo como objetivo implementar la primera versión integrada de la Web Application para cuidadoras y familiares. El equipo comprometió **32 User Stories equivalentes a 113 Story Points y completó los 113 Story Points planificados**.<br><br>La separación del trabajo por áreas funcionales y bounded contexts, acompañada de revisiones cruzadas, permitió integrar los aportes de los cinco integrantes y validar localmente los principales flujos de la aplicación utilizando el frontend junto con JSON Server.<br><br>Como oportunidad de mejora, se identificó la necesidad de registrar desde el inicio del Sprint las horas de trabajo y la trazabilidad individual para facilitar el seguimiento de futuras iteraciones. |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Preparó y condujo la reunión de Sprint Planning 1, en la que el equipo acordó el Sprint Goal y la velocidad del Sprint. Lideró las secciones de beneficios y segmentos del Landing Page y condujo entrevistas a ambos segmentos objetivo, compartiendo los resultados con el equipo para apoyar la construcción de los artefactos de análisis de usuarios.<br>**TB1:** Lideró el área **Monitoring & Clinical Records** durante el Sprint 2, coordinando la definición y validación de reportes diarios, signos vitales, medicación, citas, exámenes y actividades de cuidado. Participó además en revisiones cruzadas para validar la integración con los demás módulos.<!-- Pendiente: AV2 y TB2 de Paul Espinoza --><br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Lideró la estructura base, navegación e integración del Landing Page, consolidando en una sola versión los aportes desarrollados por los demás integrantes. Condujo la entrevista a una enfermera con más de veinte años de experiencia, cuyo hallazgo sobre el Kardex aportó información relevante para orientar la propuesta del producto.<br>**TB1:** Lideró el área **IAM & Shared Experience**, coordinando el acceso por roles, registro de usuarios, internacionalización, navegación compartida y contenido legal. Supervisó que los elementos compartidos mantuvieran una experiencia coherente entre los diferentes módulos. Condujo además la revisión del Landing Page frente a la retroalimentación recibida, identificando contenido sin completar que había sido publicado en el sitio, y lideró la integración de las correcciones, validando cada publicación sobre el entorno desplegado antes de darla por concluida.<br>**AV2:** Actualizó el Landing Page con los videos About-the-Product y About-the-Team, internacionalización y corrección de caché; elaboró ambos videos y configuró la base de datos en TiDB Cloud para el despliegue de la API.<br>**TB2:** Integró la Web Application con Vitalita API (autenticación JWT con renovación, perfiles, adultos mayores, acceso familiar y monitoreo); implementó el bounded context Subscriptions con cobro real mediante Culqi; reemplazó Swagger UI por Scalar; adoptó GitFlow en el repositorio del informe y completó conclusiones, recomendaciones, Software Configuration Management y el Sprint 4.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Lideró la sección About & Team del Landing Page. Propuso el modelado de bounded contexts y los diagramas C4, coordinándolos con los diagramas de clases para mantener consistencia entre el modelo de dominio y la arquitectura. También condujo una entrevista correspondiente al segundo segmento objetivo.<br>**TB1:** Lideró el área **Planning, Subscriptions & Integration**, coordinando calendario, recordatorios, notificaciones, suscripciones e integración transversal de la aplicación. Asumió además la mayor parte de la implementación de la Web Application, desarrollando los bounded contexts de autenticación, perfiles, monitoreo, recursos, dashboard, planificación y suscripciones, y condujo la integración entre ellos mediante revisiones cruzadas con los líderes de cada área. Lideró también el despliegue de la solución, publicando la Web Application y la API provisional en el entorno de operación. Participó en la reorganización del Product Backlog y en la separación de Technical Stories.<!-- Pendiente: AV2 y TB2 de Jack Roque --><br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Participó en la elaboración e integración del Big Picture EventStorming, Ubiquitous Language y artefactos correspondientes al segundo segmento objetivo.<br>**TB1:** Lideró el área **Profiles & Family Access**, coordinando la definición de perfiles de adultos mayores y cuidadoras, invitaciones y control de acceso de familiares autorizados. Participó además en la revisión y división de User Stories de mayor tamaño.<!-- Pendiente: AV2 y TB2 de Jorge Videla --><br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Lideró la sección de planes y precios del Landing Page, incluyendo los métodos de pago y el carrusel de planes. Desarrolló y coordinó artefactos como User Stories, Impact Mapping, Product Backlog, Class Diagrams y Database Diagrams, manteniendo coherencia con la arquitectura definida por el equipo.<br>**TB1:** Lideró el área **Assets, Dashboard & Emergency**, coordinando evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia. Elaboró además los diagramas generales simplificados de clases y base de datos e incorporó las correcciones relacionadas con los proveedores externos de la arquitectura.<br>**AV2:** Colaboró en la preparación del proceso de validación de Vitalita mediante el diseño de entrevistas dirigidas a los dos segmentos objetivo, definiendo preguntas y actividades orientadas a evaluar la experiencia de usuario. También contribuyó a la documentación de los servicios del backend.<br>**TB2:** Asumió la revisión y actualización de los artefactos de investigación de usuarios, completando el registro de entrevistas y corrigiendo el análisis del segundo segmento objetivo a partir de las evidencias recopiladas. | **AV1:** El liderazgo fue distribuido entre las diferentes áreas del Landing Page y los artefactos del informe, permitiendo que los integrantes asumieran responsabilidades principales de acuerdo con las necesidades del producto y colaboraran de manera cruzada en las demás actividades.<br><br>La integración de los aportes de desarrollo, análisis de usuarios y arquitectura en un único incremento evidenció la capacidad del equipo para combinar responsabilidades individuales en un resultado común.<br><br>**TB1:** Durante el Sprint 2 se estableció un líder para cada una de las cinco áreas funcionales principales, mientras que los demás integrantes participaron como colaboradores y revisores cruzados.<br><br>Esta distribución permitió integrar en una misma aplicación los módulos de autenticación, perfiles, seguimiento clínico, recursos, dashboard, planificación y suscripciones, manteniendo responsabilidades claras y un objetivo común. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Mantuvo el Registro de Versiones del informe, permitiendo al equipo contrastar los avances realizados con la planificación acordada. Participó en la organización del Sprint Planning 1 y en la definición del Sprint Goal, Story Points y tareas necesarias para completar el Landing Page.<br>**TB1:** Participó en la planificación y validación del Sprint 2 y colaboró con las demás áreas funcionales además de su responsabilidad principal en Monitoring & Clinical Records. Validó que los registros clínicos pudieran integrarse con perfiles, dashboard y planificación del cuidado.<!-- Pendiente: AV2 y TB2 de Paul Espinoza --><br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Preparó la estructura compartida del Landing Page, incluyendo navegación, estilos base, comportamiento responsive y elementos interactivos, proporcionando una base común sobre la cual los demás integrantes incorporaron sus respectivas secciones. También colaboró en la integración final antes del despliegue.<br>**TB1:** Incorporó correcciones derivadas de la retroalimentación de AV1, incluyendo ajustes en la carátula, potencial demográfico de los segmentos y precios del benchmark. También colaboró con las demás áreas para mantener consistencia en navegación, acceso por roles, internacionalización y elementos compartidos. En el Landing Page integró los call-to-action con la Web Application desplegada, de modo que cada segmento objetivo accede a la vista que le corresponde; completó la cobertura de internacionalización y estableció el inglés como idioma por defecto; corrigió la navegación del footer y los accesos a contacto, redes sociales y documentos legales; alineó los planes publicados con los definidos en la aplicación; completó el contenido de la sección de preguntas frecuentes; e incorporó una galería con capturas reales del producto. Documentó además en el informe la evidencia de Sprint Backlog, desarrollo, ejecución y despliegue correspondiente al Landing Page.<br>**AV2:** Actualizó el Landing Page con los videos About-the-Product y About-the-Team, internacionalización y corrección de caché; elaboró ambos videos y configuró la base de datos en TiDB Cloud para el despliegue de la API.<br>**TB2:** Integró la Web Application con Vitalita API (autenticación JWT con renovación, perfiles, adultos mayores, acceso familiar y monitoreo); implementó el bounded context Subscriptions con cobro real mediante Culqi; reemplazó Swagger UI por Scalar; adoptó GitFlow en el repositorio del informe y completó conclusiones, recomendaciones, Software Configuration Management y el Sprint 4.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Participó en la documentación del Sprint Planning, la matriz de Aspect Leaders and Collaborators y el Sprint Backlog, contribuyendo a hacer explícita la distribución de responsabilidades y el seguimiento de las tareas. Coordinó además sus artefactos de arquitectura con los modelos elaborados por otros integrantes.<br>**TB1:** Organizó la documentación correspondiente al Sprint 2 y participó en la separación de Technical Stories y en la incorporación de nuevas User Stories. Implementó la mayor parte de las User Stories comprometidas en el Sprint, integrando los aportes definidos por cada líder de área en una aplicación funcional. Configuró el despliegue de la Web Application y de la API provisional en Render, incluyendo las variables de entorno que permiten que la aplicación opere en producción sin depender de la ejecución local, con lo que el equipo dejó de requerir un entorno propio para demostrar la solución. Coordinó además la integración transversal entre planificación, notificaciones y suscripciones.<!-- Pendiente: AV2 y TB2 de Jack Roque --><br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Integró artefactos de EventStorming, Ubiquitous Language y análisis del segundo segmento en el repositorio colaborativo. También realizó ajustes en imágenes y rutas de los artefactos.<br>**TB1:** Participó en la revisión y división de historias estimadas inicialmente con un tamaño elevado, contribuyendo a mantener tareas más manejables y trazables. También colaboró en la consolidación de conclusiones, bibliografía, anexos y evidencias del Sprint 2.<!-- Pendiente: AV2 y TB2 de Jorge Videla --><br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Mantuvo la trazabilidad entre User Stories, Impact Mapping y Product Backlog, y coordinó los diagramas de clases y base de datos con la arquitectura definida en los bounded contexts. Sus aportes fueron integrados progresivamente al repositorio compartido mediante commits independientes.<br>**TB1:** Incorporó las correcciones solicitadas mediante la elaboración de vistas generales simplificadas de clases y base de datos, manteniendo los diagramas detallados por bounded context. También colaboró en la actualización de proveedores externos y en la integración del área Assets, Dashboard & Emergency.<br>**AV2:** Colaboró en las actividades de validación del producto mediante la elaboración de preguntas y tareas para las entrevistas de cuidadores y familiares, contribuyendo a establecer criterios comunes para evaluar la experiencia de usuario. Asimismo, apoyó la documentación del incremento de software correspondiente al Sprint 3.<br>**TB2:** Participó en las actividades de cierre del proyecto, revisando las transcripciones de las entrevistas, actualizando los resultados del análisis de usuarios y corrigiendo inconsistencias identificadas por el equipo. Estas actividades contribuyeron a mejorar la precisión, coherencia y trazabilidad de los artefactos del informe final. | **AV1:** El equipo definió un Sprint Goal común, organizó las actividades mediante una matriz de responsables y un Sprint Backlog registrado en Trello, y completó las cuatro User Stories comprometidas, correspondientes a **10 de 10 Story Points**.<br><br>El uso de reuniones virtuales, repositorios compartidos y revisión cruzada permitió que los integrantes trabajaran sobre responsabilidades distintas manteniendo comunicación y trazabilidad sobre un mismo incremento del producto.<br><br>**TB1:** El Sprint 2 tuvo como objetivo implementar la primera versión integrada de la Web Application para cuidadoras y familiares. El equipo comprometió **32 User Stories equivalentes a 113 Story Points y completó los 113 Story Points planificados**.<br><br>La separación del trabajo por áreas funcionales y bounded contexts, acompañada de revisiones cruzadas, permitió integrar los aportes de los cinco integrantes y validar localmente los principales flujos de la aplicación utilizando el frontend junto con JSON Server.<br><br>Como oportunidad de mejora, se identificó la necesidad de registrar desde el inicio del Sprint las horas de trabajo y la trazabilidad individual para facilitar el seguimiento de futuras iteraciones. |
+
 # Capítulo I: Introducción
 
 ## 1.1. Startup Profile
@@ -107,13 +264,13 @@ La solución integra el registro estructurado de la evolución del paciente, un 
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-| Foto                                                          | Nombre                                            | Descripción                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Paul Photo](assets/images/team-photos/paul-photo.png)       | Espinoza Lopez, Paul Alexandro Angel (U20241E321) | Estudiante de Ingeniería de Software con conocimientos en C++, SQL y Python. Me considero una persona responsable que no duda para tomar decisiones fuertes en el momento que se presentan, suelo ser muy autocrítico y siempre estoy para ayudar y escuchar a mis demás compañeros.                                                                                              |
-| ![Alicia Photo](assets/images/team-photos/alicia-photo.png)   | Navarro Chang, Alicia Avril (U20231D637)          | Estudiante de Ingeniería de Software dedicada y analítica, con facilidad para el trabajo en equipo y un fuerte compromiso en cada proyecto. Tengo conocimientos en JavaScript, C++, html y css.                                                                                                                                                                                   |
-| ![Jack Photo](assets/images/team-photos/jack-photo.png)       | Roque Tello, Jack Eddie (U20221C448)              | Estudiante de Ingenieria de Software con conocimientos en C++, C#, Java y JavaScript. Me considero una persona competitiva y con muchas ganas de aprender. Estoy dispuesto a trabajar de la mejor manera con mi equipo para lograr un mejor proyecto.                                                                                                                             |
-| ![Jorge Photo](assets/images/team-photos/jorge-photo.png)     | Videla Ventura, Jorge Joseph (U202220648)         | Estudiante de ingeniería de Software. He practicado con Python, C++, Java entre otros. Me considero alguien responsable, colaborativo, amable y dispuesto a ayudar a mis compañeros, soy alguien que se esfuerza por encontrar soluciones a problemas.                                                                                                                            |
-| ![Gabriel Photo](assets/images/team-photos/gabriel-photo.png) | Yanac Flores, Gabriel Stefano (U20241D945)        | Soy un estudiante de Ingeniería de Software apasionado por la programación, especialmente en el ámbito del modding de videojuegos. Paso la mayor parte de mi tiempo desarrollando y experimentando con nuevas ideas, lo que me ha permitido fortalecer mis habilidades técnicas y creativas. Me considero una persona dedicada, curiosa y con muchas ganas de seguir aprendiendo. |
+| Foto | Nombre | Descripción |
+| --- | --- | --- |
+| ![Paul Photo](assets/images/team-photos/paul-photo.png) | Espinoza Lopez, Paul Alexandro Angel (U20241E321) | Estudiante de Ingeniería de Software con conocimientos en C++, SQL y Python. Me considero una persona responsable que no duda para tomar decisiones fuertes en el momento que se presentan, suelo ser muy autocrítico y siempre estoy para ayudar y escuchar a mis demás compañeros. |
+| ![Alicia Photo](assets/images/team-photos/alicia-photo.png) | Navarro Chang, Alicia Avril (U20231D637) | Estudiante de Ingeniería de Software dedicada y analítica, con facilidad para el trabajo en equipo y un fuerte compromiso en cada proyecto. Tengo conocimientos en JavaScript, C++, html y css. |
+| ![Jack Photo](assets/images/team-photos/jack-photo.png) | Roque Tello, Jack Eddie (U20221C448) | Estudiante de Ingenieria de Software con conocimientos en C++, C#, Java y JavaScript. Me considero una persona competitiva y con muchas ganas de aprender. Estoy dispuesto a trabajar de la mejor manera con mi equipo para lograr un mejor proyecto. |
+| ![Jorge Photo](assets/images/team-photos/jorge-photo.png) | Videla Ventura, Jorge Joseph (U202220648) | Estudiante de ingeniería de Software. He practicado con Python, C++, Java entre otros. Me considero alguien responsable, colaborativo, amable y dispuesto a ayudar a mis compañeros, soy alguien que se esfuerza por encontrar soluciones a problemas. |
+| ![Gabriel Photo](assets/images/team-photos/gabriel-photo.png) | Yanac Flores, Gabriel Stefano (U20241D945) | Soy un estudiante de Ingeniería de Software apasionado por la programación, especialmente en el ámbito del modding de videojuegos. Paso la mayor parte de mi tiempo desarrollando y experimentando con nuevas ideas, lo que me ha permitido fortalecer mis habilidades técnicas y creativas. Me considero una persona dedicada, curiosa y con muchas ganas de seguir aprendiendo. |
 
 ## 1.2. Solution Profile
 
@@ -121,15 +278,15 @@ La solución integra el registro estructurado de la evolución del paciente, un 
 
 El Perú atraviesa un proceso de envejecimiento acelerado: según los primeros resultados de los Censos Nacionales 2025, el 14,8 % de la población tiene 60 años o más, frente al 11,7 % registrado en 2017. A medida que crece esta población, crece también la cantidad de adultos mayores que requieren cuidado continuo en sus hogares, a cargo de enfermeras y cuidadoras contratadas por sus familias. Sin embargo, la información que se genera durante ese cuidado sigue registrándose en cuadernos, fotografías y conversaciones de WhatsApp.
 
-| Pregunta                | Respuesta                                                                                                                                                                                                                      |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **What** (¿Qué?)        | La información del cuidado del adulto mayor (citas, exámenes, medicación, signos vitales y evolución diaria) se registra de forma dispersa y no está disponible cuando se necesita.                                            |
-| **Who** (¿Quién?)       | Enfermeras y cuidadoras que generan la información, y familiares que necesitan consultarla.                                                                                                                                    |
-| **Where** (¿Dónde?)     | En los hogares de adultos mayores bajo cuidado domiciliario en el Perú, con foco inicial en Lima Metropolitana.                                                                                                                |
-| **When** (¿Cuándo?)     | Durante la jornada diaria de cuidado, después de cada cita médica y, de forma crítica, ante una emergencia clínica.                                                                                                            |
-| **Why** (¿Por qué?)     | No existe una herramienta que centralice el seguimiento y lo comparta entre cuidadora y familia. Las alternativas disponibles resuelven teleasistencia o localización, no el registro clínico consultable.                     |
-| **How** (¿Cómo?)        | Hoy mediante el Kardex en papel, cuadernos, pizarras, alarmas del celular y grupos de WhatsApp. En las entrevistas, una familiar relató haber perdido cerca de dos días buscando un resultado de laboratorio enviado por chat. |
-| **How much** (¿Cuánto?) | El costo es de tiempo y de riesgo: horas dedicadas a reportar manualmente a la familia, olvidos de citas o dosis, y demoras en una emergencia por no contar con el historial del paciente.                                     |
+| Pregunta | Respuesta |
+| --- | --- |
+| **What** (¿Qué?) | La información del cuidado del adulto mayor (citas, exámenes, medicación, signos vitales y evolución diaria) se registra de forma dispersa y no está disponible cuando se necesita. |
+| **Who** (¿Quién?) | Enfermeras y cuidadoras que generan la información, y familiares que necesitan consultarla. |
+| **Where** (¿Dónde?) | En los hogares de adultos mayores bajo cuidado domiciliario en el Perú, con foco inicial en Lima Metropolitana. |
+| **When** (¿Cuándo?) | Durante la jornada diaria de cuidado, después de cada cita médica y, de forma crítica, ante una emergencia clínica. |
+| **Why** (¿Por qué?) | No existe una herramienta que centralice el seguimiento y lo comparta entre cuidadora y familia. Las alternativas disponibles resuelven teleasistencia o localización, no el registro clínico consultable. |
+| **How** (¿Cómo?) | Hoy mediante el Kardex en papel, cuadernos, pizarras, alarmas del celular y grupos de WhatsApp. En las entrevistas, una familiar relató haber perdido cerca de dos días buscando un resultado de laboratorio enviado por chat. |
+| **How much** (¿Cuánto?) | El costo es de tiempo y de riesgo: horas dedicadas a reportar manualmente a la familia, olvidos de citas o dosis, y demoras en una emergencia por no contar con el historial del paciente. |
 
 **Objetivos de la solución**
 
@@ -260,7 +417,7 @@ Según los primeros resultados de los Censos Nacionales 2025 del INEI, el Perú 
 
 ### Primer segmento objetivo: Enfermeras o cuidadores de adulto mayor
 
-El Colegio de Enfermeros del Perú registra 128 922 profesionales colegiados, a los que se suma un número no cuantificado de cuidadores técnicos e informales que trabajan de forma independiente. Este segmento constituye la base de usuarios operativos de Vitalita.
+El segmento lo integran los profesionales de enfermería colegiados en el Colegio de Enfermeros del Perú, a los que se suma un número no cuantificado de cuidadores técnicos e informales que trabajan de forma independiente. Este segmento constituye la base de usuarios operativos de Vitalita.
 
 **Datos demográficos**
 
@@ -297,11 +454,11 @@ Cada adulto mayor bajo cuidado involucra al menos a un familiar responsable, por
 
 # Capítulo II: Requirements Elicitation & Analysis
 
-# 2.1. Competidores
+## 2.1. Competidores
 
 Para el análisis de la competencia se identificaron tres soluciones vigentes que atienden, de forma parcial, necesidades relacionadas con el cuidado del adulto mayor. Ninguna resuelve de manera integral el flujo entre cuidadora, familiar y clínica que aborda Vitalita, por lo que se consideran competidores indirectos con ofertas parcialmente similares. Los tres fueron seleccionados por representar enfoques distintos del mercado: un servicio de cuidado domiciliario en el Perú, una aplicación de teleasistencia por geolocalización y un dispositivo físico de monitoreo con aplicación asociada.
 
-## 2.1.1. Análisis competitivo
+### 2.1.1. Análisis competitivo
 
 #### Competitive Analysis Landscape
 
@@ -401,7 +558,7 @@ Identificar qué necesidades del cuidado del adulto mayor ya están cubiertas po
   </tr>
 </table>
 
-## 2.1.2. Estrategias y tácticas frente a competidores.
+### 2.1.2. Estrategias y tácticas frente a competidores.
 
 A partir del análisis competitivo y de los SWOT elaborados para cada competidor, Mobvite plantea las siguientes estrategias preliminares para posicionar a Vitalita en el mercado.
 
@@ -425,21 +582,21 @@ Finalmente, la oportunidad de crecimiento por referido se aprovecha habilitando 
 
 #### Planes de Vitalita
 
-|                                      | Freemium |   Pro    |  Agencia   |
-| ------------------------------------ | :------: | :------: | :--------: |
-| Precio mensual                       |   S/ 0   | S/ 19,90 |  S/ 59,90  |
-| Precio anual                         |    —     |  S/ 199  |   S/ 599   |
-| Adultos mayores                      |    1     | Hasta 3  |  Hasta 10  |
-| Familiares por adulto mayor          |    2     |    5     | Ilimitados |
-| Seguimiento diario, citas y exámenes |    ✔     |    ✔     |     ✔      |
-| Resumen de emergencia en pantalla    |    ✔     |    ✔     |     ✔      |
-| Exportación del resumen en PDF       |    —     |    ✔     |     ✔      |
-| Recordatorios por correo             |    —     |    ✔     |     ✔      |
-| Almacenamiento de evidencias         |  100 MB  |   2 GB   |   10 GB    |
+|  | Freemium | Pro | Agencia |
+| --- | :---: | :---: | :---: |
+| Precio mensual | S/ 0 | S/ 19,90 | S/ 59,90 |
+| Precio anual | — | S/ 199 | S/ 599 |
+| Adultos mayores | 1 | Hasta 3 | Hasta 10 |
+| Familiares por adulto mayor | 2 | 5 | Ilimitados |
+| Seguimiento diario, citas y exámenes | ✔ | ✔ | ✔ |
+| Resumen de emergencia en pantalla | ✔ | ✔ | ✔ |
+| Exportación del resumen en PDF | — | ✔ | ✔ |
+| Recordatorios por correo | — | ✔ | ✔ |
+| Almacenamiento de evidencias | 100 MB | 2 GB | 10 GB |
 
 El único entrevistado que estimó un monto indicó una disposición de pago cercana a S/ 40 mensuales, por lo que el plan Pro se ubica por debajo de ese umbral. El resumen de emergencia en pantalla se incluye en el plan gratuito de forma deliberada: la información clínica que puede ser decisiva en una emergencia no se condiciona al pago; lo que se cobra es la comodidad de exportarla.
 
-# 2.2. Entrevistas
+## 2.2. Entrevistas
 
 ### 2.2.1. Diseño de entrevistas
 
@@ -549,46 +706,46 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 ### Entrevista 1
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Screenshot**      | ![Entrevista 1](assets/images/interviews/interview-1.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Inicia**          | 0:00                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **Duración**        | 23:55                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Nombre completo** | Margarita Isabel Chang Lamaure                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| **Edad**            | 50 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| **Distrito**        | San Miguel                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Resumen**         | Margarita Chang Lamaure es enfermera titulada, reside en San Miguel y trabaja en el Hospital Naval. Tiene más de veinte años de experiencia asistencial con pacientes geriátricos, actividad que desarrolló en paralelo a su trabajo en clínica. Vive con su hija; sus padres, de edad avanzada, viven de forma independiente. Margarita señaló que el cuidado a domicilio se organiza igual que el hospitalario. La jornada inicia con el relevo del reporte de la enfermera saliente, seguido de los controles básicos, con énfasis en presión arterial y glucosa, dado que los pacientes suelen cursar con hipertensión y diabetes. Identificó el aseo y el cuidado integral como la tarea que más tiempo le demanda, y desarrolló con detalle la prevención de úlceras por presión: los cambios posturales deben hacerse cada dos o tres horas, y de no cumplirse la lesión progresa hasta la necrosis del tejido, lo que exige hospitalización y curaciones cada doce horas. Sus pacientes se encuentran bajo cuidado continuo de 24 horas. Para el registro utiliza el **Kardex**, un formato que organiza por día y horario los medicamentos del paciente, permite marcar cada administración y evitar duplicidades, y donde también anota interconsultas, citas pendientes y resultados de exámenes alterados. Lo describió como ordenado, simplificado y objetivo, y es el documento que lleva a las citas médicas, ya que el médico solicita el historial de controles. Los resultados de laboratorio llegan al familiar de forma automática desde la clínica o el seguro, y ella los traslada al Kardex. Indicó que no ha perdido información, ya que los datos del paciente los maneja el familiar responsable. El reporte a la familia se entrega a diario, generalmente hacia media tarde, al hijo o hija con quien se realizó el contrato, y le toma unos veinte minutos. Describió a estos familiares como dedicados y responsables. No ha tenido malentendidos propios, aunque conoce casos entre colegas originados en información transmitida parcialmente por el personal doméstico. Ante una emergencia contacta al familiar y al servicio del seguro, y acompaña al paciente, ya que es quien conoce las circunstancias del episodio y complementa la información que el adulto mayor no siempre logra explicar. Utiliza un teléfono Huawei con Android, no usa tablet y emplea la computadora de manera ocasional. Las aplicaciones que más abre son de movilidad, entre ellas inDrive, que usa para trasladarse y para llevar a sus pacientes. Nunca ha utilizado una aplicación de salud o cuidado de pacientes. Se informa profesionalmente por grupos de WhatsApp del Colegio de Enfermeros, la Federación, el sindicato y su departamento hospitalario, donde se difunden cursos y congresos con actualización cada seis meses. No identificó frustraciones asociadas a la carrera en sí. Al consultarle por lo tedioso o automatizable, ubicó la dificultad en la falta de materiales e infraestructura: escasez de camas geriátricas y colchones antiescaras, y familias sin recursos para cubrir insumos de alto consumo, lo que la obliga a adaptar materiales. Consultada sobre una herramienta que le ahorrara tiempo, propuso por iniciativa propia **digitalizar el Kardex en una tablet** en lugar de mantenerlo en físico, por considerarlo más práctico. Estimó una disposición de pago de aproximadamente **40 soles mensuales**, señalando no tener referencia de precios de este tipo de herramienta. |
-| **URL**             | [Ver entrevistas del primer segmento](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAQBChjkcWtRTLXKJXXcbEDk?e=5UQgmq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista 1](assets/images/interviews/interview-1.png) |
+| **Inicia** | 0:00 |
+| **Duración** | 23:55 |
+| **Nombre completo** | Margarita Isabel Chang Lamaure |
+| **Edad** | 50 años |
+| **Distrito** | San Miguel |
+| **Resumen** | Margarita Chang Lamaure es enfermera titulada, reside en San Miguel y trabaja en el Hospital Naval. Tiene más de veinte años de experiencia asistencial con pacientes geriátricos, actividad que desarrolló en paralelo a su trabajo en clínica. Vive con su hija; sus padres, de edad avanzada, viven de forma independiente. Margarita señaló que el cuidado a domicilio se organiza igual que el hospitalario. La jornada inicia con el relevo del reporte de la enfermera saliente, seguido de los controles básicos, con énfasis en presión arterial y glucosa, dado que los pacientes suelen cursar con hipertensión y diabetes. Identificó el aseo y el cuidado integral como la tarea que más tiempo le demanda, y desarrolló con detalle la prevención de úlceras por presión: los cambios posturales deben hacerse cada dos o tres horas, y de no cumplirse la lesión progresa hasta la necrosis del tejido, lo que exige hospitalización y curaciones cada doce horas. Sus pacientes se encuentran bajo cuidado continuo de 24 horas. Para el registro utiliza el **Kardex**, un formato que organiza por día y horario los medicamentos del paciente, permite marcar cada administración y evitar duplicidades, y donde también anota interconsultas, citas pendientes y resultados de exámenes alterados. Lo describió como ordenado, simplificado y objetivo, y es el documento que lleva a las citas médicas, ya que el médico solicita el historial de controles. Los resultados de laboratorio llegan al familiar de forma automática desde la clínica o el seguro, y ella los traslada al Kardex. Indicó que no ha perdido información, ya que los datos del paciente los maneja el familiar responsable. El reporte a la familia se entrega a diario, generalmente hacia media tarde, al hijo o hija con quien se realizó el contrato, y le toma unos veinte minutos. Describió a estos familiares como dedicados y responsables. No ha tenido malentendidos propios, aunque conoce casos entre colegas originados en información transmitida parcialmente por el personal doméstico. Ante una emergencia contacta al familiar y al servicio del seguro, y acompaña al paciente, ya que es quien conoce las circunstancias del episodio y complementa la información que el adulto mayor no siempre logra explicar. Utiliza un teléfono Huawei con Android, no usa tablet y emplea la computadora de manera ocasional. Las aplicaciones que más abre son de movilidad, entre ellas inDrive, que usa para trasladarse y para llevar a sus pacientes. Nunca ha utilizado una aplicación de salud o cuidado de pacientes. Se informa profesionalmente por grupos de WhatsApp del Colegio de Enfermeros, la Federación, el sindicato y su departamento hospitalario, donde se difunden cursos y congresos con actualización cada seis meses. No identificó frustraciones asociadas a la carrera en sí. Al consultarle por lo tedioso o automatizable, ubicó la dificultad en la falta de materiales e infraestructura: escasez de camas geriátricas y colchones antiescaras, y familias sin recursos para cubrir insumos de alto consumo, lo que la obliga a adaptar materiales. Consultada sobre una herramienta que le ahorrara tiempo, propuso por iniciativa propia **digitalizar el Kardex en una tablet** en lugar de mantenerlo en físico, por considerarlo más práctico. Estimó una disposición de pago de aproximadamente **40 soles mensuales**, señalando no tener referencia de precios de este tipo de herramienta. |
+| **URL** | [Ver entrevistas del primer segmento](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAQBChjkcWtRTLXKJXXcbEDk?e=5UQgmq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
 
 ### Entrevista 2
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Screenshot**      | ![Entrevista 2](assets/images/interviews/interview-2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| **Inicia**          | 23:55                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Duración**        | 16:40                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Nombre completo** | Janet Esperanza Lopez Alvaro                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Edad**            | 52 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Distrito**        | Independencia                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| **Resumen**         | La entrevistada es cuidadora de adultos mayores y vive en Independencia. Durante su jornada realiza el monitoreo de signos vitales, alimentación, administración de medicamentos, higiene, cambio de pañales y terapias de movilidad. Para pacientes postrados, también se encarga de su alimentación mediante sonda y de trasladarlos a citas médicas. Para realizar el seguimiento utiliza un cuaderno donde registra la presión, saturación y temperatura, además de una pizarra para los medicamentos. Ante cambios o emergencias, coordina con profesionales de salud y comunica la situación a los familiares. Para las citas, utiliza sus apuntes y también registra las fechas en su celular. La comunicación con los familiares se realiza principalmente por móvil, utilizando un Motorola G8, de manera presencial y mediante WhatsApp, donde cuentan con un grupo familiar. La principal dificultad no está en el seguimiento, sino en movilizar al adulto mayor y trasladarlo ante una emergencia, especialmente cuando no cuentan con alguien que pueda ayudar con el transporte. Finalmente, considera que una herramienta digital para registrar y consultar el seguimiento diario le ayudaría significativamente en su trabajo y estaría dispuesta a utilizarla. |
-| **URL**             | [Ver entrevistas del primer segmento](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAQBChjkcWtRTLXKJXXcbEDk?e=5UQgmq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista 2](assets/images/interviews/interview-2.png) |
+| **Inicia** | 23:55 |
+| **Duración** | 16:40 |
+| **Nombre completo** | Janet Esperanza Lopez Alvaro |
+| **Edad** | 52 años |
+| **Distrito** | Independencia |
+| **Resumen** | La entrevistada es cuidadora de adultos mayores y vive en Independencia. Durante su jornada realiza el monitoreo de signos vitales, alimentación, administración de medicamentos, higiene, cambio de pañales y terapias de movilidad. Para pacientes postrados, también se encarga de su alimentación mediante sonda y de trasladarlos a citas médicas. Para realizar el seguimiento utiliza un cuaderno donde registra la presión, saturación y temperatura, además de una pizarra para los medicamentos. Ante cambios o emergencias, coordina con profesionales de salud y comunica la situación a los familiares. Para las citas, utiliza sus apuntes y también registra las fechas en su celular. La comunicación con los familiares se realiza principalmente por móvil, utilizando un Motorola G8, de manera presencial y mediante WhatsApp, donde cuentan con un grupo familiar. La principal dificultad no está en el seguimiento, sino en movilizar al adulto mayor y trasladarlo ante una emergencia, especialmente cuando no cuentan con alguien que pueda ayudar con el transporte. Finalmente, considera que una herramienta digital para registrar y consultar el seguimiento diario le ayudaría significativamente en su trabajo y estaría dispuesta a utilizarla. |
+| **URL** | [Ver entrevistas del primer segmento](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAQBChjkcWtRTLXKJXXcbEDk?e=5UQgmq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
 
 ### Entrevista 3
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Screenshot**      | ![Entrevista 3](assets/images/interviews/interview-3.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Inicia**          | 40:35                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Duración**        | 6:08                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Nombre completo** | Carlos Angeles Iparaguirre                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| **Edad**            | 25 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| **Distrito**        | Ventanilla                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| **Resumen**         | Carlos Ángeles, cuidador de un adulto mayor, explicó que su rutina diaria comienza evaluando el estado general del paciente, tomando sus signos vitales, administrando los medicamentos correspondientes y realizando las terapias prescritas. Señaló que debe prestar especial atención a aspectos como la presión arterial, posibles síntomas relacionados con enfermedades previas y también al estado de ánimo del adulto mayor. Cuando detecta alguna alteración importante, primero informa a la familia y, dependiendo de la situación y de las indicaciones médicas existentes, administra el tratamiento correspondiente o coordina la atención médica. En relación con el seguimiento médico, comentó que las citas suelen formar parte de una rutina conocida, pero que recordar los resultados de exámenes más específicos puede resultar complicado. Para evitar perder información, acostumbra realizar anotaciones o utilizar una agenda. Asimismo, utiliza alarmas y recordatorios en su celular para recordar citas, terapias y otras actividades programadas del paciente. Respecto a la comunicación con los familiares, indicó que procura mantenerlos informados sobre cualquier cambio en el estado del adulto mayor, ya que considera que deben conocer toda la información relevante del paciente. Los principales medios que utiliza para comunicarse son llamadas telefónicas y mensajes de texto. También señaló que, en caso de una emergencia en la que él no se encuentre presente, los familiares cuentan con la información necesaria para actuar sin depender exclusivamente de su presencia. Una de las principales dificultades identificadas durante la entrevista es que, cuando el estado del adulto mayor cambia, también se modifica su rutina de cuidado y aumenta la cantidad de actividades, medicamentos o indicaciones que debe recordar. Carlos considera que podría mejorar especialmente la forma en que organiza sus notas y recordatorios, debido a que algunas alarmas no permiten identificar claramente a qué actividad corresponden. Finalmente, manifestó que una herramienta digital orientada al seguimiento de citas, tratamientos, medicamentos y terapias podría agilizar su trabajo y disminuir el riesgo de olvidar actividades importantes para el cuidado del adulto mayor. |
-| **URL**             | [Ver entrevistas del primer segmento](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAQBChjkcWtRTLXKJXXcbEDk?e=5UQgmq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista 3](assets/images/interviews/interview-3.png) |
+| **Inicia** | 40:35 |
+| **Duración** | 6:08 |
+| **Nombre completo** | Carlos Angeles Iparaguirre |
+| **Edad** | 25 años |
+| **Distrito** | Ventanilla |
+| **Resumen** | Carlos Ángeles, cuidador de un adulto mayor, explicó que su rutina diaria comienza evaluando el estado general del paciente, tomando sus signos vitales, administrando los medicamentos correspondientes y realizando las terapias prescritas. Señaló que debe prestar especial atención a aspectos como la presión arterial, posibles síntomas relacionados con enfermedades previas y también al estado de ánimo del adulto mayor. Cuando detecta alguna alteración importante, primero informa a la familia y, dependiendo de la situación y de las indicaciones médicas existentes, administra el tratamiento correspondiente o coordina la atención médica. En relación con el seguimiento médico, comentó que las citas suelen formar parte de una rutina conocida, pero que recordar los resultados de exámenes más específicos puede resultar complicado. Para evitar perder información, acostumbra realizar anotaciones o utilizar una agenda. Asimismo, utiliza alarmas y recordatorios en su celular para recordar citas, terapias y otras actividades programadas del paciente. Respecto a la comunicación con los familiares, indicó que procura mantenerlos informados sobre cualquier cambio en el estado del adulto mayor, ya que considera que deben conocer toda la información relevante del paciente. Los principales medios que utiliza para comunicarse son llamadas telefónicas y mensajes de texto. También señaló que, en caso de una emergencia en la que él no se encuentre presente, los familiares cuentan con la información necesaria para actuar sin depender exclusivamente de su presencia. Una de las principales dificultades identificadas durante la entrevista es que, cuando el estado del adulto mayor cambia, también se modifica su rutina de cuidado y aumenta la cantidad de actividades, medicamentos o indicaciones que debe recordar. Carlos considera que podría mejorar especialmente la forma en que organiza sus notas y recordatorios, debido a que algunas alarmas no permiten identificar claramente a qué actividad corresponden. Finalmente, manifestó que una herramienta digital orientada al seguimiento de citas, tratamientos, medicamentos y terapias podría agilizar su trabajo y disminuir el riesgo de olvidar actividades importantes para el cuidado del adulto mayor. |
+| **URL** | [Ver entrevistas del primer segmento](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAQBChjkcWtRTLXKJXXcbEDk?e=5UQgmq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
 
@@ -596,82 +753,118 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 ### Entrevista 1
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                 |
-| ------------------- |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot**      | ![Entrevista 1-2](assets/images/interviews/Entrevista1-2.png)                                                                                                                                                                                                                                                                               |
-| **Inicia**          | 46:43                                                                                                                                                                                                                                                                                                                                       |
-| **Duración**        | 14:24                                                                                                                                                                                                                                                                                                                                       |
-| **Nombre completo** | Mateo Monge Medina                                                                                                                                                                                                                                                                                                                          |
-| **Edad**            | 25 años                                                                                                                                                                                                                                                                                                                                     |
-| **Distrito**        | Surquillo                                                                                                                                                                                                                                                                                                                                   |
-| **Resumen**         | —                                                                                                                                                                                                                                                                                                                                           |
-| **URL**             | [Ver entrevista 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista 1-2](assets/images/interviews/Entrevista1-2.png) |
+| **Inicia** | 46:43 |
+| **Duración** | 14:24 |
+| **Nombre completo** | Mateo Monge Medina |
+| **Edad** | 25 años |
+| **Distrito** | Surquillo |
+| **Resumen** | Mateo Monge Medina, de 25 años, reside en el distrito de Surquillo y participa activamente en el cuidado de su abuela, distribuyendo las responsabilidades entre sus familiares, una tía enfermera y un fisioterapeuta. Entre sus principales necesidades se encuentra el seguimiento de la presión arterial, los horarios de administración de medicamentos, la alimentación y los resultados de los exámenes médicos. Señala que una de las mayores dificultades es identificar con precisión las alteraciones en el estado de salud de su abuela, debido a sus limitaciones para comunicar sus síntomas. Actualmente, la información se registra mediante WhatsApp, anotaciones en papel y documentos impresos, lo que dificulta su organización y posterior consulta. Considera que una plataforma digital que centralice las citas médicas, los exámenes, la medicación y los registros diarios facilitaría considerablemente el seguimiento del adulto mayor. Asimismo, destaca la importancia de contar con una interfaz sencilla, intuitiva y accesible para familiares de diferentes edades y niveles de familiaridad con la tecnología. |
+| **URL** | [Ver entrevista 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
 
 ### Entrevista 2
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ------------------- |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot**      | ![Entrevista 2-2](assets/images/interviews/Entrevista2-2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Inicia**          | 1:01:27                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Duración**        | 11:53                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Nombre completo** | Kendra Kyara Lust Mamani                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| **Edad**            | 24 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Distrito**        | San Borja                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Resumen**         | Kendra, de 24 años, familiar de una adulta mayor bajo el cuidado de una cuidadora en San Borja, explicó que su participación en el cuidado es limitada debido a su jornada laboral, por lo que delega gran parte de la atención diaria en la cuidadora, quien permanece con su madre casi las 24 horas. Señaló que se mantiene informada principalmente a través de mensajes de WhatsApp que intercambia con la cuidadora por las mañanas o en las noches, y ocasionalmente mediante llamadas o videollamadas cuando su disponibilidad lo permite. Indicó que los aspectos que más le preocupan durante el día son si su madre comió, si tomó sus medicinas y si presentó algún síntoma o incidente, como una caída. En cuanto al seguimiento médico, comentó que cuando ocurre algún cambio en el estado de su madre, la cuidadora le avisa por mensaje, y opta por llamarla directamente solo si la situación es grave. Después de una cita médica, espera recibir información sobre lo que indicó el doctor, la evolución del tratamiento y si hay algún cambio de medicina, la cual generalmente le llega también por WhatsApp, junto con fotos de documentos o resultados. Uno de los principales problemas identificados es la dispersión de la información: los datos quedan repartidos entre mensajes, fotos y llamadas, sin un orden claro, lo que dificulta encontrarlos cuando se necesitan. Kendra relató un caso puntual en el que perdieron cerca de dos días buscando unos resultados de análisis de sangre que la cuidadora le había enviado por WhatsApp, sin poder ubicarlos entre la gran cantidad de conversaciones. Además, mencionó que si la cuidadora no estuviera disponible, necesitaría conocer datos como las medicinas que toma su madre, los horarios, los análisis realizados y dónde se guardan los documentos, información que hoy no tiene centralizada. Finalmente, indicó que la mayor dificultad actual es la falta de un solo lugar donde consultar toda la información sin depender de que la cuidadora se acuerde de comunicársela. Considera que contar con un sistema donde pueda ingresar directamente a revisar el estado, las citas y los exámenes de su madre le ahorraría tiempo, reduciría su estrés y le permitiría actuar con mayor rapidez ante cualquier eventualidad, sin tener que armar la información desde cero en cada emergencia. |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista 2-2](assets/images/interviews/Entrevista2-2.png) |
+| **Inicia** | 1:01:27 |
+| **Duración** | 11:53 |
+| **Nombre completo** | Kendra Kyara Lust Mamani |
+| **Edad** | 24 años |
+| **Distrito** | San Borja |
+| **Resumen** | Kendra, de 24 años, familiar de una adulta mayor bajo el cuidado de una cuidadora en San Borja, explicó que su participación en el cuidado es limitada debido a su jornada laboral, por lo que delega gran parte de la atención diaria en la cuidadora, quien permanece con su madre casi las 24 horas. Señaló que se mantiene informada principalmente a través de mensajes de WhatsApp que intercambia con la cuidadora por las mañanas o en las noches, y ocasionalmente mediante llamadas o videollamadas cuando su disponibilidad lo permite. Indicó que los aspectos que más le preocupan durante el día son si su madre comió, si tomó sus medicinas y si presentó algún síntoma o incidente, como una caída. En cuanto al seguimiento médico, comentó que cuando ocurre algún cambio en el estado de su madre, la cuidadora le avisa por mensaje, y opta por llamarla directamente solo si la situación es grave. Después de una cita médica, espera recibir información sobre lo que indicó el doctor, la evolución del tratamiento y si hay algún cambio de medicina, la cual generalmente le llega también por WhatsApp, junto con fotos de documentos o resultados. Uno de los principales problemas identificados es la dispersión de la información: los datos quedan repartidos entre mensajes, fotos y llamadas, sin un orden claro, lo que dificulta encontrarlos cuando se necesitan. Kendra relató un caso puntual en el que perdieron cerca de dos días buscando unos resultados de análisis de sangre que la cuidadora le había enviado por WhatsApp, sin poder ubicarlos entre la gran cantidad de conversaciones. Además, mencionó que si la cuidadora no estuviera disponible, necesitaría conocer datos como las medicinas que toma su madre, los horarios, los análisis realizados y dónde se guardan los documentos, información que hoy no tiene centralizada. Finalmente, indicó que la mayor dificultad actual es la falta de un solo lugar donde consultar toda la información sin depender de que la cuidadora se acuerde de comunicársela. Considera que contar con un sistema donde pueda ingresar directamente a revisar el estado, las citas y los exámenes de su madre le ahorraría tiempo, reduciría su estrés y le permitiría actuar con mayor rapidez ante cualquier eventualidad, sin tener que armar la información desde cero en cada emergencia. |
 
-| Campo   | Información                                      |
-| ------- | ------------------------------------------------ |
+| Campo | Información |
+| --- | --- |
 | **URL** | [Ver entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
 
 ### Entrevista 3
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------------- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot**      | ![Entrevista 3-2](assets/images/interviews/Entrevista3-2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| **Inicia**          | 1:13:03                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Duración**        | 7:58                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Nombre completo** | Vicky Jovanna Rujupanky                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Edad**            | 43 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Distrito**        | Independencia                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| **Resumen**         | Vicky Jovanna Rujupanky, de 43 años, tiene experiencia en el cuidado de su abuelita, quien contaba con una cuidadora. Su participación consistía principalmente en supervisar su cuidado y apoyar en su movilidad. Los aspectos de salud que consideraba más importantes eran la presión arterial y la saturación, por lo que procuraba recibir información diariamente. La cuidadora era quien informaba sobre cualquier cambio en el estado de salud y la comunicación se realizaba principalmente mediante WhatsApp y mensajes de texto. También se registraba información en un cuaderno. Sin embargo, acceder a documentos médicos como historias clínicas o epicrisis resultaba complicado y tedioso, por lo que dependían principalmente de la cuidadora. Finalmente, consideró que una aplicación centralizada donde pudiera consultar el seguimiento diario, citas, exámenes y resultados sería muy útil, ya que facilitaría el acceso a la información. |
-| **URL**             | [Ver entrevista 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista 3-2](assets/images/interviews/Entrevista3-2.png) |
+| **Inicia** | 1:13:03 |
+| **Duración** | 7:58 |
+| **Nombre completo** | Vicky Jovanna Rujupanky |
+| **Edad** | 43 años |
+| **Distrito** | Independencia |
+| **Resumen** | Vicky Jovanna Rujupanky, de 43 años, tiene experiencia en el cuidado de su abuelita, quien contaba con una cuidadora. Su participación consistía principalmente en supervisar su cuidado y apoyar en su movilidad. Los aspectos de salud que consideraba más importantes eran la presión arterial y la saturación, por lo que procuraba recibir información diariamente. La cuidadora era quien informaba sobre cualquier cambio en el estado de salud y la comunicación se realizaba principalmente mediante WhatsApp y mensajes de texto. También se registraba información en un cuaderno. Sin embargo, acceder a documentos médicos como historias clínicas o epicrisis resultaba complicado y tedioso, por lo que dependían principalmente de la cuidadora. Finalmente, consideró que una aplicación centralizada donde pudiera consultar el seguimiento diario, citas, exámenes y resultados sería muy útil, ya que facilitaría el acceso a la información. |
+| **URL** | [Ver entrevista 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ### 2.2.3. Análisis de entrevistas
 
 #### Primer segmento: Enfermeras o cuidadores de adulto mayor (n = 3)
 
-| Característica                             | Resultado                                                      |                        Porcentaje |
-| ------------------------------------------ | -------------------------------------------------------------- | --------------------------------: |
-| Rango de edad                              | 25 a 52 años; dos de tres entrevistados superan los 50 años    |                67 % mayores de 50 |
-| Distrito                                   | San Miguel, Independencia y Ventanilla                         | 100 % Lima Metropolitana y Callao |
-| Formación                                  | Una enfermera titulada y dos cuidadores sin título profesional |                     33 % titulada |
-| Sistema operativo del celular              | Android (Huawei, Motorola) en los casos reportados             |     100 % de los casos reportados |
-| Registro de información en papel           | Kardex, cuaderno, pizarra o agenda                             |                             100 % |
-| Uso del celular para recordar actividades  | Alarmas o fechas en el celular                                 |                              67 % |
-| Comunicación con la familia                | WhatsApp, llamadas y mensajes de texto                         |       100 % por medios informales |
-| Uso previo de aplicaciones de salud        | Ninguno reportado                                              |                               0 % |
-| Disposición a usar una herramienta digital | Todos la consideran útil                                       |                             100 % |
+| Característica | Resultado | Porcentaje |
+| --- | --- | ---: |
+| Rango de edad | 25 a 52 años; dos de tres entrevistados superan los 50 años | 67 % mayores de 50 |
+| Distrito | San Miguel, Independencia y Ventanilla | 100 % Lima Metropolitana y Callao |
+| Formación | Una enfermera titulada y dos cuidadores sin título profesional | 33 % titulada |
+| Sistema operativo del celular | Android (Huawei, Motorola) en los casos reportados | 100 % de los casos reportados |
+| Registro de información en papel | Kardex, cuaderno, pizarra o agenda | 100 % |
+| Uso del celular para recordar actividades | Alarmas o fechas en el celular | 67 % |
+| Comunicación con la familia | WhatsApp, llamadas y mensajes de texto | 100 % por medios informales |
+| Uso previo de aplicaciones de salud | Ninguno reportado | 0 % |
+| Disposición a usar una herramienta digital | Todos la consideran útil | 100 % |
 
 **Hallazgos principales.** El registro en papel es universal en el segmento, lo que confirma que Vitalita compite contra un hábito y no contra otro producto. El Kardex aparece como la estructura de referencia del personal de enfermería, por lo que el módulo de registro debe inspirarse en él. La dificultad común no es solo registrar, sino recordar: cuando el estado del paciente cambia, aumentan las indicaciones y las alarmas genéricas del celular no permiten distinguir a qué actividad corresponden.
 
 #### Segundo segmento: Familiares del adulto mayor (n = 3)
 
-| Característica                                     | Resultado                                                |               Porcentaje |
-| -------------------------------------------------- | -------------------------------------------------------- | -----------------------: |
-| Rango de edad                                      | 24 a 43 años en los casos con datos                      |   [actualizar con Mateo] |
-| Distrito                                           | San Borja, Independencia, Surquillo                      | 100 % Lima Metropolitana |
-| Canal principal de información                     | WhatsApp                                                 |                     95 % |
-| Información dispersa entre mensajes, fotos y papel | Reportado como problema                                  |                     95 % |
-| Dificultad para acceder a documentos médicos       | Resultados de laboratorio, epicrisis, historias clínicas |                     88 % |
-| Interés en un lugar único de consulta              | Lo consideran útil                                       |                     92 % |
+| Característica | Resultado | Porcentaje |
+| --- | --- | ---: |
+| Rango de edad | 24 a 43 años | — |
+| Distrito | San Borja, Independencia y Surquillo | 100 % Lima Metropolitana |
+| Uso de WhatsApp como canal de comunicación | Los tres entrevistados utilizan WhatsApp para mantenerse informados | 100 % |
+| Información dispersa entre mensajes, fotos y papel | Dos entrevistados reportan dificultades relacionadas con la dispersión de información | 67 % |
+| Dificultad para acceder a documentos médicos | Problemas para localizar o conseguir resultados de exámenes, registros de citas e historias clínicas | 100 % |
+| Interés en un lugar único de consulta | Los tres entrevistados consideran útil una plataforma que centralice la información | 100 % |
+| Frecuencia de seguimiento del adulto mayor | Los tres entrevistados se mantienen informados diariamente | 100 % |
 
-**Hallazgos principales.** El familiar depende de lo que la cuidadora recuerde comunicar. El canal es WhatsApp, y la información útil queda enterrada entre conversaciones: el caso de los resultados de laboratorio que tomaron dos días en encontrarse resume el problema que Vitalita resuelve.
+**Hallazgos principales.** Los familiares necesitan mantenerse
+informados sobre el estado de salud del adulto mayor,
+especialmente en relación con la administración de medicamentos,
+los signos vitales, las citas médicas y los resultados de
+exámenes.
 
-# 2.3. Needfinding
+WhatsApp constituye un canal habitual de comunicación entre
+los familiares y las cuidadoras. Sin embargo, la distribución
+de información entre conversaciones, fotografías, anotaciones
+y documentos físicos dificulta su organización y recuperación.
+Esta problemática se evidencia en el caso de una entrevistada
+que necesitó aproximadamente dos días para localizar un
+resultado de laboratorio y en el caso de Mateo, cuya familia
+presenta dificultades para encontrar documentos de citas
+anteriores.
+
+Asimismo, se identificaron dificultades para acceder a
+documentación médica emitida por establecimientos de salud,
+como historias clínicas e informes hospitalarios.
+
+Los tres entrevistados consideran beneficiosa una solución
+digital que permita centralizar y consultar la información
+del adulto mayor. También se identificó la necesidad de
+proporcionar una interfaz intuitiva, con accesos sencillos
+a los registros más relevantes, considerando los distintos
+niveles de familiaridad de los usuarios con la tecnología.
+
+Los resultados respaldan la propuesta de valor de Vitalita
+y orientan el desarrollo de funcionalidades relacionadas
+con el historial del adulto mayor, el seguimiento diario,
+la gestión de medicamentos y la consulta de información
+por parte de familiares autorizados.
+
+Los porcentajes presentados corresponden exclusivamente
+a la muestra de tres entrevistados y no representan una
+generalización estadística de la población objetivo.
+
+## 2.3. Needfinding
 
 ### 2.3.1. User Personas
 
@@ -691,6 +884,38 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 ### 2.3.3. User Journey Mapping.
 
+El Journey Mapping conecta los hallazgos de entrevistas con los momentos críticos de cada segmento. Las oportunidades identificadas se convierten en historias del Product Backlog.
+
+Cada tabla se acompaña de su diagrama. El puntaje del 1 al 5 que usa el diagrama es una lectura cualitativa de la emoción registrada en la tabla, no una medición; las acciones se abrevian para que sean legibles.
+
+#### Enfermera o cuidadora
+
+| Etapa | Acción | Necesidad o dificultad | Emoción | Oportunidad para Vitalita |
+| --- | --- | --- | --- | --- |
+| Inicio del turno | Revisa cuadernos, mensajes y pendientes | La información está distribuida y puede quedar desactualizada | Preocupación | Resumen único por adulto mayor y recordatorios priorizados |
+| Registro diario | Anota signos vitales, medicación y observaciones | Repetición de datos y riesgo de omisiones | Tensión | Formularios guiados, validación y línea de tiempo |
+| Coordinación clínica | Registra citas, exámenes y evidencias | Resultados y fotografías quedan en canales distintos | Sobrecarga | Historial clínico centralizado con evidencias |
+| Comunicación | Informa novedades a familiares | Debe responder las mismas preguntas varias veces | Fatiga | Panel familiar de solo lectura y notificaciones |
+| Emergencia | Busca antecedentes relevantes | El acceso manual consume tiempo crítico | Urgencia | Resumen de emergencia exportable en PDF |
+
+![Journey de la cuidadora](assets/images/ux/journey-caregiver.png)
+
+_Figura 4. Journey Map de la enfermera o cuidadora._
+
+#### Familiar del adulto mayor
+
+| Etapa | Acción | Necesidad o dificultad | Emoción | Oportunidad para Vitalita |
+| --- | --- | --- | --- | --- |
+| Invitación | Recibe acceso de la cuidadora | Necesita confiar en el origen y alcance del acceso | Cautela | Registro mediante código de invitación y permisos explícitos |
+| Consulta diaria | Pregunta por el estado del adulto mayor | Depende de llamadas o mensajes sin contexto completo | Ansiedad | Dashboard actualizado de solo lectura |
+| Seguimiento clínico | Revisa citas, exámenes y medicación | La información histórica es difícil de comparar | Incertidumbre | Historial filtrable por fecha y categoría |
+| Cambio relevante | Espera aviso de una novedad | Puede enterarse tarde de un evento importante | Preocupación | Notificaciones dentro de la aplicación |
+| Emergencia | Comparte antecedentes con personal médico | Debe reunir datos desde varias fuentes | Urgencia | Resumen clínico consolidado y exportable |
+
+![Journey del familiar](assets/images/ux/journey-family.png)
+
+_Figura 5. Journey Map del familiar del adulto mayor._
+
 ### 2.3.4. Empathy Mapping.
 
 ### **Primer segmento objetivo:**
@@ -701,7 +926,7 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 ![Empathy Mapping Renzo](assets/images/figures/EmpMap-Renzo.png)
 
-# 2.4. Big Picture EventStorming.
+## 2.4. Big Picture EventStorming.
 
 ![Big Picture EventStorming](assets/images/diagrams/bigevent.png)
 
@@ -719,7 +944,7 @@ Asimismo, se identificaron reglas de negocio relevantes. Por ejemplo, cuando se 
 
 Durante el análisis se detectaron tres hotspots, resueltos posteriormente en el diseño. El primero correspondía a los permisos de cada rol, definidos luego como un rol operativo para la cuidadora y un rol de solo lectura para el familiar. El segundo, al canal de notificaciones, resuelto mediante notificaciones dentro de la aplicación y correo electrónico. El tercero, a la pasarela de pagos, resuelto con Culqi por su soporte de tarjetas, Yape y pago en efectivo en el mercado peruano.
 
-# 2.5. Ubiquitous Language.
+## 2.5. Ubiquitous Language.
 
 El presente glosario reúne los términos del dominio del cuidado del adulto mayor que el equipo utiliza de forma consistente en la documentación, el modelado y la implementación de Vitalita. Los términos provienen del análisis del dominio y de las entrevistas realizadas a enfermeras y cuidadoras, y su definición busca eliminar ambigüedades en la comunicación entre los miembros del equipo y los stakeholders.
 
@@ -771,70 +996,70 @@ El presente glosario reúne los términos del dominio del cuidado del adulto may
 
 ### Epics
 
-| Epic ID | Epic                                              | Alcance                                                                                         |
-| ------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| EP01    | Descubrimiento de servicios y acceso de usuarios  | Landing Page, idioma, términos, registro, inicio de sesión y acceso de cuidadoras y familiares. |
-| EP02    | Gestión de adultos mayores y perfiles             | Registro de adultos mayores, perfiles, familiares autorizados y gestión de múltiples pacientes. |
-| EP03    | Registros de salud y seguimiento diario           | Reportes diarios, signos vitales, medicación, citas, exámenes, evidencias y terapias.           |
-| EP04    | Seguimiento familiar, planificación y emergencias | Panel familiar, historial, calendario, recordatorios, notificaciones y resumen de emergencia.   |
-| EP05    | Gestión de suscripciones y pagos                  | Planes, suscripción, pagos y estado de la suscripción.                                          |
-| EP06    | Servicios RESTful de Vitalita API                 | Technical Stories para los endpoints de cada bounded context.                                   |
+| Epic ID | Epic | Alcance |
+| --- | --- | --- |
+| EP01 | Descubrimiento de servicios y acceso de usuarios | Landing Page, idioma, términos, registro, inicio de sesión y acceso de cuidadoras y familiares. |
+| EP02 | Gestión de adultos mayores y perfiles | Registro de adultos mayores, perfiles, familiares autorizados y gestión de múltiples pacientes. |
+| EP03 | Registros de salud y seguimiento diario | Reportes diarios, signos vitales, medicación, citas, exámenes, evidencias y terapias. |
+| EP04 | Seguimiento familiar, planificación y emergencias | Panel familiar, historial, calendario, recordatorios, notificaciones y resumen de emergencia. |
+| EP05 | Gestión de suscripciones y pagos | Planes, suscripción, pagos y estado de la suscripción. |
+| EP06 | Servicios RESTful de Vitalita API | Technical Stories para los endpoints de cada bounded context. |
 
 ### User Stories
 
-| User Story ID | Título                                                      | Descripción                                                                                                                                                                                                            | Criterios de Aceptación                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Epic ID |
-| ------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| US01          | Conocer la propuesta de valor de Vitalita                   | Como visitante, deseo conocer el propósito y los beneficios de Vitalita para determinar si la solución responde a mis necesidades de seguimiento del cuidado de un adulto mayor.                                       | **Escenario 1: Consulta general del servicio**<br>**Given** un visitante accede al sitio público de Vitalita<br>**When** consulta la información general del servicio<br>**Then** la información presenta el problema que aborda Vitalita, los segmentos a los que se dirige y los beneficios principales de la solución.<br><br>**Escenario 2: Identificación con un segmento objetivo**<br>**Given** un visitante pertenece al segmento de cuidadoras, enfermeras o familiares de un adulto mayor<br>**When** revisa la propuesta de valor del servicio<br>**Then** puede identificar cómo Vitalita contribuye a organizar el seguimiento y a centralizar la información del adulto mayor.                                                                                                                                 | EP01    |
-| US02          | Consultar las funcionalidades principales                   | Como visitante, deseo conocer las funcionalidades principales de Vitalita para comprender qué actividades de cuidado y seguimiento puede apoyar la plataforma.                                                         | **Escenario 1: Revisión de capacidades del producto**<br>**Given** un visitante consulta la información funcional de Vitalita<br>**When** revisa las capacidades disponibles<br>**Then** se describen el registro de adultos mayores, citas, exámenes, seguimiento diario, recordatorios, acceso familiar e informe de emergencia.<br><br>**Escenario 2: Diferenciación de responsabilidades**<br>**Given** un visitante revisa las funcionalidades del servicio<br>**When** compara las acciones disponibles para cuidadoras y familiares<br>**Then** la información distingue que la cuidadora registra el seguimiento y que el familiar accede principalmente en modalidad de consulta.                                                                                                                                   | EP01    |
-| US03          | Consultar los planes del servicio                           | Como visitante, deseo conocer los planes de Vitalita para evaluar las condiciones de acceso antes de registrarme o contratar una suscripción.                                                                          | **Escenario 1: Consulta de alternativas de suscripción**<br>**Given** un visitante evalúa contratar Vitalita<br>**When** consulta los planes disponibles<br>**Then** puede conocer las modalidades vigentes, sus condiciones de uso y las capacidades asociadas a cada plan.<br><br>**Escenario 2: Identificación de modalidad freemium**<br>**Given** un visitante busca probar Vitalita sin contratar inicialmente un plan de pago<br>**When** consulta las condiciones del servicio<br>**Then** puede identificar la existencia de una modalidad freemium y sus limitaciones frente a los planes de pago.                                                                                                                                                                                                                 | EP01    |
-| US04          | Acceder a la experiencia web desde cada segmento            | Como visitante, deseo acceder desde el Landing Page a la vista de la aplicación web correspondiente a mi segmento para registrarme o iniciar sesión.                                                                   | **Escenario 1: Acceso desde el call-to-action para cuidadoras**<br>**Given** un visitante del segmento de cuidadoras revisa el Landing Page<br>**When** selecciona el call-to-action dirigido a cuidadoras<br>**Then** la aplicación web presenta el registro de cuenta de cuidadora.<br><br>**Escenario 2: Acceso desde el call-to-action para familiares**<br>**Given** un visitante del segmento de familiares revisa el Landing Page<br>**When** selecciona el call-to-action dirigido a familiares<br>**Then** la aplicación web presenta el acceso para familiares con invitación.                                                                                                                                                                                                                                     | EP01    |
-| US05          | Registrar una cuenta de cuidadora o enfermera               | Como cuidadora o enfermera, deseo crear una cuenta en Vitalita para gestionar de forma centralizada la información de los adultos mayores que tengo a cargo.                                                           | **Escenario 1: Registro satisfactorio**<br>**Given** una cuidadora o enfermera proporciona los datos obligatorios válidos y no existe una cuenta asociada a su identidad de acceso<br>**When** solicita crear su cuenta<br>**Then** el sistema registra la cuenta y le asigna el rol operativo de cuidadora o enfermera.<br><br>**Escenario 2: Registro de cuenta existente**<br>**Given** una cuidadora o enfermera intenta registrarse con una identidad de acceso ya asociada a una cuenta<br>**When** solicita crear una nueva cuenta<br>**Then** el sistema no crea una cuenta duplicada e informa que ya existe un registro asociado.                                                                                                                                                                                  | EP01    |
-| US06          | Iniciar sesión con permisos según el rol                    | Como usuario registrado, deseo iniciar sesión en Vitalita para acceder únicamente a las operaciones permitidas para mi rol.                                                                                            | **Escenario 1: Autenticación válida**<br>**Given** un usuario registrado proporciona credenciales válidas<br>**When** solicita iniciar sesión<br>**Then** el sistema autentica al usuario y aplica los permisos correspondientes a su rol.<br><br>**Escenario 2: Autenticación inválida**<br>**Given** un usuario proporciona credenciales que no corresponden a una cuenta válida<br>**When** solicita iniciar sesión<br>**Then** el sistema rechaza el acceso y no expone información de los adultos mayores registrados.                                                                                                                                                                                                                                                                                                  | EP01    |
-| US07          | Registrar un adulto mayor                                   | Como cuidadora o enfermera, deseo registrar a un adulto mayor para iniciar su seguimiento dentro de Vitalita.                                                                                                          | **Escenario 1: Registro válido de adulto mayor**<br>**Given** una cuidadora autenticada cuenta con autorización para gestionar un nuevo adulto mayor<br>**When** registra los datos básicos de cuidado requeridos<br>**Then** el sistema crea el perfil del adulto mayor y lo asocia a la cuidadora responsable.<br><br>**Escenario 2: Datos obligatorios incompletos**<br>**Given** una cuidadora intenta registrar un adulto mayor sin completar los datos obligatorios<br>**When** solicita guardar el registro<br>**Then** el sistema no crea el perfil hasta que la información requerida sea completada correctamente.                                                                                                                                                                                                 | EP02    |
-| US08          | Consultar el perfil de un adulto mayor                      | Como cuidadora o enfermera, deseo consultar el perfil de un adulto mayor a mi cargo para revisar sus datos básicos y antecedentes disponibles antes de realizar el seguimiento.                                        | **Escenario 1: Consulta de paciente asociado**<br>**Given** una cuidadora tiene asociado un adulto mayor<br>**When** consulta su perfil<br>**Then** el sistema proporciona los datos básicos y la información de cuidado disponible correspondiente a ese adulto mayor.<br><br>**Escenario 2: Consulta de paciente no asociado**<br>**Given** una cuidadora intenta consultar un adulto mayor que no está asociado a su cuenta<br>**When** solicita acceder a su perfil<br>**Then** el sistema impide el acceso a la información del adulto mayor.                                                                                                                                                                                                                                                                           | EP02    |
-| US09          | Actualizar los datos básicos del adulto mayor               | Como cuidadora o enfermera, deseo actualizar los datos básicos de un adulto mayor para mantener vigente la información utilizada durante su cuidado.                                                                   | **Escenario 1: Actualización válida**<br>**Given** una cuidadora gestiona un adulto mayor registrado<br>**When** modifica datos básicos con valores válidos<br>**Then** el sistema conserva los cambios y mantiene el perfil asociado al mismo adulto mayor.<br><br>**Escenario 2: Actualización con datos inválidos**<br>**Given** una cuidadora intenta actualizar el perfil con información que no cumple las validaciones requeridas<br>**When** solicita registrar los cambios<br>**Then** el sistema no reemplaza la información válida existente por datos inválidos.                                                                                                                                                                                                                                                 | EP02    |
-| US10          | Gestionar múltiples adultos mayores                         | Como cuidadora o enfermera, deseo gestionar más de un adulto mayor desde mi cuenta para organizar el trabajo cuando atiendo a varios pacientes.                                                                        | **Escenario 1: Consulta de varios pacientes**<br>**Given** una cuidadora tiene más de un adulto mayor asociado y su plan permite gestionarlos<br>**When** consulta los adultos mayores a su cargo<br>**Then** el sistema permite identificar y acceder al seguimiento de cada adulto mayor de forma independiente.<br><br>**Escenario 2: Separación de información por paciente**<br>**Given** una cuidadora administra varios adultos mayores<br>**When** registra o consulta información de uno de ellos<br>**Then** el sistema mantiene los registros asociados únicamente al adulto mayor seleccionado.                                                                                                                                                                                                                  | EP02    |
-| US11          | Invitar a un familiar autorizado                            | Como cuidadora o enfermera, deseo invitar a un familiar del adulto mayor para que pueda consultar su seguimiento sin depender de reportes manuales constantes.                                                         | **Escenario 1: Invitación de familiar**<br>**Given** una cuidadora gestiona un adulto mayor registrado<br>**When** asocia a un familiar autorizado con el adulto mayor<br>**Then** el sistema registra la relación y habilita al familiar para consultar el seguimiento correspondiente.<br><br>**Escenario 2: Permisos de solo lectura**<br>**Given** un familiar se encuentra asociado a un adulto mayor mediante una invitación válida<br>**When** accede a la información del seguimiento<br>**Then** el sistema permite la consulta y restringe la modificación de los registros creados por la cuidadora.                                                                                                                                                                                                              | EP02    |
-| US13          | Registrar un reporte diario                                 | Como cuidadora o enfermera, deseo registrar el estado diario del adulto mayor para conservar un seguimiento ordenado de su evolución durante la jornada.                                                               | **Escenario 1: Registro del estado diario**<br>**Given** una cuidadora tiene asociado un adulto mayor<br>**When** registra observaciones, estado de ánimo y demás información diaria requerida<br>**Then** el sistema guarda el reporte con su fecha y lo vincula al historial del adulto mayor.<br><br>**Escenario 2: Consulta posterior del reporte**<br>**Given** existe un reporte diario registrado para un adulto mayor<br>**When** un usuario autorizado consulta su seguimiento<br>**Then** el sistema incluye el reporte dentro del historial correspondiente al paciente.                                                                                                                                                                                                                                          | EP03    |
-| US14          | Registrar signos vitales                                    | Como cuidadora o enfermera, deseo registrar los signos vitales del adulto mayor para mantener un historial de sus controles durante el cuidado diario.                                                                 | **Escenario 1: Registro de controles válidos**<br>**Given** una cuidadora realiza controles de signos vitales a un adulto mayor<br>**When** registra valores válidos como presión arterial, saturación, frecuencia cardíaca, temperatura o glucosa según corresponda<br>**Then** el sistema conserva los valores asociados al adulto mayor y al momento del registro.<br><br>**Escenario 2: Registro con formato inválido**<br>**Given** una cuidadora intenta registrar un signo vital con un valor que no cumple el formato esperado<br>**When** solicita guardar el control<br>**Then** el sistema no incorpora el dato inválido al historial y solicita su corrección.                                                                                                                                                   | EP03    |
-| US15          | Registrar la administración de medicamentos                 | Como cuidadora o enfermera, deseo registrar la administración de medicamentos para mantener control del horario y reducir el riesgo de duplicidades u olvidos.                                                         | **Escenario 1: Administración registrada**<br>**Given** un adulto mayor tiene una medicación planificada<br>**When** la cuidadora registra que una dosis fue administrada<br>**Then** el sistema conserva la administración con referencia al medicamento, al paciente y al horario correspondiente.<br><br>**Escenario 2: Prevención de duplicidad**<br>**Given** ya existe un registro de administración para la misma medicación y horario<br>**When** se intenta registrar nuevamente la misma administración<br>**Then** el sistema evita que se confirme una duplicidad sin que la situación sea identificada.                                                                                                                                                                                                         | EP03    |
-| US16          | Registrar una cita médica                                   | Como cuidadora o enfermera, deseo registrar las citas médicas del adulto mayor para mantener organizadas las atenciones y consultas programadas.                                                                       | **Escenario 1: Registro de cita**<br>**Given** una cuidadora conoce los datos de una cita médica del adulto mayor<br>**When** registra la fecha, el tipo o especialidad y la información disponible de la cita<br>**Then** el sistema incorpora la cita al seguimiento del adulto mayor.<br><br>**Escenario 2: Consulta de cita registrada**<br>**Given** una cita médica se encuentra registrada para un adulto mayor<br>**When** un usuario autorizado consulta su seguimiento<br>**Then** el sistema proporciona la información vigente de la cita asociada al paciente.                                                                                                                                                                                                                                                  | EP03    |
-| US17          | Registrar el resultado de una cita médica                   | Como cuidadora o enfermera, deseo registrar el resultado y las observaciones posteriores a una cita para conservar las indicaciones relevantes dentro del historial del adulto mayor.                                  | **Escenario 1: Registro posterior a la consulta**<br>**Given** existe una cita médica registrada y la atención ya fue realizada<br>**When** la cuidadora registra el resultado y las observaciones disponibles<br>**Then** el sistema vincula la información a la cita y al historial médico del adulto mayor.<br><br>**Escenario 2: Consulta de resultado**<br>**Given** una cita contiene resultado y observaciones registradas<br>**When** un usuario autorizado consulta el historial del adulto mayor<br>**Then** el sistema presenta la información asociada a esa atención sin modificar el registro original.                                                                                                                                                                                                        | EP03    |
-| US18          | Registrar un examen médico                                  | Como cuidadora o enfermera, deseo registrar los exámenes del adulto mayor para mantener organizadas sus solicitudes, resultados y antecedentes.                                                                        | **Escenario 1: Registro de examen**<br>**Given** una cuidadora dispone de información sobre un examen indicado o realizado<br>**When** registra los datos disponibles del examen<br>**Then** el sistema incorpora el examen al historial del adulto mayor.<br><br>**Escenario 2: Seguimiento de resultado pendiente**<br>**Given** un examen se encuentra registrado sin resultado disponible<br>**When** la cuidadora consulta el seguimiento<br>**Then** el sistema mantiene el examen identificado como pendiente hasta que se registre su resultado.                                                                                                                                                                                                                                                                     | EP03    |
-| US19          | Adjuntar evidencia fotográfica de un examen                 | Como cuidadora o enfermera, deseo adjuntar evidencia fotográfica a un examen para conservar el respaldo del resultado junto con el registro correspondiente.                                                           | **Escenario 1: Adjunto de evidencia**<br>**Given** existe un examen registrado para un adulto mayor<br>**When** la cuidadora adjunta una evidencia fotográfica válida<br>**Then** el sistema vincula la evidencia al examen y la mantiene asociada al mismo paciente.<br><br>**Escenario 2: Registro sin evidencia inmediata**<br>**Given** la cuidadora registra un examen y todavía no dispone de evidencia fotográfica<br>**When** guarda la información del examen<br>**Then** el sistema permite conservar el examen y adjuntar la evidencia posteriormente.                                                                                                                                                                                                                                                            | EP03    |
-| US20          | Registrar terapias y actividades de cuidado                 | Como cuidadora o enfermera, deseo registrar terapias y actividades de cuidado para mantener trazabilidad de las acciones realizadas durante la atención diaria.                                                        | **Escenario 1: Registro de actividad de cuidado**<br>**Given** un adulto mayor tiene una terapia o actividad de cuidado realizada<br>**When** la cuidadora registra la actividad y la fecha correspondiente<br>**Then** el sistema incorpora la actividad al seguimiento del adulto mayor.<br><br>**Escenario 2: Consulta de actividades previas**<br>**Given** existen terapias o actividades registradas para un adulto mayor<br>**When** un usuario autorizado consulta su historial<br>**Then** el sistema permite conocer las actividades registradas y su relación con el paciente.                                                                                                                                                                                                                                    | EP03    |
-| US22          | Consultar el panel familiar de solo lectura                 | Como familiar autorizado, deseo consultar el seguimiento del adulto mayor para mantenerme informado sin depender de llamadas o mensajes constantes a la cuidadora.                                                     | **Escenario 1: Consulta de seguimiento autorizado**<br>**Given** un familiar está asociado a un adulto mayor<br>**When** consulta su seguimiento<br>**Then** el sistema proporciona la información disponible sobre reportes recientes, citas, exámenes y demás registros autorizados.<br><br>**Escenario 2: Restricción de modificación**<br>**Given** un familiar consulta la información de un adulto mayor asociado<br>**When** intenta modificar un registro creado por la cuidadora<br>**Then** el sistema impide la modificación porque el acceso del familiar es de solo lectura.                                                                                                                                                                                                                                    | EP04    |
-| US23          | Consultar el historial centralizado del adulto mayor        | Como familiar autorizado, deseo consultar un historial centralizado para localizar rápidamente la información médica y de seguimiento que actualmente puede quedar dispersa entre mensajes, fotos o registros físicos. | **Escenario 1: Consulta de historial consolidado**<br>**Given** un familiar está autorizado a consultar a un adulto mayor<br>**When** solicita revisar su historial<br>**Then** el sistema reúne los registros de seguimiento disponibles correspondientes únicamente a ese adulto mayor.<br><br>**Escenario 2: Localización de información previa**<br>**Given** existen citas, exámenes, resultados o reportes previamente registrados<br>**When** el familiar consulta el historial del adulto mayor<br>**Then** el sistema permite recuperar esos antecedentes sin depender de mensajes enviados por la cuidadora.                                                                                                                                                                                                       | EP04    |
-| US24          | Recibir notificaciones ante actualizaciones relevantes      | Como familiar autorizado, deseo recibir notificaciones sobre cambios relevantes en el seguimiento para conocer oportunamente situaciones que requieran mi atención.                                                    | **Escenario 1: Generación de notificación relevante**<br>**Given** una cuidadora registra una actualización clasificada como relevante para un adulto mayor<br>**When** el sistema procesa el nuevo registro<br>**Then** se genera una notificación para los familiares autorizados asociados al adulto mayor.<br><br>**Escenario 2: Protección de destinatarios**<br>**Given** una persona no está asociada al adulto mayor<br>**When** se genera una notificación sobre su seguimiento<br>**Then** el sistema no dirige la notificación a esa persona.                                                                                                                                                                                                                                                                     | EP04    |
-| US25          | Recibir recordatorios automáticos de actividades pendientes | Como cuidadora o enfermera, deseo recibir recordatorios sobre citas, terapias y actividades pendientes para reducir el riesgo de olvidos durante el cuidado del adulto mayor.                                          | **Escenario 1: Recordatorio de actividad próxima**<br>**Given** existe una cita, terapia o actividad pendiente con fecha programada<br>**When** se aproxima el momento correspondiente según la regla de anticipación definida<br>**Then** el sistema genera un recordatorio asociado al adulto mayor y a la actividad pendiente.<br><br>**Escenario 2: Actividad completada**<br>**Given** una actividad pendiente ya fue registrada como realizada<br>**When** el sistema evalúa los recordatorios asociados<br>**Then** no genera un nuevo recordatorio para esa actividad.<br><br>**Escenario 3: Recordatorio revisado**<br>**Given** una cuidadora tiene un recordatorio pendiente<br>**When** lo marca como revisado<br>**Then** el recordatorio deja de figurar entre los pendientes y conserva la fecha de revisión. | EP04    |
-| US26          | Consultar el resumen de emergencia                          | Como cuidadora o familiar autorizado, deseo consultar un resumen de emergencia del adulto mayor para disponer de su información clínica relevante al acudir a una clínica u hospital.                                  | **Escenario 1: Consulta del resumen**<br>**Given** un usuario autorizado gestiona o consulta a un adulto mayor<br>**When** solicita su resumen de emergencia<br>**Then** el sistema presenta sus datos personales, alergias, enfermedades crónicas, medicación vigente, últimos signos vitales y exámenes recientes.<br><br>**Escenario 2: Correspondencia del paciente**<br>**Given** un usuario autorizado gestiona o consulta a más de un adulto mayor<br>**When** solicita el resumen de uno de ellos<br>**Then** el resumen contiene únicamente la información del adulto mayor seleccionado.                                                                                                                                                                                                                           | EP04    |
-| US28          | Seleccionar un plan de suscripción                          | Como cuidadora o enfermera, deseo seleccionar el plan de Vitalita que se ajuste a mi forma de trabajo para acceder a las capacidades correspondientes a mi nivel de uso.                                               | **Escenario 1: Selección de plan disponible**<br>**Given** una cuidadora dispone de una cuenta y consulta los planes vigentes<br>**When** selecciona un plan disponible<br>**Then** el sistema registra la selección y aplica las condiciones correspondientes una vez cumplidos los requisitos de activación.<br><br>**Escenario 2: Respeto de límites del plan**<br>**Given** una cuidadora utiliza un plan con límites definidos, como la cantidad de adultos mayores gestionables<br>**When** intenta realizar una operación que excede esos límites<br>**Then** el sistema mantiene las restricciones correspondientes al plan actual.                                                                                                                                                                                  | EP05    |
-| US29          | Pagar la suscripción mediante la pasarela                   | Como cuidadora o enfermera, deseo pagar mi suscripción mediante la pasarela de pagos para activar o mantener el plan contratado.                                                                                       | **Escenario 1: Pago confirmado**<br>**Given** una cuidadora selecciona un plan de pago<br>**When** la pasarela confirma la transacción<br>**Then** el sistema registra el pago y activa la suscripción del plan contratado.<br><br>**Escenario 2: Pago no confirmado**<br>**Given** una cuidadora inicia el pago de una suscripción<br>**When** la transacción es rechazada o cancelada<br>**Then** el sistema no activa la suscripción e informa que el pago no fue completado.                                                                                                                                                                                                                                                                                                                                             | EP05    |
-| US31          | Crear cuenta de familiar mediante invitación                | Como familiar invitado, deseo crear mi cuenta a partir de la invitación recibida para consultar el seguimiento del adulto mayor.                                                                                       | **Escenario 1: Invitación vigente**<br>**Given** un familiar recibió una invitación vigente<br>**When** registra sus datos obligatorios desde la invitación<br>**Then** el sistema crea su cuenta con rol de familiar y lo asocia al adulto mayor en modalidad de solo lectura.<br><br>**Escenario 2: Invitación vencida o revocada**<br>**Given** un familiar intenta usar una invitación vencida o revocada<br>**When** solicita crear su cuenta<br>**Then** el sistema no crea la cuenta e informa que la invitación no es válida.                                                                                                                                                                                                                                                                                        | EP01    |
-| US32          | Gestionar los familiares autorizados                        | Como cuidadora o enfermera, deseo consultar y revocar los accesos de los familiares para controlar quién ve la información del adulto mayor.                                                                           | **Escenario 1: Consulta de familiares**<br>**Given** una cuidadora gestiona un adulto mayor con familiares autorizados<br>**When** consulta los familiares asociados<br>**Then** el sistema presenta cada familiar con su parentesco y el estado de su acceso.<br><br>**Escenario 2: Revocación de acceso**<br>**Given** un familiar tiene acceso activo a un adulto mayor<br>**When** la cuidadora revoca ese acceso<br>**Then** el familiar deja de consultar la información del adulto mayor.                                                                                                                                                                                                                                                                                                                             | EP02    |
-| US33          | Consultar el calendario de actividades                      | Como cuidadora o enfermera, deseo consultar en un calendario las citas, terapias y recordatorios para organizar la jornada del adulto mayor.                                                                           | **Escenario 1: Consulta mensual**<br>**Given** un adulto mayor tiene citas, terapias o recordatorios programados<br>**When** la cuidadora consulta el calendario de un mes<br>**Then** el sistema presenta las actividades ordenadas por fecha e identificadas por tipo.<br><br>**Escenario 2: Día sin actividades**<br>**Given** un día no tiene actividades programadas<br>**When** la cuidadora consulta ese día<br>**Then** el sistema indica que no existen actividades registradas.                                                                                                                                                                                                                                                                                                                                    | EP04    |
-| US34          | Crear un recordatorio personalizado                         | Como cuidadora o enfermera, deseo crear recordatorios propios para no olvidar actividades que no provienen de una cita o examen.                                                                                       | **Escenario 1: Recordatorio válido**<br>**Given** una cuidadora gestiona un adulto mayor<br>**When** registra un recordatorio con mensaje y fecha futura<br>**Then** el sistema programa el recordatorio como pendiente.<br><br>**Escenario 2: Fecha pasada**<br>**Given** una cuidadora registra un recordatorio con fecha pasada<br>**When** solicita guardarlo<br>**Then** el sistema no programa el recordatorio e informa que la fecha no es válida.                                                                                                                                                                                                                                                                                                                                                                    | EP04    |
-| US35          | Actualizar mi perfil profesional                            | Como cuidadora o enfermera, deseo mantener actualizado mi perfil profesional para que los familiares conozcan quién cuida al adulto mayor.                                                                             | **Escenario 1: Actualización válida**<br>**Given** una cuidadora autenticada<br>**When** actualiza su título profesional, teléfono o certificaciones con datos válidos<br>**Then** el sistema conserva los cambios en su perfil.<br><br>**Escenario 2: Datos incompletos**<br>**Given** una cuidadora deja vacío un dato obligatorio de su perfil<br>**When** solicita guardar los cambios<br>**Then** el sistema no reemplaza la información vigente y solicita completar el dato.                                                                                                                                                                                                                                                                                                                                          | EP02    |
-| US36          | Filtrar el historial del adulto mayor                       | Como familiar autorizado, deseo filtrar el historial por tipo, fecha o palabra clave para encontrar rápidamente un registro específico.                                                                                | **Escenario 1: Filtro con resultados**<br>**Given** el historial contiene registros de distintos tipos<br>**When** el familiar aplica un filtro de tipo y rango de fechas<br>**Then** el sistema presenta solo los registros que cumplen ambos criterios.<br><br>**Escenario 2: Filtro sin resultados**<br>**Given** ningún registro cumple el filtro aplicado<br>**When** el familiar consulta el historial<br>**Then** el sistema indica que no se encontraron registros.                                                                                                                                                                                                                                                                                                                                                  | EP04    |
-| US37          | Exportar el resumen de emergencia en PDF                    | Como cuidadora o familiar autorizado, deseo exportar el resumen de emergencia en PDF para presentarlo en una clínica sin depender de la conexión a internet.                                                           | **Escenario 1: Exportación**<br>**Given** existe un resumen de emergencia del adulto mayor<br>**When** el usuario solicita exportarlo<br>**Then** el sistema genera un PDF con datos del paciente, alergias, medicación vigente, últimos signos vitales y exámenes recientes.<br><br>**Escenario 2: Información incompleta**<br>**Given** el adulto mayor no tiene alergias o medicación registradas<br>**When** el usuario exporta el resumen<br>**Then** el documento indica "Sin registros" en esas secciones en lugar de omitirlas.                                                                                                                                                                                                                                                                                      | EP04    |
-| US38          | Consultar el estado de mi suscripción y pagos               | Como cuidadora o enfermera, deseo consultar el estado de mi plan y mis pagos para saber hasta cuándo tengo acceso a las funcionalidades contratadas.                                                                   | **Escenario 1: Suscripción activa**<br>**Given** una cuidadora tiene una suscripción activa<br>**When** consulta su suscripción<br>**Then** el sistema presenta el plan, la fecha de vencimiento y los pagos realizados.<br><br>**Escenario 2: Suscripción vencida**<br>**Given** la suscripción de una cuidadora venció<br>**When** consulta su suscripción<br>**Then** el sistema indica el vencimiento y las funcionalidades restringidas.                                                                                                                                                                                                                                                                                                                                                                                | EP05    |
-| US39          | Cambiar el idioma del sitio                                 | Como visitante, deseo cambiar el idioma del sitio para comprender la propuesta de Vitalita en mi idioma de preferencia.                                                                                                | **Escenario 1: Cambio de idioma**<br>**Given** un visitante navega el Landing Page en inglés<br>**When** selecciona español<br>**Then** todas las secciones, botones y enlaces del sitio se presentan en español.<br><br>**Escenario 2: Idioma por defecto**<br>**Given** un visitante accede por primera vez<br>**When** el sitio carga<br>**Then** el contenido se presenta en inglés como idioma predeterminado.                                                                                                                                                                                                                                                                                                                                                                                                          | EP01    |
-| US40          | Consultar los términos y condiciones                        | Como visitante, deseo consultar los términos y condiciones y la política de privacidad para conocer cómo se usan los datos de salud antes de registrarme.                                                              | **Escenario 1: Acceso desde el footer**<br>**Given** un visitante revisa el footer del sitio<br>**When** selecciona Términos y condiciones o Política de privacidad<br>**Then** el sistema presenta el documento en el idioma activo.<br><br>**Escenario 2: Consistencia con la aplicación**<br>**Given** un usuario revisa el footer de la aplicación web<br>**When** selecciona Términos y condiciones<br>**Then** el sistema presenta el mismo documento publicado en el Landing Page.                                                                                                                                                                                                                                                                                                                                    | EP01    |
+| User Story ID | Título | Descripción | Criterios de Aceptación | Epic ID |
+| --- | --- | --- | --- | --- |
+| US01 | Conocer la propuesta de valor de Vitalita | Como visitante, deseo conocer el propósito y los beneficios de Vitalita para determinar si la solución responde a mis necesidades de seguimiento del cuidado de un adulto mayor. | **Escenario 1: Consulta general del servicio**<br>**Given** un visitante accede al sitio público de Vitalita<br>**When** consulta la información general del servicio<br>**Then** la información presenta el problema que aborda Vitalita, los segmentos a los que se dirige y los beneficios principales de la solución.<br><br>**Escenario 2: Identificación con un segmento objetivo**<br>**Given** un visitante pertenece al segmento de cuidadoras, enfermeras o familiares de un adulto mayor<br>**When** revisa la propuesta de valor del servicio<br>**Then** puede identificar cómo Vitalita contribuye a organizar el seguimiento y a centralizar la información del adulto mayor. | EP01 |
+| US02 | Consultar las funcionalidades principales | Como visitante, deseo conocer las funcionalidades principales de Vitalita para comprender qué actividades de cuidado y seguimiento puede apoyar la plataforma. | **Escenario 1: Revisión de capacidades del producto**<br>**Given** un visitante consulta la información funcional de Vitalita<br>**When** revisa las capacidades disponibles<br>**Then** se describen el registro de adultos mayores, citas, exámenes, seguimiento diario, recordatorios, acceso familiar e informe de emergencia.<br><br>**Escenario 2: Diferenciación de responsabilidades**<br>**Given** un visitante revisa las funcionalidades del servicio<br>**When** compara las acciones disponibles para cuidadoras y familiares<br>**Then** la información distingue que la cuidadora registra el seguimiento y que el familiar accede principalmente en modalidad de consulta. | EP01 |
+| US03 | Consultar los planes del servicio | Como visitante, deseo conocer los planes de Vitalita para evaluar las condiciones de acceso antes de registrarme o contratar una suscripción. | **Escenario 1: Consulta de alternativas de suscripción**<br>**Given** un visitante evalúa contratar Vitalita<br>**When** consulta los planes disponibles<br>**Then** puede conocer las modalidades vigentes, sus condiciones de uso y las capacidades asociadas a cada plan.<br><br>**Escenario 2: Identificación de modalidad freemium**<br>**Given** un visitante busca probar Vitalita sin contratar inicialmente un plan de pago<br>**When** consulta las condiciones del servicio<br>**Then** puede identificar la existencia de una modalidad freemium y sus limitaciones frente a los planes de pago. | EP01 |
+| US04 | Acceder a la experiencia web desde cada segmento | Como visitante, deseo acceder desde el Landing Page a la vista de la aplicación web correspondiente a mi segmento para registrarme o iniciar sesión. | **Escenario 1: Acceso desde el call-to-action para cuidadoras**<br>**Given** un visitante del segmento de cuidadoras revisa el Landing Page<br>**When** selecciona el call-to-action dirigido a cuidadoras<br>**Then** la aplicación web presenta el registro de cuenta de cuidadora.<br><br>**Escenario 2: Acceso desde el call-to-action para familiares**<br>**Given** un visitante del segmento de familiares revisa el Landing Page<br>**When** selecciona el call-to-action dirigido a familiares<br>**Then** la aplicación web presenta el acceso para familiares con invitación. | EP01 |
+| US05 | Registrar una cuenta de cuidadora o enfermera | Como cuidadora o enfermera, deseo crear una cuenta en Vitalita para gestionar de forma centralizada la información de los adultos mayores que tengo a cargo. | **Escenario 1: Registro satisfactorio**<br>**Given** una cuidadora o enfermera proporciona los datos obligatorios válidos y no existe una cuenta asociada a su identidad de acceso<br>**When** solicita crear su cuenta<br>**Then** el sistema registra la cuenta y le asigna el rol operativo de cuidadora o enfermera.<br><br>**Escenario 2: Registro de cuenta existente**<br>**Given** una cuidadora o enfermera intenta registrarse con una identidad de acceso ya asociada a una cuenta<br>**When** solicita crear una nueva cuenta<br>**Then** el sistema no crea una cuenta duplicada e informa que ya existe un registro asociado. | EP01 |
+| US06 | Iniciar sesión con permisos según el rol | Como usuario registrado, deseo iniciar sesión en Vitalita para acceder únicamente a las operaciones permitidas para mi rol. | **Escenario 1: Autenticación válida**<br>**Given** un usuario registrado proporciona credenciales válidas<br>**When** solicita iniciar sesión<br>**Then** el sistema autentica al usuario y aplica los permisos correspondientes a su rol.<br><br>**Escenario 2: Autenticación inválida**<br>**Given** un usuario proporciona credenciales que no corresponden a una cuenta válida<br>**When** solicita iniciar sesión<br>**Then** el sistema rechaza el acceso y no expone información de los adultos mayores registrados. | EP01 |
+| US07 | Registrar un adulto mayor | Como cuidadora o enfermera, deseo registrar a un adulto mayor para iniciar su seguimiento dentro de Vitalita. | **Escenario 1: Registro válido de adulto mayor**<br>**Given** una cuidadora autenticada cuenta con autorización para gestionar un nuevo adulto mayor<br>**When** registra los datos básicos de cuidado requeridos<br>**Then** el sistema crea el perfil del adulto mayor y lo asocia a la cuidadora responsable.<br><br>**Escenario 2: Datos obligatorios incompletos**<br>**Given** una cuidadora intenta registrar un adulto mayor sin completar los datos obligatorios<br>**When** solicita guardar el registro<br>**Then** el sistema no crea el perfil hasta que la información requerida sea completada correctamente. | EP02 |
+| US08 | Consultar el perfil de un adulto mayor | Como cuidadora o enfermera, deseo consultar el perfil de un adulto mayor a mi cargo para revisar sus datos básicos y antecedentes disponibles antes de realizar el seguimiento. | **Escenario 1: Consulta de paciente asociado**<br>**Given** una cuidadora tiene asociado un adulto mayor<br>**When** consulta su perfil<br>**Then** el sistema proporciona los datos básicos y la información de cuidado disponible correspondiente a ese adulto mayor.<br><br>**Escenario 2: Consulta de paciente no asociado**<br>**Given** una cuidadora intenta consultar un adulto mayor que no está asociado a su cuenta<br>**When** solicita acceder a su perfil<br>**Then** el sistema impide el acceso a la información del adulto mayor. | EP02 |
+| US09 | Actualizar los datos básicos del adulto mayor | Como cuidadora o enfermera, deseo actualizar los datos básicos de un adulto mayor para mantener vigente la información utilizada durante su cuidado. | **Escenario 1: Actualización válida**<br>**Given** una cuidadora gestiona un adulto mayor registrado<br>**When** modifica datos básicos con valores válidos<br>**Then** el sistema conserva los cambios y mantiene el perfil asociado al mismo adulto mayor.<br><br>**Escenario 2: Actualización con datos inválidos**<br>**Given** una cuidadora intenta actualizar el perfil con información que no cumple las validaciones requeridas<br>**When** solicita registrar los cambios<br>**Then** el sistema no reemplaza la información válida existente por datos inválidos. | EP02 |
+| US10 | Gestionar múltiples adultos mayores | Como cuidadora o enfermera, deseo gestionar más de un adulto mayor desde mi cuenta para organizar el trabajo cuando atiendo a varios pacientes. | **Escenario 1: Consulta de varios pacientes**<br>**Given** una cuidadora tiene más de un adulto mayor asociado y su plan permite gestionarlos<br>**When** consulta los adultos mayores a su cargo<br>**Then** el sistema permite identificar y acceder al seguimiento de cada adulto mayor de forma independiente.<br><br>**Escenario 2: Separación de información por paciente**<br>**Given** una cuidadora administra varios adultos mayores<br>**When** registra o consulta información de uno de ellos<br>**Then** el sistema mantiene los registros asociados únicamente al adulto mayor seleccionado. | EP02 |
+| US11 | Invitar a un familiar autorizado | Como cuidadora o enfermera, deseo invitar a un familiar del adulto mayor para que pueda consultar su seguimiento sin depender de reportes manuales constantes. | **Escenario 1: Invitación de familiar**<br>**Given** una cuidadora gestiona un adulto mayor registrado<br>**When** asocia a un familiar autorizado con el adulto mayor<br>**Then** el sistema registra la relación y habilita al familiar para consultar el seguimiento correspondiente.<br><br>**Escenario 2: Permisos de solo lectura**<br>**Given** un familiar se encuentra asociado a un adulto mayor mediante una invitación válida<br>**When** accede a la información del seguimiento<br>**Then** el sistema permite la consulta y restringe la modificación de los registros creados por la cuidadora. | EP02 |
+| US13 | Registrar un reporte diario | Como cuidadora o enfermera, deseo registrar el estado diario del adulto mayor para conservar un seguimiento ordenado de su evolución durante la jornada. | **Escenario 1: Registro del estado diario**<br>**Given** una cuidadora tiene asociado un adulto mayor<br>**When** registra observaciones, estado de ánimo y demás información diaria requerida<br>**Then** el sistema guarda el reporte con su fecha y lo vincula al historial del adulto mayor.<br><br>**Escenario 2: Consulta posterior del reporte**<br>**Given** existe un reporte diario registrado para un adulto mayor<br>**When** un usuario autorizado consulta su seguimiento<br>**Then** el sistema incluye el reporte dentro del historial correspondiente al paciente. | EP03 |
+| US14 | Registrar signos vitales | Como cuidadora o enfermera, deseo registrar los signos vitales del adulto mayor para mantener un historial de sus controles durante el cuidado diario. | **Escenario 1: Registro de controles válidos**<br>**Given** una cuidadora realiza controles de signos vitales a un adulto mayor<br>**When** registra valores válidos como presión arterial, saturación, frecuencia cardíaca, temperatura o glucosa según corresponda<br>**Then** el sistema conserva los valores asociados al adulto mayor y al momento del registro.<br><br>**Escenario 2: Registro con formato inválido**<br>**Given** una cuidadora intenta registrar un signo vital con un valor que no cumple el formato esperado<br>**When** solicita guardar el control<br>**Then** el sistema no incorpora el dato inválido al historial y solicita su corrección. | EP03 |
+| US15 | Registrar la administración de medicamentos | Como cuidadora o enfermera, deseo registrar la administración de medicamentos para mantener control del horario y reducir el riesgo de duplicidades u olvidos. | **Escenario 1: Administración registrada**<br>**Given** un adulto mayor tiene una medicación planificada<br>**When** la cuidadora registra que una dosis fue administrada<br>**Then** el sistema conserva la administración con referencia al medicamento, al paciente y al horario correspondiente.<br><br>**Escenario 2: Prevención de duplicidad**<br>**Given** ya existe un registro de administración para la misma medicación y horario<br>**When** se intenta registrar nuevamente la misma administración<br>**Then** el sistema evita que se confirme una duplicidad sin que la situación sea identificada. | EP03 |
+| US16 | Registrar una cita médica | Como cuidadora o enfermera, deseo registrar las citas médicas del adulto mayor para mantener organizadas las atenciones y consultas programadas. | **Escenario 1: Registro de cita**<br>**Given** una cuidadora conoce los datos de una cita médica del adulto mayor<br>**When** registra la fecha, el tipo o especialidad y la información disponible de la cita<br>**Then** el sistema incorpora la cita al seguimiento del adulto mayor.<br><br>**Escenario 2: Consulta de cita registrada**<br>**Given** una cita médica se encuentra registrada para un adulto mayor<br>**When** un usuario autorizado consulta su seguimiento<br>**Then** el sistema proporciona la información vigente de la cita asociada al paciente. | EP03 |
+| US17 | Registrar el resultado de una cita médica | Como cuidadora o enfermera, deseo registrar el resultado y las observaciones posteriores a una cita para conservar las indicaciones relevantes dentro del historial del adulto mayor. | **Escenario 1: Registro posterior a la consulta**<br>**Given** existe una cita médica registrada y la atención ya fue realizada<br>**When** la cuidadora registra el resultado y las observaciones disponibles<br>**Then** el sistema vincula la información a la cita y al historial médico del adulto mayor.<br><br>**Escenario 2: Consulta de resultado**<br>**Given** una cita contiene resultado y observaciones registradas<br>**When** un usuario autorizado consulta el historial del adulto mayor<br>**Then** el sistema presenta la información asociada a esa atención sin modificar el registro original. | EP03 |
+| US18 | Registrar un examen médico | Como cuidadora o enfermera, deseo registrar los exámenes del adulto mayor para mantener organizadas sus solicitudes, resultados y antecedentes. | **Escenario 1: Registro de examen**<br>**Given** una cuidadora dispone de información sobre un examen indicado o realizado<br>**When** registra los datos disponibles del examen<br>**Then** el sistema incorpora el examen al historial del adulto mayor.<br><br>**Escenario 2: Seguimiento de resultado pendiente**<br>**Given** un examen se encuentra registrado sin resultado disponible<br>**When** la cuidadora consulta el seguimiento<br>**Then** el sistema mantiene el examen identificado como pendiente hasta que se registre su resultado. | EP03 |
+| US19 | Adjuntar evidencia fotográfica de un examen | Como cuidadora o enfermera, deseo adjuntar evidencia fotográfica a un examen para conservar el respaldo del resultado junto con el registro correspondiente. | **Escenario 1: Adjunto de evidencia**<br>**Given** existe un examen registrado para un adulto mayor<br>**When** la cuidadora adjunta una evidencia fotográfica válida<br>**Then** el sistema vincula la evidencia al examen y la mantiene asociada al mismo paciente.<br><br>**Escenario 2: Registro sin evidencia inmediata**<br>**Given** la cuidadora registra un examen y todavía no dispone de evidencia fotográfica<br>**When** guarda la información del examen<br>**Then** el sistema permite conservar el examen y adjuntar la evidencia posteriormente. | EP03 |
+| US20 | Registrar terapias y actividades de cuidado | Como cuidadora o enfermera, deseo registrar terapias y actividades de cuidado para mantener trazabilidad de las acciones realizadas durante la atención diaria. | **Escenario 1: Registro de actividad de cuidado**<br>**Given** un adulto mayor tiene una terapia o actividad de cuidado realizada<br>**When** la cuidadora registra la actividad y la fecha correspondiente<br>**Then** el sistema incorpora la actividad al seguimiento del adulto mayor.<br><br>**Escenario 2: Consulta de actividades previas**<br>**Given** existen terapias o actividades registradas para un adulto mayor<br>**When** un usuario autorizado consulta su historial<br>**Then** el sistema permite conocer las actividades registradas y su relación con el paciente. | EP03 |
+| US22 | Consultar el panel familiar de solo lectura | Como familiar autorizado, deseo consultar el seguimiento del adulto mayor para mantenerme informado sin depender de llamadas o mensajes constantes a la cuidadora. | **Escenario 1: Consulta de seguimiento autorizado**<br>**Given** un familiar está asociado a un adulto mayor<br>**When** consulta su seguimiento<br>**Then** el sistema proporciona la información disponible sobre reportes recientes, citas, exámenes y demás registros autorizados.<br><br>**Escenario 2: Restricción de modificación**<br>**Given** un familiar consulta la información de un adulto mayor asociado<br>**When** intenta modificar un registro creado por la cuidadora<br>**Then** el sistema impide la modificación porque el acceso del familiar es de solo lectura. | EP04 |
+| US23 | Consultar el historial centralizado del adulto mayor | Como familiar autorizado, deseo consultar un historial centralizado para localizar rápidamente la información médica y de seguimiento que actualmente puede quedar dispersa entre mensajes, fotos o registros físicos. | **Escenario 1: Consulta de historial consolidado**<br>**Given** un familiar está autorizado a consultar a un adulto mayor<br>**When** solicita revisar su historial<br>**Then** el sistema reúne los registros de seguimiento disponibles correspondientes únicamente a ese adulto mayor.<br><br>**Escenario 2: Localización de información previa**<br>**Given** existen citas, exámenes, resultados o reportes previamente registrados<br>**When** el familiar consulta el historial del adulto mayor<br>**Then** el sistema permite recuperar esos antecedentes sin depender de mensajes enviados por la cuidadora. | EP04 |
+| US24 | Recibir notificaciones ante actualizaciones relevantes | Como familiar autorizado, deseo recibir notificaciones sobre cambios relevantes en el seguimiento para conocer oportunamente situaciones que requieran mi atención. | **Escenario 1: Generación de notificación relevante**<br>**Given** una cuidadora registra una actualización clasificada como relevante para un adulto mayor<br>**When** el sistema procesa el nuevo registro<br>**Then** se genera una notificación para los familiares autorizados asociados al adulto mayor.<br><br>**Escenario 2: Protección de destinatarios**<br>**Given** una persona no está asociada al adulto mayor<br>**When** se genera una notificación sobre su seguimiento<br>**Then** el sistema no dirige la notificación a esa persona. | EP04 |
+| US25 | Recibir recordatorios automáticos de actividades pendientes | Como cuidadora o enfermera, deseo recibir recordatorios sobre citas, terapias y actividades pendientes para reducir el riesgo de olvidos durante el cuidado del adulto mayor. | **Escenario 1: Recordatorio de actividad próxima**<br>**Given** existe una cita, terapia o actividad pendiente con fecha programada<br>**When** se aproxima el momento correspondiente según la regla de anticipación definida<br>**Then** el sistema genera un recordatorio asociado al adulto mayor y a la actividad pendiente.<br><br>**Escenario 2: Actividad completada**<br>**Given** una actividad pendiente ya fue registrada como realizada<br>**When** el sistema evalúa los recordatorios asociados<br>**Then** no genera un nuevo recordatorio para esa actividad.<br><br>**Escenario 3: Recordatorio revisado**<br>**Given** una cuidadora tiene un recordatorio pendiente<br>**When** lo marca como revisado<br>**Then** el recordatorio deja de figurar entre los pendientes y conserva la fecha de revisión. | EP04 |
+| US26 | Consultar el resumen de emergencia | Como cuidadora o familiar autorizado, deseo consultar un resumen de emergencia del adulto mayor para disponer de su información clínica relevante al acudir a una clínica u hospital. | **Escenario 1: Consulta del resumen**<br>**Given** un usuario autorizado gestiona o consulta a un adulto mayor<br>**When** solicita su resumen de emergencia<br>**Then** el sistema presenta sus datos personales, alergias, enfermedades crónicas, medicación vigente, últimos signos vitales y exámenes recientes.<br><br>**Escenario 2: Correspondencia del paciente**<br>**Given** un usuario autorizado gestiona o consulta a más de un adulto mayor<br>**When** solicita el resumen de uno de ellos<br>**Then** el resumen contiene únicamente la información del adulto mayor seleccionado. | EP04 |
+| US28 | Seleccionar un plan de suscripción | Como cuidadora o enfermera, deseo seleccionar el plan de Vitalita que se ajuste a mi forma de trabajo para acceder a las capacidades correspondientes a mi nivel de uso. | **Escenario 1: Selección de plan disponible**<br>**Given** una cuidadora dispone de una cuenta y consulta los planes vigentes<br>**When** selecciona un plan disponible<br>**Then** el sistema registra la selección y aplica las condiciones correspondientes una vez cumplidos los requisitos de activación.<br><br>**Escenario 2: Respeto de límites del plan**<br>**Given** una cuidadora utiliza un plan con límites definidos, como la cantidad de adultos mayores gestionables<br>**When** intenta realizar una operación que excede esos límites<br>**Then** el sistema mantiene las restricciones correspondientes al plan actual. | EP05 |
+| US29 | Pagar la suscripción mediante la pasarela | Como cuidadora o enfermera, deseo pagar mi suscripción mediante la pasarela de pagos para activar o mantener el plan contratado. | **Escenario 1: Pago confirmado**<br>**Given** una cuidadora selecciona un plan de pago<br>**When** la pasarela confirma la transacción<br>**Then** el sistema registra el pago y activa la suscripción del plan contratado.<br><br>**Escenario 2: Pago no confirmado**<br>**Given** una cuidadora inicia el pago de una suscripción<br>**When** la transacción es rechazada o cancelada<br>**Then** el sistema no activa la suscripción e informa que el pago no fue completado. | EP05 |
+| US31 | Crear cuenta de familiar mediante invitación | Como familiar invitado, deseo crear mi cuenta a partir de la invitación recibida para consultar el seguimiento del adulto mayor. | **Escenario 1: Invitación vigente**<br>**Given** un familiar recibió una invitación vigente<br>**When** registra sus datos obligatorios desde la invitación<br>**Then** el sistema crea su cuenta con rol de familiar y lo asocia al adulto mayor en modalidad de solo lectura.<br><br>**Escenario 2: Invitación vencida o revocada**<br>**Given** un familiar intenta usar una invitación vencida o revocada<br>**When** solicita crear su cuenta<br>**Then** el sistema no crea la cuenta e informa que la invitación no es válida. | EP01 |
+| US32 | Gestionar los familiares autorizados | Como cuidadora o enfermera, deseo consultar y revocar los accesos de los familiares para controlar quién ve la información del adulto mayor. | **Escenario 1: Consulta de familiares**<br>**Given** una cuidadora gestiona un adulto mayor con familiares autorizados<br>**When** consulta los familiares asociados<br>**Then** el sistema presenta cada familiar con su parentesco y el estado de su acceso.<br><br>**Escenario 2: Revocación de acceso**<br>**Given** un familiar tiene acceso activo a un adulto mayor<br>**When** la cuidadora revoca ese acceso<br>**Then** el familiar deja de consultar la información del adulto mayor. | EP02 |
+| US33 | Consultar el calendario de actividades | Como cuidadora o enfermera, deseo consultar en un calendario las citas, terapias y recordatorios para organizar la jornada del adulto mayor. | **Escenario 1: Consulta mensual**<br>**Given** un adulto mayor tiene citas, terapias o recordatorios programados<br>**When** la cuidadora consulta el calendario de un mes<br>**Then** el sistema presenta las actividades ordenadas por fecha e identificadas por tipo.<br><br>**Escenario 2: Día sin actividades**<br>**Given** un día no tiene actividades programadas<br>**When** la cuidadora consulta ese día<br>**Then** el sistema indica que no existen actividades registradas. | EP04 |
+| US34 | Crear un recordatorio personalizado | Como cuidadora o enfermera, deseo crear recordatorios propios para no olvidar actividades que no provienen de una cita o examen. | **Escenario 1: Recordatorio válido**<br>**Given** una cuidadora gestiona un adulto mayor<br>**When** registra un recordatorio con mensaje y fecha futura<br>**Then** el sistema programa el recordatorio como pendiente.<br><br>**Escenario 2: Fecha pasada**<br>**Given** una cuidadora registra un recordatorio con fecha pasada<br>**When** solicita guardarlo<br>**Then** el sistema no programa el recordatorio e informa que la fecha no es válida. | EP04 |
+| US35 | Actualizar mi perfil profesional | Como cuidadora o enfermera, deseo mantener actualizado mi perfil profesional para que los familiares conozcan quién cuida al adulto mayor. | **Escenario 1: Actualización válida**<br>**Given** una cuidadora autenticada<br>**When** actualiza su título profesional, teléfono o certificaciones con datos válidos<br>**Then** el sistema conserva los cambios en su perfil.<br><br>**Escenario 2: Datos incompletos**<br>**Given** una cuidadora deja vacío un dato obligatorio de su perfil<br>**When** solicita guardar los cambios<br>**Then** el sistema no reemplaza la información vigente y solicita completar el dato. | EP02 |
+| US36 | Filtrar el historial del adulto mayor | Como familiar autorizado, deseo filtrar el historial por tipo, fecha o palabra clave para encontrar rápidamente un registro específico. | **Escenario 1: Filtro con resultados**<br>**Given** el historial contiene registros de distintos tipos<br>**When** el familiar aplica un filtro de tipo y rango de fechas<br>**Then** el sistema presenta solo los registros que cumplen ambos criterios.<br><br>**Escenario 2: Filtro sin resultados**<br>**Given** ningún registro cumple el filtro aplicado<br>**When** el familiar consulta el historial<br>**Then** el sistema indica que no se encontraron registros. | EP04 |
+| US37 | Exportar el resumen de emergencia en PDF | Como cuidadora o familiar autorizado, deseo exportar el resumen de emergencia en PDF para presentarlo en una clínica sin depender de la conexión a internet. | **Escenario 1: Exportación**<br>**Given** existe un resumen de emergencia del adulto mayor<br>**When** el usuario solicita exportarlo<br>**Then** el sistema genera un PDF con datos del paciente, alergias, medicación vigente, últimos signos vitales y exámenes recientes.<br><br>**Escenario 2: Información incompleta**<br>**Given** el adulto mayor no tiene alergias o medicación registradas<br>**When** el usuario exporta el resumen<br>**Then** el documento indica "Sin registros" en esas secciones en lugar de omitirlas. | EP04 |
+| US38 | Consultar el estado de mi suscripción y pagos | Como cuidadora o enfermera, deseo consultar el estado de mi plan y mis pagos para saber hasta cuándo tengo acceso a las funcionalidades contratadas. | **Escenario 1: Suscripción activa**<br>**Given** una cuidadora tiene una suscripción activa<br>**When** consulta su suscripción<br>**Then** el sistema presenta el plan, la fecha de vencimiento y los pagos realizados.<br><br>**Escenario 2: Suscripción vencida**<br>**Given** la suscripción de una cuidadora venció<br>**When** consulta su suscripción<br>**Then** el sistema indica el vencimiento y las funcionalidades restringidas. | EP05 |
+| US39 | Cambiar el idioma del sitio | Como visitante, deseo cambiar el idioma del sitio para comprender la propuesta de Vitalita en mi idioma de preferencia. | **Escenario 1: Cambio de idioma**<br>**Given** un visitante navega el Landing Page en inglés<br>**When** selecciona español<br>**Then** todas las secciones, botones y enlaces del sitio se presentan en español.<br><br>**Escenario 2: Idioma por defecto**<br>**Given** un visitante accede por primera vez<br>**When** el sitio carga<br>**Then** el contenido se presenta en inglés como idioma predeterminado. | EP01 |
+| US40 | Consultar los términos y condiciones | Como visitante, deseo consultar los términos y condiciones y la política de privacidad para conocer cómo se usan los datos de salud antes de registrarme. | **Escenario 1: Acceso desde el footer**<br>**Given** un visitante revisa el footer del sitio<br>**When** selecciona Términos y condiciones o Política de privacidad<br>**Then** el sistema presenta el documento en el idioma activo.<br><br>**Escenario 2: Consistencia con la aplicación**<br>**Given** un usuario revisa el footer de la aplicación web<br>**When** selecciona Términos y condiciones<br>**Then** el sistema presenta el mismo documento publicado en el Landing Page. | EP01 |
 
 ### Technical Stories
 
-| Technical Story ID | Título                                                             | Descripción                                                                                                                                                                   | Criterios de Aceptación                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Epic ID |
-| ------------------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| TS01               | Proveer endpoints de registro e inicio de sesión                   | Como Developer, deseo disponer de endpoints de registro e inicio de sesión para autenticar a cuidadoras y familiares desde la aplicación web.                                 | **Escenario 1: Registro válido**<br>**Given** un cliente envía un POST a `/api/v1/authentication/sign-up` con datos válidos y un correo no registrado<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el identificador y el rol del usuario, sin incluir la contraseña.<br><br>**Escenario 2: Credenciales inválidas**<br>**Given** un cliente envía un POST a `/api/v1/authentication/sign-in` con credenciales incorrectas<br>**When** la API procesa la solicitud<br>**Then** responde `401 Unauthorized` y no emite un token.          | EP06    |
-| TS02               | Proveer endpoints de adultos mayores y perfiles                    | Como Developer, deseo disponer de endpoints para registrar, consultar y actualizar adultos mayores y perfiles para integrar su gestión con la aplicación web.                 | **Escenario 1: Registro válido**<br>**Given** una cuidadora autenticada envía un POST a `/api/v1/older-adults` con datos válidos y su plan lo permite<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el recurso creado.<br><br>**Escenario 2: Límite del plan alcanzado**<br>**Given** la cuidadora alcanzó el máximo de adultos mayores de su plan<br>**When** envía un POST a `/api/v1/older-adults`<br>**Then** la API responde `403 Forbidden` indicando que el plan no permite más registros.                                        | EP06    |
-| TS03               | Proveer endpoints de invitación y acceso familiar                  | Como Developer, deseo disponer de endpoints para invitar, aceptar y revocar accesos familiares para integrar la colaboración con la familia.                                  | **Escenario 1: Invitación creada**<br>**Given** una cuidadora envía un POST a `/api/v1/older-adults/{id}/family-access` con un correo válido<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el acceso en estado pendiente y su fecha de expiración.<br><br>**Escenario 2: Invitación inválida**<br>**Given** un cliente envía un POST a `/api/v1/family-access/accept` con un código vencido o revocado<br>**When** la API procesa la solicitud<br>**Then** responde `410 Gone` sin crear el acceso.                                      | EP06    |
-| TS04               | Proveer endpoints de reportes diarios, signos vitales y medicación | Como Developer, deseo disponer de endpoints para registrar y consultar reportes diarios, signos vitales y administración de medicamentos para integrar el seguimiento diario. | **Escenario 1: Signo vital válido**<br>**Given** una cuidadora envía un POST a `/api/v1/older-adults/{id}/vital-signs` con un valor dentro del formato esperado<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el registro y su fecha de medición.<br><br>**Escenario 2: Administración duplicada**<br>**Given** ya existe una administración para el mismo medicamento y horario<br>**When** se envía un POST repetido a `/api/v1/medications/{id}/administrations`<br>**Then** la API responde `409 Conflict` sin duplicar el registro. | EP06    |
-| TS05               | Proveer endpoints de citas y exámenes                              | Como Developer, deseo disponer de endpoints para registrar citas, sus resultados y exámenes para integrar el historial clínico.                                               | **Escenario 1: Cita registrada**<br>**Given** una cuidadora envía un POST a `/api/v1/older-adults/{id}/appointments` con fecha y especialidad<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` y publica el evento que programa el recordatorio.<br><br>**Escenario 2: Adulto mayor no asociado**<br>**Given** una cuidadora envía una solicitud sobre un adulto mayor que no está a su cargo<br>**When** la API procesa la solicitud<br>**Then** responde `403 Forbidden` sin exponer información.                                             | EP06    |
-| TS06               | Proveer endpoints de evidencias y resumen de emergencia            | Como Developer, deseo disponer de endpoints para adjuntar evidencias y obtener el resumen de emergencia para integrar la gestión de archivos clínicos.                        | **Escenario 1: Evidencia adjuntada**<br>**Given** una cuidadora envía un POST a `/api/v1/exams/{id}/evidences` con una imagen válida<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con la URL del archivo almacenado.<br><br>**Escenario 2: Formato no permitido**<br>**Given** un cliente envía un archivo con un tipo no admitido<br>**When** la API procesa la solicitud<br>**Then** responde `415 Unsupported Media Type` sin almacenar el archivo.                                                                                      | EP06    |
-| TS07               | Proveer endpoints del panel e historial familiar                   | Como Developer, deseo disponer de endpoints de consulta del panel y del historial para integrar la experiencia del familiar.                                                  | **Escenario 1: Consulta autorizada**<br>**Given** un familiar con acceso activo envía un GET a `/api/v1/older-adults/{id}/history?type=exam&from=2026-09-01`<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con los registros filtrados.<br><br>**Escenario 2: Acceso no autorizado**<br>**Given** un familiar sin acceso activo solicita el historial de un adulto mayor<br>**When** la API procesa la solicitud<br>**Then** responde `403 Forbidden` sin devolver información.                                                                   | EP06    |
-| TS08               | Proveer endpoints de recordatorios, notificaciones y calendario    | Como Developer, deseo disponer de endpoints de recordatorios, notificaciones y calendario para integrar la planificación del cuidado.                                         | **Escenario 1: Recordatorio revisado**<br>**Given** una cuidadora envía un PATCH a `/api/v1/reminders/{id}` con estado revisado<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con la fecha de revisión.<br><br>**Escenario 2: Fecha inválida**<br>**Given** un cliente envía un POST a `/api/v1/reminders` con una fecha pasada<br>**When** la API procesa la solicitud<br>**Then** responde `400 Bad Request` con el detalle de la validación.                                                                                                   | EP06    |
-| TS09               | Proveer endpoints de planes y suscripciones                        | Como Developer, deseo disponer de endpoints de planes y suscripciones para integrar el modelo de monetización.                                                                | **Escenario 1: Consulta de planes**<br>**Given** un cliente envía un GET a `/api/v1/plans`<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con los planes activos, sus precios y límites.<br><br>**Escenario 2: Plan inexistente**<br>**Given** una cuidadora envía un POST a `/api/v1/subscriptions` con un plan inexistente<br>**When** la API procesa la solicitud<br>**Then** responde `404 Not Found` sin crear la suscripción.                                                                                                                | EP06    |
-| TS10               | Proveer endpoints de pagos y notificación de la pasarela           | Como Developer, deseo disponer de endpoints de pago y de recepción de la confirmación de la pasarela para activar suscripciones.                                              | **Escenario 1: Confirmación válida**<br>**Given** la pasarela envía un POST a `/api/v1/payments/webhook` con una confirmación firmada<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` y activa la suscripción asociada.<br><br>**Escenario 2: Firma inválida**<br>**Given** se recibe una notificación con firma inválida<br>**When** la API procesa la solicitud<br>**Then** responde `401 Unauthorized` sin modificar la suscripción.                                                                                                             | EP06    |
+| Technical Story ID | Título | Descripción | Criterios de Aceptación | Epic ID |
+| --- | --- | --- | --- | --- |
+| TS01 | Proveer endpoints de registro e inicio de sesión | Como Developer, deseo disponer de endpoints de registro e inicio de sesión para autenticar a cuidadoras y familiares desde la aplicación web. | **Escenario 1: Registro válido**<br>**Given** un cliente envía un POST a `/api/v1/authentication/sign-up` con datos válidos y un correo no registrado<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el identificador y el rol del usuario, sin incluir la contraseña.<br><br>**Escenario 2: Credenciales inválidas**<br>**Given** un cliente envía un POST a `/api/v1/authentication/sign-in` con credenciales incorrectas<br>**When** la API procesa la solicitud<br>**Then** responde `401 Unauthorized` y no emite un token. | EP06 |
+| TS02 | Proveer endpoints de adultos mayores y perfiles | Como Developer, deseo disponer de endpoints para registrar, consultar y actualizar adultos mayores y perfiles para integrar su gestión con la aplicación web. | **Escenario 1: Registro válido**<br>**Given** una cuidadora autenticada envía un POST a `/api/v1/older-adults` con datos válidos y su plan lo permite<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el recurso creado.<br><br>**Escenario 2: Límite del plan alcanzado**<br>**Given** la cuidadora alcanzó el máximo de adultos mayores de su plan<br>**When** envía un POST a `/api/v1/older-adults`<br>**Then** la API responde `403 Forbidden` indicando que el plan no permite más registros. | EP06 |
+| TS03 | Proveer endpoints de invitación y acceso familiar | Como Developer, deseo disponer de endpoints para invitar, aceptar y revocar accesos familiares para integrar la colaboración con la familia. | **Escenario 1: Invitación creada**<br>**Given** una cuidadora envía un POST a `/api/v1/older-adults/{id}/family-access` con un correo válido<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el acceso en estado pendiente y su fecha de expiración.<br><br>**Escenario 2: Invitación inválida**<br>**Given** un cliente envía un POST a `/api/v1/family-access/accept` con un código vencido o revocado<br>**When** la API procesa la solicitud<br>**Then** responde `410 Gone` sin crear el acceso. | EP06 |
+| TS04 | Proveer endpoints de reportes diarios, signos vitales y medicación | Como Developer, deseo disponer de endpoints para registrar y consultar reportes diarios, signos vitales y administración de medicamentos para integrar el seguimiento diario. | **Escenario 1: Signo vital válido**<br>**Given** una cuidadora envía un POST a `/api/v1/older-adults/{id}/vital-signs` con un valor dentro del formato esperado<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con el registro y su fecha de medición.<br><br>**Escenario 2: Administración duplicada**<br>**Given** ya existe una administración para el mismo medicamento y horario<br>**When** se envía un POST repetido a `/api/v1/medications/{id}/administrations`<br>**Then** la API responde `409 Conflict` sin duplicar el registro. | EP06 |
+| TS05 | Proveer endpoints de citas y exámenes | Como Developer, deseo disponer de endpoints para registrar citas, sus resultados y exámenes para integrar el historial clínico. | **Escenario 1: Cita registrada**<br>**Given** una cuidadora envía un POST a `/api/v1/older-adults/{id}/appointments` con fecha y especialidad<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` y publica el evento que programa el recordatorio.<br><br>**Escenario 2: Adulto mayor no asociado**<br>**Given** una cuidadora envía una solicitud sobre un adulto mayor que no está a su cargo<br>**When** la API procesa la solicitud<br>**Then** responde `403 Forbidden` sin exponer información. | EP06 |
+| TS06 | Proveer endpoints de evidencias y resumen de emergencia | Como Developer, deseo disponer de endpoints para adjuntar evidencias y obtener el resumen de emergencia para integrar la gestión de archivos clínicos. | **Escenario 1: Evidencia adjuntada**<br>**Given** una cuidadora envía un POST a `/api/v1/exams/{id}/evidences` con una imagen válida<br>**When** la API procesa la solicitud<br>**Then** responde `201 Created` con la URL del archivo almacenado.<br><br>**Escenario 2: Formato no permitido**<br>**Given** un cliente envía un archivo con un tipo no admitido<br>**When** la API procesa la solicitud<br>**Then** responde `415 Unsupported Media Type` sin almacenar el archivo. | EP06 |
+| TS07 | Proveer endpoints del panel e historial familiar | Como Developer, deseo disponer de endpoints de consulta del panel y del historial para integrar la experiencia del familiar. | **Escenario 1: Consulta autorizada**<br>**Given** un familiar con acceso activo envía un GET a `/api/v1/older-adults/{id}/history?type=exam&from=2026-09-01`<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con los registros filtrados.<br><br>**Escenario 2: Acceso no autorizado**<br>**Given** un familiar sin acceso activo solicita el historial de un adulto mayor<br>**When** la API procesa la solicitud<br>**Then** responde `403 Forbidden` sin devolver información. | EP06 |
+| TS08 | Proveer endpoints de recordatorios, notificaciones y calendario | Como Developer, deseo disponer de endpoints de recordatorios, notificaciones y calendario para integrar la planificación del cuidado. | **Escenario 1: Recordatorio revisado**<br>**Given** una cuidadora envía un PATCH a `/api/v1/reminders/{id}` con estado revisado<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con la fecha de revisión.<br><br>**Escenario 2: Fecha inválida**<br>**Given** un cliente envía un POST a `/api/v1/reminders` con una fecha pasada<br>**When** la API procesa la solicitud<br>**Then** responde `400 Bad Request` con el detalle de la validación. | EP06 |
+| TS09 | Proveer endpoints de planes y suscripciones | Como Developer, deseo disponer de endpoints de planes y suscripciones para integrar el modelo de monetización. | **Escenario 1: Consulta de planes**<br>**Given** un cliente envía un GET a `/api/v1/plans`<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con los planes activos, sus precios y límites.<br><br>**Escenario 2: Plan inexistente**<br>**Given** una cuidadora envía un POST a `/api/v1/subscriptions` con un plan inexistente<br>**When** la API procesa la solicitud<br>**Then** responde `404 Not Found` sin crear la suscripción. | EP06 |
+| TS10 | Proveer endpoints de pagos con la pasarela | Como Developer, deseo disponer de endpoints de pago con la pasarela para activar suscripciones. | **Escenario 1: Pago aprobado**<br>**Given** una cuidadora con una suscripción pendiente envía un POST a `/api/v1/payments` con el token generado por Culqi<br>**When** la API realiza el cobro en Culqi con el monto del plan<br>**Then** responde `201 Created` con el pago aprobado y activa la suscripción.<br><br>**Escenario 2: Pago rechazado**<br>**Given** la pasarela rechaza el cobro<br>**When** la API procesa la respuesta<br>**Then** responde `402 Payment Required` con el mensaje de la pasarela, registra el pago rechazado y mantiene el plan vigente. | EP06 |
 
 ## 3.2. Impact Mapping
 
@@ -842,62 +1067,62 @@ El presente glosario reúne los términos del dominio del cuidado del adulto may
 
 ## 3.3. Product Backlog
 
-| Orden | User Story ID | Título                                                             | Descripción                                                                                                                                                                                                            | Story Points |
-| ----- | ------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: |
-| 1     | US01          | Conocer la propuesta de valor de Vitalita                          | Como visitante, deseo conocer el propósito y los beneficios de Vitalita para determinar si la solución responde a mis necesidades de seguimiento del cuidado de un adulto mayor.                                       |            3 |
-| 2     | US02          | Consultar las funcionalidades principales                          | Como visitante, deseo conocer las funcionalidades principales de Vitalita para comprender qué actividades de cuidado y seguimiento puede apoyar la plataforma.                                                         |            3 |
-| 3     | US03          | Consultar los planes del servicio                                  | Como visitante, deseo conocer los planes de Vitalita para evaluar las condiciones de acceso antes de registrarme o contratar una suscripción.                                                                          |            2 |
-| 4     | US04          | Acceder a la experiencia web desde cada segmento                   | Como visitante, deseo acceder desde el Landing Page a la vista de la aplicación web correspondiente a mi segmento para registrarme o iniciar sesión.                                                                   |            2 |
-| 5     | US39          | Cambiar el idioma del sitio                                        | Como visitante, deseo cambiar el idioma del sitio para comprender la propuesta de Vitalita en mi idioma de preferencia.                                                                                                |            1 |
-| 6     | US40          | Consultar los términos y condiciones                               | Como visitante, deseo consultar los términos y condiciones y la política de privacidad para conocer cómo se usan los datos de salud antes de registrarme.                                                              |            1 |
-| 7     | US07          | Registrar un adulto mayor                                          | Como cuidadora o enfermera, deseo registrar a un adulto mayor para iniciar su seguimiento dentro de Vitalita.                                                                                                          |            5 |
-| 8     | US13          | Registrar un reporte diario                                        | Como cuidadora o enfermera, deseo registrar el estado diario del adulto mayor para conservar un seguimiento ordenado de su evolución durante la jornada.                                                               |            3 |
-| 9     | US14          | Registrar signos vitales                                           | Como cuidadora o enfermera, deseo registrar los signos vitales del adulto mayor para mantener un historial de sus controles durante el cuidado diario.                                                                 |            3 |
-| 10    | US15          | Registrar la administración de medicamentos                        | Como cuidadora o enfermera, deseo registrar la administración de medicamentos para mantener control del horario y reducir el riesgo de duplicidades u olvidos.                                                         |            5 |
-| 11    | US16          | Registrar una cita médica                                          | Como cuidadora o enfermera, deseo registrar las citas médicas del adulto mayor para mantener organizadas las atenciones y consultas programadas.                                                                       |            3 |
-| 12    | US17          | Registrar el resultado de una cita médica                          | Como cuidadora o enfermera, deseo registrar el resultado y las observaciones posteriores a una cita para conservar las indicaciones relevantes dentro del historial del adulto mayor.                                  |            3 |
-| 13    | US18          | Registrar un examen médico                                         | Como cuidadora o enfermera, deseo registrar los exámenes del adulto mayor para mantener organizadas sus solicitudes, resultados y antecedentes.                                                                        |            3 |
-| 14    | US19          | Adjuntar evidencia fotográfica de un examen                        | Como cuidadora o enfermera, deseo adjuntar evidencia fotográfica a un examen para conservar el respaldo del resultado junto con el registro correspondiente.                                                           |            5 |
-| 15    | US11          | Invitar a un familiar autorizado                                   | Como cuidadora o enfermera, deseo invitar a un familiar del adulto mayor para que pueda consultar su seguimiento sin depender de reportes manuales constantes.                                                         |            5 |
-| 16    | US31          | Crear cuenta de familiar mediante invitación                       | Como familiar invitado, deseo crear mi cuenta a partir de la invitación recibida para consultar el seguimiento del adulto mayor.                                                                                       |            3 |
-| 17    | US22          | Consultar el panel familiar de solo lectura                        | Como familiar autorizado, deseo consultar el seguimiento del adulto mayor para mantenerme informado sin depender de llamadas o mensajes constantes a la cuidadora.                                                     |            5 |
-| 18    | US23          | Consultar el historial centralizado del adulto mayor               | Como familiar autorizado, deseo consultar un historial centralizado para localizar rápidamente la información médica y de seguimiento que actualmente puede quedar dispersa entre mensajes, fotos o registros físicos. |            5 |
-| 19    | US26          | Consultar el resumen de emergencia                                 | Como cuidadora o familiar autorizado, deseo consultar un resumen de emergencia del adulto mayor para disponer de su información clínica relevante al acudir a una clínica u hospital.                                  |            3 |
-| 20    | US37          | Exportar el resumen de emergencia en PDF                           | Como cuidadora o familiar autorizado, deseo exportar el resumen de emergencia en PDF para presentarlo en una clínica sin depender de la conexión a internet.                                                           |            3 |
-| 21    | US33          | Consultar el calendario de actividades                             | Como cuidadora o enfermera, deseo consultar en un calendario las citas, terapias y recordatorios para organizar la jornada del adulto mayor.                                                                           |            3 |
-| 22    | US25          | Recibir recordatorios automáticos de actividades pendientes        | Como cuidadora o enfermera, deseo recibir recordatorios sobre citas, terapias y actividades pendientes para reducir el riesgo de olvidos durante el cuidado del adulto mayor.                                          |            5 |
-| 23    | US34          | Crear un recordatorio personalizado                                | Como cuidadora o enfermera, deseo crear recordatorios propios para no olvidar actividades que no provienen de una cita o examen.                                                                                       |            2 |
-| 24    | US24          | Recibir notificaciones ante actualizaciones relevantes             | Como familiar autorizado, deseo recibir notificaciones sobre cambios relevantes en el seguimiento para conocer oportunamente situaciones que requieran mi atención.                                                    |            5 |
-| 25    | US20          | Registrar terapias y actividades de cuidado                        | Como cuidadora o enfermera, deseo registrar terapias y actividades de cuidado para mantener trazabilidad de las acciones realizadas durante la atención diaria.                                                        |            3 |
-| 26    | US36          | Filtrar el historial del adulto mayor                              | Como familiar autorizado, deseo filtrar el historial por tipo, fecha o palabra clave para encontrar rápidamente un registro específico.                                                                                |            3 |
-| 27    | US08          | Consultar el perfil de un adulto mayor                             | Como cuidadora o enfermera, deseo consultar el perfil de un adulto mayor a mi cargo para revisar sus datos básicos y antecedentes disponibles antes de realizar el seguimiento.                                        |            2 |
-| 28    | US09          | Actualizar los datos básicos del adulto mayor                      | Como cuidadora o enfermera, deseo actualizar los datos básicos de un adulto mayor para mantener vigente la información utilizada durante su cuidado.                                                                   |            3 |
-| 29    | US32          | Gestionar los familiares autorizados                               | Como cuidadora o enfermera, deseo consultar y revocar los accesos de los familiares para controlar quién ve la información del adulto mayor.                                                                           |            3 |
-| 30    | US35          | Actualizar mi perfil profesional                                   | Como cuidadora o enfermera, deseo mantener actualizado mi perfil profesional para que los familiares conozcan quién cuida al adulto mayor.                                                                             |            2 |
-| 31    | US10          | Gestionar múltiples adultos mayores                                | Como cuidadora o enfermera, deseo gestionar más de un adulto mayor desde mi cuenta para organizar el trabajo cuando atiendo a varios pacientes.                                                                        |            5 |
-| 32    | US28          | Seleccionar un plan de suscripción                                 | Como cuidadora o enfermera, deseo seleccionar el plan de Vitalita que se ajuste a mi forma de trabajo para acceder a las capacidades correspondientes a mi nivel de uso.                                               |            3 |
-| 33    | US29          | Pagar la suscripción mediante la pasarela                          | Como cuidadora o enfermera, deseo pagar mi suscripción mediante la pasarela de pagos para activar o mantener el plan contratado.                                                                                       |            5 |
-| 34    | US38          | Consultar el estado de mi suscripción y pagos                      | Como cuidadora o enfermera, deseo consultar el estado de mi plan y mis pagos para saber hasta cuándo tengo acceso a las funcionalidades contratadas.                                                                   |            3 |
-| 35    | US05          | Registrar una cuenta de cuidadora o enfermera                      | Como cuidadora o enfermera, deseo crear una cuenta en Vitalita para gestionar de forma centralizada la información de los adultos mayores que tengo a cargo.                                                           |            5 |
-| 36    | US06          | Iniciar sesión con permisos según el rol                           | Como usuario registrado, deseo iniciar sesión en Vitalita para acceder únicamente a las operaciones permitidas para mi rol.                                                                                            |            5 |
-| 37    | TS01          | Proveer endpoints de registro e inicio de sesión                   | Como Developer, deseo disponer de endpoints de registro e inicio de sesión para autenticar a cuidadoras y familiares desde la aplicación web.                                                                          |            5 |
-| 38    | TS02          | Proveer endpoints de adultos mayores y perfiles                    | Como Developer, deseo disponer de endpoints para registrar, consultar y actualizar adultos mayores y perfiles para integrar su gestión con la aplicación web.                                                          |            5 |
-| 39    | TS03          | Proveer endpoints de invitación y acceso familiar                  | Como Developer, deseo disponer de endpoints para invitar, aceptar y revocar accesos familiares para integrar la colaboración con la familia.                                                                           |            3 |
-| 40    | TS04          | Proveer endpoints de reportes diarios, signos vitales y medicación | Como Developer, deseo disponer de endpoints para registrar y consultar reportes diarios, signos vitales y administración de medicamentos para integrar el seguimiento diario.                                          |            5 |
-| 41    | TS05          | Proveer endpoints de citas y exámenes                              | Como Developer, deseo disponer de endpoints para registrar citas, sus resultados y exámenes para integrar el historial clínico.                                                                                        |            5 |
-| 42    | TS06          | Proveer endpoints de evidencias y resumen de emergencia            | Como Developer, deseo disponer de endpoints para adjuntar evidencias y obtener el resumen de emergencia para integrar la gestión de archivos clínicos.                                                                 |            5 |
-| 43    | TS07          | Proveer endpoints del panel e historial familiar                   | Como Developer, deseo disponer de endpoints de consulta del panel y del historial para integrar la experiencia del familiar.                                                                                           |            3 |
-| 44    | TS08          | Proveer endpoints de recordatorios, notificaciones y calendario    | Como Developer, deseo disponer de endpoints de recordatorios, notificaciones y calendario para integrar la planificación del cuidado.                                                                                  |            5 |
-| 45    | TS09          | Proveer endpoints de planes y suscripciones                        | Como Developer, deseo disponer de endpoints de planes y suscripciones para integrar el modelo de monetización.                                                                                                         |            3 |
-| 46    | TS10          | Proveer endpoints de pagos y notificación de la pasarela           | Como Developer, deseo disponer de endpoints de pago y de recepción de la confirmación de la pasarela para activar suscripciones.                                                                                       |            5 |
+| Orden | User Story ID | Título | Descripción | Story Points |
+| --- | --- | --- | --- | ---: |
+| 1 | US01 | Conocer la propuesta de valor de Vitalita | Como visitante, deseo conocer el propósito y los beneficios de Vitalita para determinar si la solución responde a mis necesidades de seguimiento del cuidado de un adulto mayor. | 3 |
+| 2 | US02 | Consultar las funcionalidades principales | Como visitante, deseo conocer las funcionalidades principales de Vitalita para comprender qué actividades de cuidado y seguimiento puede apoyar la plataforma. | 3 |
+| 3 | US03 | Consultar los planes del servicio | Como visitante, deseo conocer los planes de Vitalita para evaluar las condiciones de acceso antes de registrarme o contratar una suscripción. | 2 |
+| 4 | US04 | Acceder a la experiencia web desde cada segmento | Como visitante, deseo acceder desde el Landing Page a la vista de la aplicación web correspondiente a mi segmento para registrarme o iniciar sesión. | 2 |
+| 5 | US39 | Cambiar el idioma del sitio | Como visitante, deseo cambiar el idioma del sitio para comprender la propuesta de Vitalita en mi idioma de preferencia. | 1 |
+| 6 | US40 | Consultar los términos y condiciones | Como visitante, deseo consultar los términos y condiciones y la política de privacidad para conocer cómo se usan los datos de salud antes de registrarme. | 1 |
+| 7 | US07 | Registrar un adulto mayor | Como cuidadora o enfermera, deseo registrar a un adulto mayor para iniciar su seguimiento dentro de Vitalita. | 5 |
+| 8 | US13 | Registrar un reporte diario | Como cuidadora o enfermera, deseo registrar el estado diario del adulto mayor para conservar un seguimiento ordenado de su evolución durante la jornada. | 3 |
+| 9 | US14 | Registrar signos vitales | Como cuidadora o enfermera, deseo registrar los signos vitales del adulto mayor para mantener un historial de sus controles durante el cuidado diario. | 3 |
+| 10 | US15 | Registrar la administración de medicamentos | Como cuidadora o enfermera, deseo registrar la administración de medicamentos para mantener control del horario y reducir el riesgo de duplicidades u olvidos. | 5 |
+| 11 | US16 | Registrar una cita médica | Como cuidadora o enfermera, deseo registrar las citas médicas del adulto mayor para mantener organizadas las atenciones y consultas programadas. | 3 |
+| 12 | US17 | Registrar el resultado de una cita médica | Como cuidadora o enfermera, deseo registrar el resultado y las observaciones posteriores a una cita para conservar las indicaciones relevantes dentro del historial del adulto mayor. | 3 |
+| 13 | US18 | Registrar un examen médico | Como cuidadora o enfermera, deseo registrar los exámenes del adulto mayor para mantener organizadas sus solicitudes, resultados y antecedentes. | 3 |
+| 14 | US19 | Adjuntar evidencia fotográfica de un examen | Como cuidadora o enfermera, deseo adjuntar evidencia fotográfica a un examen para conservar el respaldo del resultado junto con el registro correspondiente. | 5 |
+| 15 | US11 | Invitar a un familiar autorizado | Como cuidadora o enfermera, deseo invitar a un familiar del adulto mayor para que pueda consultar su seguimiento sin depender de reportes manuales constantes. | 5 |
+| 16 | US31 | Crear cuenta de familiar mediante invitación | Como familiar invitado, deseo crear mi cuenta a partir de la invitación recibida para consultar el seguimiento del adulto mayor. | 3 |
+| 17 | US22 | Consultar el panel familiar de solo lectura | Como familiar autorizado, deseo consultar el seguimiento del adulto mayor para mantenerme informado sin depender de llamadas o mensajes constantes a la cuidadora. | 5 |
+| 18 | US23 | Consultar el historial centralizado del adulto mayor | Como familiar autorizado, deseo consultar un historial centralizado para localizar rápidamente la información médica y de seguimiento que actualmente puede quedar dispersa entre mensajes, fotos o registros físicos. | 5 |
+| 19 | US26 | Consultar el resumen de emergencia | Como cuidadora o familiar autorizado, deseo consultar un resumen de emergencia del adulto mayor para disponer de su información clínica relevante al acudir a una clínica u hospital. | 3 |
+| 20 | US37 | Exportar el resumen de emergencia en PDF | Como cuidadora o familiar autorizado, deseo exportar el resumen de emergencia en PDF para presentarlo en una clínica sin depender de la conexión a internet. | 3 |
+| 21 | US33 | Consultar el calendario de actividades | Como cuidadora o enfermera, deseo consultar en un calendario las citas, terapias y recordatorios para organizar la jornada del adulto mayor. | 3 |
+| 22 | US25 | Recibir recordatorios automáticos de actividades pendientes | Como cuidadora o enfermera, deseo recibir recordatorios sobre citas, terapias y actividades pendientes para reducir el riesgo de olvidos durante el cuidado del adulto mayor. | 5 |
+| 23 | US34 | Crear un recordatorio personalizado | Como cuidadora o enfermera, deseo crear recordatorios propios para no olvidar actividades que no provienen de una cita o examen. | 2 |
+| 24 | US24 | Recibir notificaciones ante actualizaciones relevantes | Como familiar autorizado, deseo recibir notificaciones sobre cambios relevantes en el seguimiento para conocer oportunamente situaciones que requieran mi atención. | 5 |
+| 25 | US20 | Registrar terapias y actividades de cuidado | Como cuidadora o enfermera, deseo registrar terapias y actividades de cuidado para mantener trazabilidad de las acciones realizadas durante la atención diaria. | 3 |
+| 26 | US36 | Filtrar el historial del adulto mayor | Como familiar autorizado, deseo filtrar el historial por tipo, fecha o palabra clave para encontrar rápidamente un registro específico. | 3 |
+| 27 | US08 | Consultar el perfil de un adulto mayor | Como cuidadora o enfermera, deseo consultar el perfil de un adulto mayor a mi cargo para revisar sus datos básicos y antecedentes disponibles antes de realizar el seguimiento. | 2 |
+| 28 | US09 | Actualizar los datos básicos del adulto mayor | Como cuidadora o enfermera, deseo actualizar los datos básicos de un adulto mayor para mantener vigente la información utilizada durante su cuidado. | 3 |
+| 29 | US32 | Gestionar los familiares autorizados | Como cuidadora o enfermera, deseo consultar y revocar los accesos de los familiares para controlar quién ve la información del adulto mayor. | 3 |
+| 30 | US35 | Actualizar mi perfil profesional | Como cuidadora o enfermera, deseo mantener actualizado mi perfil profesional para que los familiares conozcan quién cuida al adulto mayor. | 2 |
+| 31 | US10 | Gestionar múltiples adultos mayores | Como cuidadora o enfermera, deseo gestionar más de un adulto mayor desde mi cuenta para organizar el trabajo cuando atiendo a varios pacientes. | 5 |
+| 32 | US28 | Seleccionar un plan de suscripción | Como cuidadora o enfermera, deseo seleccionar el plan de Vitalita que se ajuste a mi forma de trabajo para acceder a las capacidades correspondientes a mi nivel de uso. | 3 |
+| 33 | US29 | Pagar la suscripción mediante la pasarela | Como cuidadora o enfermera, deseo pagar mi suscripción mediante la pasarela de pagos para activar o mantener el plan contratado. | 5 |
+| 34 | US38 | Consultar el estado de mi suscripción y pagos | Como cuidadora o enfermera, deseo consultar el estado de mi plan y mis pagos para saber hasta cuándo tengo acceso a las funcionalidades contratadas. | 3 |
+| 35 | US05 | Registrar una cuenta de cuidadora o enfermera | Como cuidadora o enfermera, deseo crear una cuenta en Vitalita para gestionar de forma centralizada la información de los adultos mayores que tengo a cargo. | 5 |
+| 36 | US06 | Iniciar sesión con permisos según el rol | Como usuario registrado, deseo iniciar sesión en Vitalita para acceder únicamente a las operaciones permitidas para mi rol. | 5 |
+| 37 | TS01 | Proveer endpoints de registro e inicio de sesión | Como Developer, deseo disponer de endpoints de registro e inicio de sesión para autenticar a cuidadoras y familiares desde la aplicación web. | 5 |
+| 38 | TS02 | Proveer endpoints de adultos mayores y perfiles | Como Developer, deseo disponer de endpoints para registrar, consultar y actualizar adultos mayores y perfiles para integrar su gestión con la aplicación web. | 5 |
+| 39 | TS03 | Proveer endpoints de invitación y acceso familiar | Como Developer, deseo disponer de endpoints para invitar, aceptar y revocar accesos familiares para integrar la colaboración con la familia. | 3 |
+| 40 | TS04 | Proveer endpoints de reportes diarios, signos vitales y medicación | Como Developer, deseo disponer de endpoints para registrar y consultar reportes diarios, signos vitales y administración de medicamentos para integrar el seguimiento diario. | 5 |
+| 41 | TS05 | Proveer endpoints de citas y exámenes | Como Developer, deseo disponer de endpoints para registrar citas, sus resultados y exámenes para integrar el historial clínico. | 5 |
+| 42 | TS06 | Proveer endpoints de evidencias y resumen de emergencia | Como Developer, deseo disponer de endpoints para adjuntar evidencias y obtener el resumen de emergencia para integrar la gestión de archivos clínicos. | 5 |
+| 43 | TS07 | Proveer endpoints del panel e historial familiar | Como Developer, deseo disponer de endpoints de consulta del panel y del historial para integrar la experiencia del familiar. | 3 |
+| 44 | TS08 | Proveer endpoints de recordatorios, notificaciones y calendario | Como Developer, deseo disponer de endpoints de recordatorios, notificaciones y calendario para integrar la planificación del cuidado. | 5 |
+| 45 | TS09 | Proveer endpoints de planes y suscripciones | Como Developer, deseo disponer de endpoints de planes y suscripciones para integrar el modelo de monetización. | 3 |
+| 46 | TS10 | Proveer endpoints de pagos con la pasarela | Como Developer, deseo disponer de endpoints de pago con la pasarela para activar suscripciones. | 5 |
 
-## Capítulo IV: Product Design
+# Capítulo IV: Product Design
 
 ## 4.1. Style Guidelines.
 
 Un Style Guideline es un conjunto de criterios y lineamientos que permiten mantener uniformidad en la redacción, el diseño y la presentación de documentos, contenidos digitales, proyectos de software y otros productos creativos. A continuación, se presentan las especificaciones y parámetros definidos para mantener una estructura coherente y consistente a lo largo del proyecto .
 
-## 4.1.1. General Style Guidelines.
+### 4.1.1. General Style Guidelines.
 
 #### **Brand Overview**
 
@@ -925,17 +1150,17 @@ Esta elección permite mantener una lectura clara, especialmente en información
 
 La paleta visual de Vitalita debe estar asociada a salud, confianza y claridad.
 
-| Color                 | Código HEX | Significado                                  |
-| --------------------- | ---------- | -------------------------------------------- |
-| Verde teal primario   | #0F766E    | Salud, confianza y acción principal          |
-| Verde teal secundario | #14B8A6    | Apoyo visual, botones y elementos destacados |
-| Verde menta claro     | #ECFDF5    | Fondo suave, bienestar y tranquilidad        |
-| Azul informativo      | #E0F2FE    | Información médica y datos relevantes        |
-| Naranja               | #F97316    | Alertas, recordatorios y eventos próximos    |
-| Blanco                | #FFFFFF    | Limpieza visual y claridad                   |
-| Gris claro            | #F8FAFC    | Fondos secundarios y separación de secciones |
-| Texto principal       | #111827    | Lectura principal                            |
-| Texto secundario      | #475569    | Descripciones y contenido de apoyo           |
+| Color | Código HEX | Significado |
+| --- | --- | --- |
+| Verde teal primario | #0F766E | Salud, confianza y acción principal |
+| Verde teal secundario | #14B8A6 | Apoyo visual, botones y elementos destacados |
+| Verde menta claro | #ECFDF5 | Fondo suave, bienestar y tranquilidad |
+| Azul informativo | #E0F2FE | Información médica y datos relevantes |
+| Naranja | #F97316 | Alertas, recordatorios y eventos próximos |
+| Blanco | #FFFFFF | Limpieza visual y claridad |
+| Gris claro | #F8FAFC | Fondos secundarios y separación de secciones |
+| Texto principal | #111827 | Lectura principal |
+| Texto secundario | #475569 | Descripciones y contenido de apoyo |
 
 #### **Visual Style**
 
@@ -955,7 +1180,7 @@ El estilo visual de Vitalita se basa en:
 
 - uso de color naranja para destacar recordatorios o alertas importantes.
 
-## 4.1.2. Web Style Guidelines.
+### 4.1.2. Web Style Guidelines.
 
 La aplicación web de Vitalita debe estar diseñada bajo una lógica responsive, adaptándose correctamente a escritorio, tablet y dispositivos móviles. La estructura visual debe permitir que el enfermero/cuidador y el familiar encuentren rápidamente la información del paciente.
 
@@ -995,7 +1220,7 @@ La arquitectura de información se basa en dos perfiles principales:
 
 El adulto mayor es el centro de la información, pero no actúa como usuario activo dentro del sistema.
 
-## 4.2.1. Organization Systems.
+### 4.2.1. Organization Systems.
 
 Vitalita utiliza una organización jerárquica combinada con organización por tareas y roles.
 
@@ -1025,7 +1250,7 @@ Las secciones principales son:
 
 - **Perfil del enfermero:** muestra nombre, foto, correo, estudios, certificaciones y titulaciones.
 
-## 4.2.2. Labeling Systems.
+### 4.2.2. Labeling Systems.
 
 Los sistemas de etiquetado de Vitalita buscan que la interfaz sea clara, comprensible y fácil de usar para usuarios no técnicos.
 
@@ -1103,18 +1328,18 @@ Ejemplos de mensajes de ayuda:
 
 - “El familiar no puede editar este calendario”
 
-## 4.2.3. SEO Tags and Meta Tags.
+### 4.2.3. SEO Tags and Meta Tags.
 
-| **Etiqueta**  | **Contenido**                                                                                                                                         |
-| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `title`       | Vitalita - Seguimiento digital para el cuidado de adultos mayores                                                                                     |
+| **Etiqueta** | **Contenido** |
+| --- | --- |
+| `title` | Vitalita - Seguimiento digital para el cuidado de adultos mayores |
 | `description` | Plataforma web para enfermeros, cuidadores y familiares que centraliza signos de salud, notas, exámenes, calendario y recordatorios del adulto mayor. |
-| `keywords`    | cuidado de adultos mayores, enfermero, cuidador, seguimiento médico, signos vitales, familiares, recordatorios médicos, historial clínico             |
-| `viewport`    | width=device-width, initial-scale=1.0                                                                                                                 |
-| `author`      | Vitalita                                                                                                                                              |
-| `copyright`   | © 2026 Vitalita                                                                                                                                       |
+| `keywords` | cuidado de adultos mayores, enfermero, cuidador, seguimiento médico, signos vitales, familiares, recordatorios médicos, historial clínico |
+| `viewport` | width=device-width, initial-scale=1.0 |
+| `author` | Vitalita |
+| `copyright` | © 2026 Vitalita |
 
-## 4.2.4. Searching Systems.
+### 4.2.4. Searching Systems.
 
 El sistema de búsqueda de Vitalita debe permitir localizar información relevante del paciente de manera rápida y ordenada.
 
@@ -1166,7 +1391,7 @@ Permite encontrar información usando términos específicos como:
 
 Como la cuidadora trabaja con un adulto mayor activo a la vez, las búsquedas se ejecutan siempre dentro del paciente seleccionado. El selector de pacientes solo aparece cuando el plan contratado permite gestionar más de uno.
 
-## 4.2.5. Navigation Systems.
+### 4.2.5. Navigation Systems.
 
 Vitalita cuenta con un sistema de navegación basado en un **menú tipo sandwich** , diseñado para facilitar el acceso a las secciones principales de la plataforma.
 
@@ -1208,7 +1433,7 @@ Esta propuesta de Interfaz de Usuario (UI) para la Landing Page de Vitalita trad
 
 El diseño visual adopta la paleta definida en los Style Guidelines, con el verde teal #0F766E como color primario y el verde menta #ECFDF5 como fondo, asegurando una experiencia consistente entre el Landing Page y la Web Application.
 
-## 4.3.1 Landing Page Wireframe
+### 4.3.1 Landing Page Wireframe
 
 En la etapa de wireframing (diseño de baja/media fidelidad) para _Desktop Web Browser_ y _Mobile Web Browser_ , se establecieron las bases estructurales y de comportamiento del sitio:
 
@@ -1226,7 +1451,7 @@ En la etapa de wireframing (diseño de baja/media fidelidad) para _Desktop Web B
 ![Wireframe 8 - Landing Page](assets/images/landing/wireframe8lp.jpeg)
 ![Wireframe 9 - Landing Page](assets/images/landing/wireframe9lp.jpeg)
 
-## 4.3.2 Landing Page Mock-up
+### 4.3.2 Landing Page Mock-up
 
 Los Mock-ups de alta fidelidad para _Desktop Web Browser_ y _Mobile Web Browser_ materializan la arquitectura definida aplicando rigurosamente el _Design System_ de **Vitalita**:
 
@@ -1240,7 +1465,7 @@ Los Mock-ups de alta fidelidad para _Desktop Web Browser_ y _Mobile Web Browser_
 ![Mockup 4 - Landing Page](assets/images/landing/mockup4lp.jpeg)
 ![Mockup 5 - Landing Page](assets/images/landing/mockup5lp.jpeg)
 ![Mockup 6 - Landing Page](assets/images/landing/mockup6lp.jpeg)
-![Mockup 7 - Landing Page](assets/images/others/lpevidencia5.png)
+![Mockup 7 - Landing Page](assets/images/landing/mockup7lp.jpeg)
 ![Mockup 8 - Landing Page](assets/images/landing/mockup8lp.jpeg)
 ![Mockup 9 - Landing Page](assets/images/landing/mockup9lp.jpeg)
 
@@ -1250,7 +1475,7 @@ En esta sección se presenta la propuesta de diseño UX/UI de las aplicaciones w
 
 El diseño está orientado a los dos segmentos principales del sistema: enfermeras o cuidadores de adultos mayores y familiares, priorizando una interacción clara, eficiente y alineada con sus necesidades de seguimiento y cuidado. Asimismo, se asegura la coherencia con los Style Guidelines y la Information Architecture, garantizando una experiencia intuitiva, organizada y consistente en toda la plataforma.
 
-## 4.4.1. Web Applications Wireframes.
+### 4.4.1. Web Applications Wireframes.
 
 ![Wireframe Protito 1](assets/images/figures/Wireframe1-prototipo.png)
 
@@ -1262,9 +1487,35 @@ El diseño está orientado a los dos segmentos principales del sistema: enfermer
 
 ![Wireframe Protito 5](assets/images/figures/Wireframe5-prototipo.png)
 
-## 4.4.2. Web Applications Wireflow Diagrams.
+### 4.4.2. Web Applications Wireflow Diagrams.
 
-## 4.4.2. Web Applications Mock-ups.
+El wireflow describe cómo se enlazan las pantallas principales mediante los wireframes de 4.4.1 y la acción del usuario que lleva de una a otra. Las pantallas que esos wireframes no cubren aparecen como cajas punteadas con el texto "Sin wireframe en 4.4.1".
+
+#### Cuidadora: del registro al seguimiento diario
+
+Parte del acceso con selección de rol, continúa con el registro y llega al resumen de salud y a las notas del paciente. No hay wireframe del registro de la cuidadora ni del registro del adulto mayor. El resumen de salud muestra los signos vitales, pero no hay wireframe del formulario para registrarlos.
+
+![Wireflow de la cuidadora](assets/images/ux/wireflow-caregiver.png)
+
+_Figura 6. Wireflow de la cuidadora: registro, adulto mayor, reporte diario y signos vitales._
+
+#### Familiar: de la invitación al panel de solo lectura
+
+La cuidadora inicia el recorrido desde la opción "Familiares" de su menú. No hay wireframe de la invitación, del registro con código ni del panel de solo lectura. El wireframe de acceso incluye la opción "Familiar" para los ingresos posteriores.
+
+![Wireflow del familiar](assets/images/ux/wireflow-family.png)
+
+_Figura 7. Wireflow del familiar: invitación, registro con código y panel de solo lectura._
+
+#### Suscripción: de los planes al resultado del pago
+
+Los wireframes de 4.4.1 no cubren ninguna pantalla de este recorrido (planes, checkout, confirmación o rechazo), por lo que el diagrama solo representa la secuencia y las acciones. Ante un rechazo, la cuidadora puede reintentar el pago.
+
+![Wireflow de la suscripción](assets/images/ux/wireflow-subscription.png)
+
+_Figura 8. Wireflow de la suscripción: planes, checkout y confirmación o rechazo._
+
+### 4.4.3. Web Applications Mock-ups.
 
 ![Mockup Protito 1](assets/images/figures/Mockup-prototipo1.png)
 
@@ -1288,11 +1539,51 @@ El diseño está orientado a los dos segmentos principales del sistema: enfermer
 
 ![Mockup Protito 6-2](assets/images/figures/Mockup-prototipo6-2.png)
 
-## 4.4.3. Web Applications User Flow Diagrams.
+### 4.4.4. Web Applications User Flow Diagrams.
 
-## 4.5. Web Applications Prototyping
+Los user flows detallan las decisiones y los caminos de error de los recorridos principales, con los nombres de pantalla y las rutas de la Web Application.
+
+#### Registro e inicio de sesión por rol
+
+Cubre el alta de la cuidadora, el alta del familiar por invitación y el ingreso según el rol (US05, US06 y US31).
+
+![User flow de registro e inicio de sesión](assets/images/ux/userflow-access.png)
+
+_Figura 9. User flow de registro e inicio de sesión por rol._
+
+#### Adulto mayor y monitoreo diario
+
+Cubre el registro del adulto mayor con el límite de uno en el plan Freemium y el registro de reportes diarios y signos vitales (US07, US10, US13 y US14).
+
+![User flow de adulto mayor y monitoreo](assets/images/ux/userflow-monitoring.png)
+
+_Figura 10. User flow de adulto mayor y monitoreo diario._
+
+#### Invitación, aceptación y revocación de familiares
+
+Cubre la invitación, la creación de la cuenta con código, el acceso de solo lectura y su revocación (US11, US22, US31 y US32).
+
+![User flow de acceso familiar](assets/images/ux/userflow-family-access.png)
+
+_Figura 11. User flow de invitación, aceptación y revocación de familiares._
+
+#### Mejora de plan y pago con Culqi
+
+Cubre la elección del plan, el pago aprobado o rechazado, con reintento sobre la misma suscripción pendiente, y la consulta de la suscripción (US28, US29 y US38).
+
+![User flow de pago con Culqi](assets/images/ux/userflow-payment.png)
+
+_Figura 12. User flow de mejora de plan y pago con Culqi._
 
 ## 4.5. Web Applications Prototyping.
+
+El diseño se prototipó primero en Figma, a partir de wireframes y mock-ups. El archivo enlazado contiene los wireframes y mock-ups del Landing Page; no incluye las pantallas de la Web Application.
+
+**Figma:** [https://www.figma.com/design/mfSbwTWIgd56pQFabKXE20/Landing-Page?node-id=0-1&p=f](https://www.figma.com/design/mfSbwTWIgd56pQFabKXE20/Landing-Page?node-id=0-1&p=f)
+
+En el caso de la Web Application, cuyo punto de partida son los wireframes y mock-ups de 4.4, el diseño se refinó después directamente en el código (Vue 3 y PrimeVue), iterando sobre los componentes reales en lugar de mantener el archivo de Figma. Por eso la versión final difiere del diseño inicial.
+
+El prototipo de alta fidelidad final es la Web Application desplegada ([https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)), integrada con Vitalita API. Cubre los recorridos de la cuidadora (registro, adultos mayores, monitoreo diario, invitación de familiares, planes y pago) y del familiar (registro con código y panel de solo lectura). Las evidencias correspondientes se presentan en el Sprint 4 (sección 5.2.4.5).
 
 ## 4.6. Domain-Driven Software Architecture
 
@@ -1313,19 +1604,17 @@ Se utilizó la guía de Philippe Bourgau, proporcionada en la rúbrica del Final
 - Aggregates
 - Bounded Contexts
 
-> **PENDIENTE DE IMPLEMENTACIÓN:**
-
 Como resultado se identificaron siete bounded contexts, cuya nomenclatura corresponde a los sub-dominios habituales de una plataforma SaaS orientada a negocios de servicio:
 
-| **Bounded Context**                  | **Tipo**   | **Responsabilidad**                                                          | **User Stories**                  |
-| ------------------------------------ | ---------- | ---------------------------------------------------------------------------- | --------------------------------- |
-| Identity and Access Management       | Supporting | Cuentas, autenticación y autorización por rol.                               | US05, US06, US31, TS01            |
-| Profiles Management                  | Supporting | Perfiles de cuidadoras y familiares, adultos mayores y accesos familiares.   | US07–US11, US32, US35, TS02, TS03 |
-| Service Execution and Monitoring     | **Core**   | Reportes diarios, signos vitales, medicación, citas, exámenes y actividades. | US13–US18, US20, TS04, TS05       |
-| Resource and Asset Management        | Supporting | Evidencias fotográficas, documentos clínicos y resumen de emergencia.        | US19, US26, US37, TS06            |
-| Dashboard and Analytics              | **Core**   | Panel consolidado e historial cronológico para el familiar.                  | US22, US23, US36, TS07            |
-| Service Design and Planning          | Supporting | Recordatorios, notificaciones y calendario del cuidado.                      | US24, US25, US33, US34, TS08      |
-| Subscriptions and Payment Management | Supporting | Planes, límites, suscripciones y pagos.                                      | US28, US29, US38, TS09, TS10      |
+| **Bounded Context** | **Tipo** | **Responsabilidad** | **User Stories** |
+| --- | --- | --- | --- |
+| Identity and Access Management | Supporting | Cuentas, autenticación y autorización por rol. | US05, US06, US31, TS01 |
+| Profiles Management | Supporting | Perfiles de cuidadoras y familiares, adultos mayores y accesos familiares. | US07–US11, US32, US35, TS02, TS03 |
+| Service Execution and Monitoring | **Core** | Reportes diarios, signos vitales, medicación, citas, exámenes y actividades. | US13–US18, US20, TS04, TS05 |
+| Resource and Asset Management | Supporting | Evidencias fotográficas, documentos clínicos y resumen de emergencia. | US19, US26, US37, TS06 |
+| Dashboard and Analytics | **Core** | Panel consolidado e historial cronológico para el familiar. | US22, US23, US36, TS07 |
+| Service Design and Planning | Supporting | Recordatorios, notificaciones y calendario del cuidado. | US24, US25, US33, US34, TS08 |
+| Subscriptions and Payment Management | Supporting | Planes, límites, suscripciones y pagos. | US28, US29, US38, TS09, TS10 |
 
 Service Execution and Monitoring y Dashboard and Analytics son los contextos core porque concentran la propuesta de valor: registrar el cuidado y hacerlo visible para la familia. El sub-dominio _Loyalty and Engagement_ quedó fuera del alcance del MVP.
 
@@ -1345,12 +1634,12 @@ El diagrama de contenedores descompone el sistema en sus unidades de despliegue 
 
 ![Software Architecture Container Diagram](assets/images/diagrams/C3_containers_diagram.png)
 
-| **Container**   | **Tecnología**                    | **Responsabilidad**                                       |
-| --------------- | --------------------------------- | --------------------------------------------------------- |
-| Landing Page    | HTML5, CSS3, JavaScript           | Presenta el modelo de negocio y redirige a la aplicación. |
-| Web Application | Vue 3, PrimeVue, Axios            | Interfaz de cuidadoras y familiares.                      |
-| Vitalita API    | ASP.NET Core 10, EF Core, MediatR | Lógica de dominio y servicios RESTful.                    |
-| Database        | MySQL 8.4 LTS                     | Persistencia de la solución.                              |
+| **Container** | **Tecnología** | **Responsabilidad** |
+| --- | --- | --- |
+| Landing Page | HTML5, CSS3, JavaScript | Presenta el modelo de negocio y redirige a la aplicación. |
+| Web Application | Vue 3, PrimeVue, Axios | Interfaz de cuidadoras y familiares. |
+| Vitalita API | ASP.NET Core 10, EF Core, MediatR | Lógica de dominio y servicios RESTful. |
+| Database | TiDB Cloud (compatible con MySQL) | Persistencia de la solución. |
 
 La Web Application nunca accede a la base de datos: toda comunicación ocurre mediante JSON sobre HTTPS con autenticación por token JWT. La API persiste con Entity Framework Core y encapsula cada proveedor externo en un adaptador.
 
@@ -1535,7 +1824,7 @@ El diagrama general de base de datos presenta una vista consolidada de la persis
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
-En este capítulo se documenta la configuración del entorno de desarrollo, la gestión del código fuente, las convenciones de implementación, el despliegue y las evidencias correspondientes al primer Sprint de Vitalita. Para AV1, el incremento implementado y desplegado corresponde a la primera versión del **Landing Page**.
+En este capítulo se documenta la configuración del entorno de desarrollo, la gestión del código fuente, las convenciones de implementación, el despliegue y las evidencias correspondientes a los cuatro Sprints de Vitalita: Landing Page (Sprint 1), Web Application (Sprint 2), RESTful API (Sprint 3) y versión final integrada (Sprint 4).
 
 ---
 
@@ -1550,7 +1839,7 @@ Las herramientas empleadas por el equipo se organizan de acuerdo con su propósi
 #### Project Management
 
 - **Trello (SaaS/Application):** herramienta utilizada para organizar el Product Backlog, Sprint Backlog y las tareas correspondientes a cada integrante mediante un tablero Kanban.  
-  **Vitalita Board:** [https://trello.com/b/DgEMr8w7/vitalita](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+  **Vitalita Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
 - **Zoom (SaaS/Application):** plataforma utilizada para realizar reuniones virtuales de planificación, coordinación y revisión del avance del equipo.
 
@@ -1566,32 +1855,37 @@ Las herramientas empleadas por el equipo se organizan de acuerdo con su propósi
 
 #### Software Development
 
-- **WebStorm (Application):** IDE utilizado principalmente para el desarrollo del Landing Page y, posteriormente, de la Web Application basada en Vue 3.
-
-- **Rider (Application):** IDE utilizado para el desarrollo del backend de Vitalita mediante C#, ASP.NET Core y Entity Framework Core.
-
-- **Git (Application):** sistema de control de versiones distribuido utilizado para mantener el historial de cambios del código y la documentación.
-
-- **GitHub (SaaS):** plataforma utilizada para alojar los repositorios de la organización Mobvite, gestionar commits y mantener de forma colaborativa el código y el Project Report.  
+- **WebStorm e IntelliJ IDEA (Application):** IDE utilizados para el desarrollo del Landing Page y de la Web Application.
+- **Rider (Application):** IDE utilizado para el desarrollo de Vitalita API con C#, ASP.NET Core y Entity Framework Core.
+- **Vue 3, Vite, Pinia, Vue Router, Vue I18n, PrimeVue y Axios:** framework y librerías de la Web Application, organizada por bounded contexts con capas domain, application, infrastructure y presentation.
+- **.NET 10 y ASP.NET Core:** plataforma de Vitalita API, organizada por bounded contexts (IAM, Profiles, Monitoring, Subscriptions, entre otros) con arquitectura en capas y DDD.
+- **Entity Framework Core 10 con MySql.EntityFrameworkCore:** ORM utilizado para la persistencia y las migraciones, que se aplican automáticamente al iniciar la API.
+- **Git (Application):** sistema de control de versiones distribuido.
+- **GitHub (SaaS):** alojamiento de los cuatro repositorios de la organización Mobvite, pull requests y revisión de cambios.  
   **Organization:** [https://github.com/Mobvite](https://github.com/Mobvite)
 
 #### Database Management
 
-- **MySQL 8.4 LTS:** sistema de gestión de base de datos relacional seleccionado para la persistencia de Vitalita.
-
-- **DataGrip / MySQL Workbench:** herramientas utilizadas para consultar, visualizar y administrar la base de datos durante el desarrollo.
+- **TiDB Cloud Starter (SaaS):** base de datos relacional compatible con MySQL, alojada en AWS (us-west-2), utilizada como persistencia de Vitalita API en producción. Se utiliza además una base separada para pruebas de desarrollo, de modo que las migraciones nuevas se validan antes de llegar a producción.
 
 #### Software Testing
 
-- **Google Chrome:** navegador utilizado para validar el comportamiento visual, navegación, responsive design y ejecución del Landing Page.
-
-- **Chrome DevTools:** herramientas utilizadas para inspeccionar HTML/CSS, revisar el diseño responsive, detectar errores de JavaScript y validar recursos cargados por el sitio.
+- **xUnit y Microsoft.AspNetCore.Mvc.Testing:** pruebas unitarias y de integración de Vitalita API.
+- **Node.js Test Runner (`node --test`):** pruebas unitarias de assemblers, stores y flujos de la Web Application.
+- **Google Chrome y Chrome DevTools:** validación visual, responsive, de red y de consola del Landing Page y de la Web Application.
 
 #### Software Documentation
 
 - **Markdown:** formato utilizado para mantener la documentación del proyecto como Docs-as-Code dentro del repositorio `Vitalita-Report`.
 
 - **GitHub:** plataforma utilizada también como repositorio principal de la documentación y de sus assets.
+
+#### Deployment & Integration
+
+- **GitHub Pages:** publicación del Landing Page.
+- **Render (PaaS):** publicación de la Web Application y de Vitalita API; la API se construye con Docker.
+- **Culqi (SaaS):** pasarela de pagos peruana para el cobro de suscripciones con tarjeta y Yape. La llave secreta se configura solo en el servidor.
+- **Scalar y OpenAPI:** documentación interactiva de los endpoints de Vitalita API.
 
 ---
 
@@ -1605,27 +1899,41 @@ Vitalita utiliza **Git** como sistema de control de versiones y **GitHub** como 
 
 **Landing Page Repository:** [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)
 
-Para organizar la evolución del producto se adopta **GitFlow** como estrategia de referencia.
+**Web Application Repository:** [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)
+
+**RESTful API Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)
+
+Cada producto se mantiene en un repositorio propio y todos aplican **GitFlow**.
 
 #### Main Branches
 
-- `main`: contiene versiones estables e integradas del producto.
-- `develop`: rama de integración para funcionalidades desarrolladas durante un Sprint.
+- `main`: versión estable y desplegada. Render y GitHub Pages publican desde esta rama.
+- `develop`: rama de integración del Sprint. Toda funcionalidad llega a ella mediante un pull request.
 
 #### Supporting Branches
 
-- `feature/<feature-name>`: desarrollo de una nueva funcionalidad o sección.
-- `release/vX.Y.Z`: preparación de una versión antes de su publicación.
-- `hotfix/<description>`: corrección urgente sobre una versión estable.
+- `feature/<context>-<description>`: nueva funcionalidad, creada desde `develop`.
+- `fix/<description>`: corrección sobre `develop`.
+- `docs/<description>` y `chore/<description>`: documentación y mantenimiento.
+- `release/vX.Y.Z` y `hotfix/<description>`: preparación de una versión y corrección urgente sobre `main`.
 
-Ejemplos:
+#### Flujo de trabajo
+
+1. Se crea la rama de apoyo desde `develop` actualizado.
+2. Se trabaja con commits pequeños que siguen Conventional Commits.
+3. Se abre un pull request hacia `develop`, con la descripción de los cambios y las pruebas realizadas.
+4. Tras la revisión se integra el pull request y se elimina la rama.
+5. Al cerrar el incremento, `develop` se integra en `main` mediante un pull request, lo que dispara el despliegue.
+
+Ejemplos reales de ramas:
 
 ```text
-feature/landing-page-hero
-feature/pricing-section
-feature/about-team
-release/v0.1.0
-hotfix/mobile-navigation
+feature/backend-api-integration
+feature/profiles-monitoring-api
+feature/subscriptions
+feature/scalar-api-docs
+docs/report-cleanup
+chore/remove-outdated-docs
 ```
 
 #### Semantic Versioning
@@ -1661,10 +1969,12 @@ Tipos principales:
 Ejemplos:
 
 ```text
-feat: add pricing carousel functionality with navigation
-fix: move project files out of the .idea folder to the project root
-docs: update readme and trim comments
-chore: add members photos
+feat(iam): sign in against the vitalita api
+feat(subscriptions): add culqi payment gateway and simulated fallback
+fix(profiles): share concurrent profile loads
+test(subscriptions): add domain, command service and gateway unit tests
+docs(report): number figures in order of appearance
+chore(report): remove outdated docs folder
 ```
 
 ---
@@ -1761,7 +2071,10 @@ public interface IOlderAdultRepository
 - Endpoints en minúsculas.
 - Respuestas HTTP acordes al resultado de la operación.
 - Intercambio de información en JSON.
-- Documentación mediante OpenAPI/Swagger cuando los Web Services ingresen al alcance de implementación.
+- Rutas en plural y en kebab-case bajo `/api/v1` (por ejemplo, `/older-adults`, `/family-access`).
+- Errores con el formato ProblemDetails (RFC 7807) y mensajes localizados en inglés y español.
+- Sin DELETE para los datos clínicos: los registros se archivan, revocan o desactivan con PUT para conservar el historial.
+- Documentación con OpenAPI y Scalar.
 
 ---
 
@@ -1787,15 +2100,39 @@ El flujo de despliegue utilizado consiste en:
 
 ![GitHub Pages Configuration](assets/images/others/github-pages.png)
 
-_Figura X. Configuración de despliegue del Landing Page mediante GitHub Pages._
+_Figura 13. Configuración de despliegue del Landing Page mediante GitHub Pages._
 
-Los despliegues correspondientes a la **Web Application** y **Vitalita API** serán documentados en los Sprints en los que dichos productos ingresen al alcance de implementación.
+#### Web Application
+
+La Web Application se publica en **Render** desde la rama `main` del repositorio `vitalita-frontend`. Render ejecuta `npm install` y `npm run build`, y sirve el contenido generado por Vite. La URL de la API se define con la variable `VITE_VITALITA_API_URL` del archivo `.env.production`.
+
+**Repository:** [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)  
+**Deployment URL:** [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)
+
+#### Vitalita API
+
+Vitalita API se publica en **Render** como servicio web a partir del `Dockerfile` del repositorio, en dos etapas: compilación con el SDK de .NET 10 e imagen final con el runtime de ASP.NET Core. Cada integración en `main` dispara un nuevo despliegue. Al iniciar, la API aplica las migraciones pendientes sobre TiDB Cloud.
+
+La configuración se define solo con variables de entorno de Render, nunca en el repositorio:
+
+| Variable | Propósito |
+| --- | --- |
+| `ConnectionStrings__DefaultConnection` | Conexión a TiDB Cloud con SSL obligatorio |
+| `Authentication__Jwt__Secret` y `Authentication__Jwt__ExpirationMinutes` | Firma y vigencia de los tokens JWT (máximo 15 minutos) |
+| `Authentication__Admin__Email` y `Authentication__Admin__Password` | Cuenta administradora inicial |
+| `Cors__AllowedOrigins__0..n` | Orígenes autorizados (Web Application y entorno local) |
+| `Culqi__SecretKey` | Llave secreta de Culqi para el cobro de suscripciones |
+
+**Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)  
+**Base URL:** [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1)  
+**API Documentation (Scalar):** [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)  
+**OpenAPI Document:** [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json)
 
 ---
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
-En esta sección se documenta la implementación progresiva de los productos de Vitalita mediante Sprints. Para AV1, el incremento implementado corresponde al Landing Page, mientras que los Web Services y la Web Application serán incorporados posteriormente.
+En esta sección se documenta la implementación progresiva de los productos de Vitalita mediante cuatro Sprints: Landing Page (Sprint 1), Web Application (Sprint 2), RESTful API (Sprint 3) y versión final integrada (Sprint 4).
 
 ### 5.2.1. Sprint 1
 
@@ -1809,28 +2146,28 @@ Estas historias permiten comunicar la propuesta de valor, presentar las funciona
 
 La reunión de planificación del Sprint 1 se realizó de manera virtual mediante **Zoom** el **18 de septiembre de 2026 a las 12:00 PM**. Durante la sesión, el equipo acordó priorizar las User Stories vinculadas directamente al Landing Page debido a que este producto constituye el incremento de implementación requerido para AV1.
 
-| **Sprint #**                       | **Sprint 1**                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Date**                           | 2026-09-18                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Time**                           | 12:00 PM                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Location**                       | Reunión virtual mediante Zoom                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Prepared By**                    | Espinoza Lopez, Paul Alejandro Angel                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **Attendees**                      | Espinoza Lopez, Paul Alejandro Angel / Navarro Chang, Alicia Avril / Roque Tello, Jack Eddie / Videla Ventura, Jorge Joseph / Yanac Flores, Gabriel Stefano                                                                                                                                                                                                                                                                                                                     |
-| **Sprint 0 Review Summary**        | No aplica. Este es el primer Sprint de implementación del producto.                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Sprint 0 Retrospective Summary** | No aplica. Este es el primer Sprint de implementación del producto.                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Sprint 1 Goal**                  | Our focus is on delivering the first responsive version of the Vitalita Landing Page. We believe it provides caregivers, nurses and family members with a clear understanding of Vitalita's value proposition, main features and available plans. This will be confirmed when visitors can understand the purpose of the product, review its main capabilities and subscription alternatives, and access the registration or login entry points from the deployed Landing Page. |
-| **Sprint 1 Velocity**              | 10 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **Sum of Story Points**            | 10 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Sprint #** | **Sprint 1** |
+| --- | --- |
+| **Date** | 2026-09-18 |
+| **Time** | 12:00 PM |
+| **Location** | Reunión virtual mediante Zoom |
+| **Prepared By** | Espinoza Lopez, Paul Alejandro Angel |
+| **Attendees** | Espinoza Lopez, Paul Alejandro Angel / Navarro Chang, Alicia Avril / Roque Tello, Jack Eddie / Videla Ventura, Jorge Joseph / Yanac Flores, Gabriel Stefano |
+| **Sprint 0 Review Summary** | No aplica. Este es el primer Sprint de implementación del producto. |
+| **Sprint 0 Retrospective Summary** | No aplica. Este es el primer Sprint de implementación del producto. |
+| **Sprint 1 Goal** | Our focus is on delivering the first responsive version of the Vitalita Landing Page. We believe it provides caregivers, nurses and family members with a clear understanding of Vitalita's value proposition, main features and available plans. This will be confirmed when visitors can understand the purpose of the product, review its main capabilities and subscription alternatives, and access the registration or login entry points from the deployed Landing Page. |
+| **Sprint 1 Velocity** | 10 Story Points |
+| **Sum of Story Points** | 10 Story Points |
 
 Las User Stories seleccionadas para Sprint 1 corresponden directamente al alcance funcional del Landing Page:
 
-| **User Story** | **Título**                                | **Story Points** | **Estado**    |
-| -------------- | ----------------------------------------- | ---------------: | ------------- |
-| US01           | Conocer la propuesta de valor de Vitalita |                3 | Done          |
-| US02           | Consultar las funcionalidades principales |                3 | Done          |
-| US03           | Consultar los planes del servicio         |                2 | Done          |
-| US04           | Acceder a la experiencia web de Vitalita  |                2 | Done          |
-| **Total**      |                                           |        **10 SP** | **Completed** |
+| **User Story** | **Título** | **Story Points** | **Estado** |
+| --- | --- | ---: | --- |
+| US01 | Conocer la propuesta de valor de Vitalita | 3 | Done |
+| US02 | Consultar las funcionalidades principales | 3 | Done |
+| US03 | Consultar los planes del servicio | 2 | Done |
+| US04 | Acceder a la experiencia web de Vitalita | 2 | Done |
+| **Total** |  | **10 SP** | **Completed** |
 
 > **Nota de trazabilidad:** los Story Points registrados en esta sección deben mantenerse iguales a los utilizados en el Product Backlog del Capítulo III.
 
@@ -1842,13 +2179,13 @@ Las User Stories seleccionadas para Sprint 1 corresponden directamente al alcanc
 
 Para distribuir el trabajo del Sprint se definieron responsables para las principales áreas del Landing Page, manteniendo la posibilidad de colaboración y revisión cruzada entre todos los integrantes.
 
-| **Team Member**                      | **GitHub Username** | **Base, Hero & Navigation** | **Benefits & Segments** | **Plans** | **About & Team** | **FAQ, Legal & Integration** |
-| ------------------------------------ | ------------------- | :-------------------------: | :---------------------: | :-------: | :--------------: | :--------------------------: |
-| Espinoza Lopez, Paul Alejandro Angel | `R3memo`            |              C              |          **L**          |     C     |        C         |              C               |
-| Navarro Chang, Alicia Avril          | `Alice-keys`        |            **L**            |            C            |     C     |        C         |            **L**             |
-| Roque Tello, Jack Eddie              | `UPC-Skylar`        |              C              |            C            |     C     |      **L**       |              C               |
-| Videla Ventura, Jorge Joseph         | `JorgeVidVen`       |              C              |            C            |     C     |        C         |              C               |
-| Yanac Flores, Gabriel Stefano        | `u20241d945`        |              C              |            C            |   **L**   |        C         |              C               |
+| **Team Member** | **GitHub Username** | **Base, Hero & Navigation** | **Benefits & Segments** | **Plans** | **About & Team** | **FAQ, Legal & Integration** |
+| --- | --- | :---: | :---: | :---: | :---: | :---: |
+| Espinoza Lopez, Paul Alejandro Angel | `R3memo` | C | **L** | C | C | C |
+| Navarro Chang, Alicia Avril | `Alice-keys` | **L** | C | C | C | **L** |
+| Roque Tello, Jack Eddie | `UPC-Skylar` | C | C | C | **L** | C |
+| Videla Ventura, Jorge Joseph | `JorgeVidVen` | C | C | C | C | C |
+| Yanac Flores, Gabriel Stefano | `u20241d945` | C | C | **L** | C | C |
 
 **L:** Leader · **C:** Collaborator
 
@@ -1860,24 +2197,24 @@ La matriz debe mantenerse coherente con las tarjetas de Trello, el Sprint Backlo
 
 El Sprint Backlog 1 reúne las tareas necesarias para cumplir las User Stories US01–US04 y publicar la primera versión del Landing Page.
 
-**Trello Board:** [https://trello.com/b/B4BpwdYB/vitalita-trello](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+**Trello Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
 ![Sprint 1 Trello](assets/images/others/Trello-Sprint-1.png)
 
-_Figura X. Sprint 1 Board de Vitalita en Trello._
+_Figura 14. Sprint 1 Board de Vitalita en Trello._
 
-| **Story ID** | **Story Title**                           | **Task ID** | **Task Title**                    | **Task Description**                                                                                | **Estimation (Hours)** | **Assigned To** | **Status** |
-| ------------ | ----------------------------------------- | ----------- | --------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------: | --------------- | ---------- |
-| US01         | Conocer la propuesta de valor de Vitalita | T01         | Base structure, Navbar & Hero     | Implementar la estructura base, navegación y Hero del Landing Page.                                 |                      3 | `Alice-keys`    | Done       |
-| US01         | Conocer la propuesta de valor de Vitalita | T02         | Benefits & Target Segments        | Presentar los beneficios de Vitalita para cuidadoras, enfermeras y familiares.                      |                      2 | `R3memo`        | Done       |
-| US02         | Consultar las funcionalidades principales | T03         | Caregiver & Family Features       | Implementar las funcionalidades principales dirigidas a ambos segmentos.                            |                      2 | `R3memo`        | Done       |
-| US03         | Consultar los planes del servicio         | T04         | Pricing & Plans                   | Implementar los planes disponibles, métodos de pago mostrados y carrusel de precios.                |                      3 | `u20241d945`    | Done       |
-| US04         | Acceder a la experiencia web de Vitalita  | T05         | Login & Registration CTAs         | Implementar los llamados a la acción para login y registro desde el Landing Page.                   |                      1 | `Alice-keys`    | Done       |
-| US01-US04    | Landing Page supporting content           | T06         | About & Team                      | Implementar la presentación de Vitalita, Mobvite y los miembros del equipo.                         |                      2 | `UPC-Skylar`    | Done       |
-| US01-US04    | Landing Page supporting content           | T07         | FAQ, Footer & Legal Pages         | Implementar FAQ, footer, términos y página de privacidad.                                           |                      3 | `Alice-keys`    | Done       |
-| US01-US04    | Landing Page quality                      | T08         | Responsive & Interactive Behavior | Implementar menú móvil, comportamiento responsive, navegación, carruseles y elementos interactivos. |                      2 | `Alice-keys`    | Done       |
-| US01-US04    | Landing Page quality                      | T09         | Language Toggle & Accessibility   | Incorporar selector de idioma, HTML semántico y atributos ARIA básicos.                             |                      2 | `Alice-keys`    | Done       |
-| US01-US04    | Landing Page deployment                   | T10         | GitHub Pages Deployment           | Publicar y validar el Landing Page mediante GitHub Pages.                                           |                      1 | Team            | Done       |
+| **Story ID** | **Story Title** | **Task ID** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| --- | --- | --- | --- | --- | ---: | --- | --- |
+| US01 | Conocer la propuesta de valor de Vitalita | T01 | Base structure, Navbar & Hero | Implementar la estructura base, navegación y Hero del Landing Page. | 3 | `Alice-keys` | Done |
+| US01 | Conocer la propuesta de valor de Vitalita | T02 | Benefits & Target Segments | Presentar los beneficios de Vitalita para cuidadoras, enfermeras y familiares. | 2 | `R3memo` | Done |
+| US02 | Consultar las funcionalidades principales | T03 | Caregiver & Family Features | Implementar las funcionalidades principales dirigidas a ambos segmentos. | 2 | `R3memo` | Done |
+| US03 | Consultar los planes del servicio | T04 | Pricing & Plans | Implementar los planes disponibles, métodos de pago mostrados y carrusel de precios. | 3 | `u20241d945` | Done |
+| US04 | Acceder a la experiencia web de Vitalita | T05 | Login & Registration CTAs | Implementar los llamados a la acción para login y registro desde el Landing Page. | 1 | `Alice-keys` | Done |
+| US01-US04 | Landing Page supporting content | T06 | About & Team | Implementar la presentación de Vitalita, Mobvite y los miembros del equipo. | 2 | `UPC-Skylar` | Done |
+| US01-US04 | Landing Page supporting content | T07 | FAQ, Footer & Legal Pages | Implementar FAQ, footer, términos y página de privacidad. | 3 | `Alice-keys` | Done |
+| US01-US04 | Landing Page quality | T08 | Responsive & Interactive Behavior | Implementar menú móvil, comportamiento responsive, navegación, carruseles y elementos interactivos. | 2 | `Alice-keys` | Done |
+| US01-US04 | Landing Page quality | T09 | Language Toggle & Accessibility | Incorporar selector de idioma, HTML semántico y atributos ARIA básicos. | 2 | `Alice-keys` | Done |
+| US01-US04 | Landing Page deployment | T10 | GitHub Pages Deployment | Publicar y validar el Landing Page mediante GitHub Pages. | 1 | Team | Done |
 
 Las cuatro User Stories comprometidas para el Sprint 1 se consideran completadas dentro del alcance definido para la primera versión del Landing Page.
 
@@ -1889,26 +2226,26 @@ Durante el Sprint 1 se realizaron commits relacionados con la estructura base, n
 
 **Landing Page Repository:** [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)
 
-| **Repository**         | **Branch** | **Commit Id** | **Commit Message**                                                           | **Committed on (Date)** |
-| ---------------------- | ---------- | ------------- | ---------------------------------------------------------------------------- | ----------------------- |
-| `Mobvite/langing-page` | `main`     | `a36e5c9`     | `chore: initialize project structure and README`                             | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `2b4d19a`     | `feat: add index.html base scaffold (head, navbar, hero, section anchors)`   | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `63eb48e`     | `feat: add base behavior (mobile menu, scrollspy, language toggle, CTAs)`    | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `f31b9d1`     | `feat: add benefits, caregivers, and families sections to index.html`        | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `6018aff`     | `feat: add benefits, caregivers, and families sections styles to styles.css` | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `a21dbd0`     | `feat: Add pricing section with plans and payment methods`                   | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `a4a3868`     | `feat: Add pricing section styles to styles.css`                             | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `ee198d7`     | `feat: Add pricing carousel functionality with navigation`                   | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `72901fb`     | `feat: add about team section`                                               | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `b0a7827`     | `chore: add members photos`                                                  | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `b0790a0`     | `feat: add terms and privacy pages`                                          | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `6964cc2`     | `feat: add faq and footer styles, image and carousel animations`             | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `de59f89`     | `feat: add faq accordion and pricing and team carousels`                     | 2026-09-18              |
-| `Mobvite/langing-page` | `main`     | `b44a88c`     | `feat: add real images, faq and footer, fix asset paths`                     | 2026-09-18              |
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- |
+| `Mobvite/langing-page` | `main` | `a36e5c9` | `chore: initialize project structure and README` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `2b4d19a` | `feat: add index.html base scaffold (head, navbar, hero, section anchors)` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `63eb48e` | `feat: add base behavior (mobile menu, scrollspy, language toggle, CTAs)` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `f31b9d1` | `feat: add benefits, caregivers, and families sections to index.html` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `6018aff` | `feat: add benefits, caregivers, and families sections styles to styles.css` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `a21dbd0` | `feat: Add pricing section with plans and payment methods` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `a4a3868` | `feat: Add pricing section styles to styles.css` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `ee198d7` | `feat: Add pricing carousel functionality with navigation` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `72901fb` | `feat: add about team section` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `b0a7827` | `chore: add members photos` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `b0790a0` | `feat: add terms and privacy pages` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `6964cc2` | `feat: add faq and footer styles, image and carousel animations` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `de59f89` | `feat: add faq accordion and pricing and team carousels` | 2026-09-18 |
+| `Mobvite/langing-page` | `main` | `b44a88c` | `feat: add real images, faq and footer, fix asset paths` | 2026-09-18 |
 
 ![Development Evidence - Commits](assets/images/others/commits.png)
 
-_Figura X. Historial de commits del Landing Page durante Sprint 1._
+_Figura 15. Historial de commits del Landing Page durante Sprint 1._
 
 ---
 
@@ -1942,23 +2279,23 @@ Entre las funcionalidades y secciones implementadas se encuentran:
 
 ![Landing Page Evidence 1](assets/images/others/lpevidencia1.png)
 
-_Figura X. Evidencia de ejecución del Landing Page - vista 1._
+_Figura 16. Evidencia de ejecución del Landing Page - vista 1._
 
 ![Landing Page Evidence 2](assets/images/others/lpevidencia2.png)
 
-_Figura X. Evidencia de ejecución del Landing Page - vista 2._
+_Figura 17. Evidencia de ejecución del Landing Page - vista 2._
 
 ![Landing Page Evidence 3](assets/images/others/lpevidencia3.png)
 
-_Figura X. Evidencia de ejecución del Landing Page - vista 3._
+_Figura 18. Evidencia de ejecución del Landing Page - vista 3._
 
 ![Landing Page Evidence 4](assets/images/others/lpevidencia4.png)
 
-_Figura X. Evidencia de ejecución del Landing Page - vista 4._
+_Figura 19. Evidencia de ejecución del Landing Page - vista 4._
 
 ![Landing Page Evidence 5](assets/images/others/lpevidencia5.png)
 
-_Figura X. Evidencia de ejecución del Landing Page - vista 5._
+_Figura 20. Evidencia de ejecución del Landing Page - vista 5._
 
 ---
 
@@ -1997,7 +2334,7 @@ El deployment permite acceder públicamente al incremento desarrollado durante S
 
 ![GitHub Pages Deployment Evidence](assets/images/others/github-pages.png)
 
-_Figura X. Evidencia de configuración y despliegue mediante GitHub Pages._
+_Figura 21. Evidencia de configuración y despliegue mediante GitHub Pages._
 
 El procedimiento de despliegue aplicado fue:
 
@@ -2017,37 +2354,37 @@ Durante Sprint 1 el equipo utilizó GitHub y Trello para distribuir, implementar
 
 El historial del repositorio evidencia contribuciones relacionadas con estructura, contenido, estilos, interacción, planes, presentación del equipo y recursos visuales.
 
-| **Team Member**                      | **GitHub Username / Author** | **Principal evidence during Sprint 1**                                                                                                     |
-| ------------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Espinoza Lopez, Paul Alejandro Angel | `R3memo`                     | Implementación y estilos de las secciones Benefits, Caregivers y Families.                                                                 |
-| Navarro Chang, Alicia Avril          | `Alice-keys` / `avril`       | Estructura inicial, Hero, navegación, comportamiento responsive, selector de idioma, FAQ, footer, páginas legales, imágenes e integración. |
-| Roque Tello, Jack Eddie              | `UPC-Skylar`                 | Sección About/Team y fotografías de los integrantes.                                                                                       |
-| Videla Ventura, Jorge Joseph         | `JorgeVidVen`                | Participación y colaboración en las actividades del Sprint según la asignación del equipo y el tablero de Trello.                          |
-| Yanac Flores, Gabriel Stefano        | `u20241d945`                 | Implementación de la sección Pricing, estilos y comportamiento del carrusel de planes.                                                     |
+| **Team Member** | **GitHub Username / Author** | **Principal evidence during Sprint 1** |
+| --- | --- | --- |
+| Espinoza Lopez, Paul Alejandro Angel | `R3memo` | Implementación y estilos de las secciones Benefits, Caregivers y Families. |
+| Navarro Chang, Alicia Avril | `Alice-keys` / `avril` | Estructura inicial, Hero, navegación, comportamiento responsive, selector de idioma, FAQ, footer, páginas legales, imágenes e integración. |
+| Roque Tello, Jack Eddie | `UPC-Skylar` | Sección About/Team y fotografías de los integrantes. |
+| Videla Ventura, Jorge Joseph | `JorgeVidVen` | Participación y colaboración en las actividades del Sprint según la asignación del equipo y el tablero de Trello. |
+| Yanac Flores, Gabriel Stefano | `u20241d945` | Implementación de la sección Pricing, estilos y comportamiento del carrusel de planes. |
 
 ##### Landing Page Collaboration
 
 ![Landing Page Contributors](assets/images/others/contributors.png)
 
-_Figura X. Contributors del repositorio del Landing Page._
+_Figura 22. Contributors del repositorio del Landing Page._
 
 ##### Project Report Collaboration
 
 ![Project Report Contributors](assets/images/others/contributors1.png)
 
-_Figura X. Contributors del repositorio de documentación Vitalita-Report._
+_Figura 23. Contributors del repositorio de documentación Vitalita-Report._
 
 ##### Commit Activity
 
 ![Sprint 1 Commit Activity](assets/images/others/commits.png)
 
-_Figura X. Actividad de commits registrada durante Sprint 1._
+_Figura 24. Actividad de commits registrada durante Sprint 1._
 
 ##### Trello Collaboration
 
 ![Sprint 1 Trello](assets/images/others/Trello-Sprint-1.png)
 
-_Figura X. Tablero utilizado para el seguimiento colaborativo de Sprint 1._
+_Figura 25. Tablero utilizado para el seguimiento colaborativo de Sprint 1._
 
 Las evidencias anteriores permiten contrastar la participación registrada en GitHub con las tareas planificadas en Trello y con la distribución presentada en la matriz de Aspect Leaders and Collaborators.
 
@@ -2059,18 +2396,18 @@ El Sprint 2 comprendió la implementación de la primera versión funcional de l
 
 #### 5.2.2.1. Sprint Planning 2
 
-| **Campo**                  | **Detalle**                                                                                                                                                                                                    |
-| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Sprint                     | Sprint 2                                                                                                                                                                                                       |
-| Período                    | 29/09/2026 al 05/10/2026                                                                                                                                                                                       |
-| Participantes              | Paul Espinoza, Alicia Navarro, Jack Roque, Jorge Videla y Gabriel Yanac                                                                                                                                        |
-| Objetivo                   | Implementar la primera versión integrada de la aplicación web para cuidadoras y familiares, con persistencia simulada mediante JSON Server.                                                                    |
-| Historias comprometidas    | 32 User Stories                                                                                                                                                                                                |
-| Story Points comprometidos | 113 SP                                                                                                                                                                                                         |
-| Story Points completados   | 113 SP                                                                                                                                                                                                         |
-| Velocidad del Sprint       | 113 SP                                                                                                                                                                                                         |
-| Resultado de la revisión   | Las historias comprometidas quedaron integradas en el repositorio y fueron validadas localmente mediante los flujos principales de cuidadora y familiar.                                                       |
-| Retrospectiva              | La separación por bounded contexts facilitó la integración. Como mejora, el equipo debe registrar desde el inicio el tablero, las horas y la trazabilidad individual para evitar reconstrucciones posteriores. |
+| **Campo** | **Detalle** |
+| --- | --- |
+| Sprint | Sprint 2 |
+| Período | 29/09/2026 al 05/10/2026 |
+| Participantes | Paul Espinoza, Alicia Navarro, Jack Roque, Jorge Videla y Gabriel Yanac |
+| Objetivo | Implementar la primera versión integrada de la aplicación web para cuidadoras y familiares, con persistencia simulada mediante JSON Server. |
+| Historias comprometidas | 32 User Stories |
+| Story Points comprometidos | 113 SP |
+| Story Points completados | 113 SP |
+| Velocidad del Sprint | 113 SP |
+| Resultado de la revisión | Las historias comprometidas quedaron integradas en el repositorio y fueron validadas localmente mediante los flujos principales de cuidadora y familiar. |
+| Retrospectiva | La separación por bounded contexts facilitó la integración. Como mejora, el equipo debe registrar desde el inicio el tablero, las horas y la trazabilidad individual para evitar reconstrucciones posteriores. |
 
 El alcance se obtuvo a partir de las posiciones 5 a 36 del Product Backlog. Estas 32 historias suman 113 SP; por ello, esa cifra se utiliza como velocidad verificable del Sprint.
 
@@ -2078,88 +2415,89 @@ El alcance se obtuvo a partir de las posiciones 5 a 36 del Product Backlog. Esta
 
 Para distribuir el trabajo se asignó un área funcional principal a cada integrante. La matriz representa responsabilidades acordadas para el Sprint y no sustituye la autoría registrada por Git.
 
-| **Team Member**                      | **GitHub Username** | **IAM & Shared Experience** | **Profiles & Family Access** | **Monitoring & Clinical Records** | **Assets, Dashboard & Emergency** | **Planning, Subscriptions & Integration** |
-| ------------------------------------ | ------------------- | :-------------------------: | :--------------------------: | :-------------------------------: | :-------------------------------: | :---------------------------------------: |
-| Espinoza Lopez, Paul Alejandro Angel | R3memo              |              C              |              C               |               **L**               |                 C                 |                     C                     |
-| Navarro Chang, Alicia Avril          | Alice-keys          |            **L**            |              C               |                 C                 |                 C                 |                     C                     |
-| Roque Tello, Jack Eddie              | UPC-Skylar          |              C              |              C               |                 C                 |                 C                 |                   **L**                   |
-| Videla Ventura, Jorge Joseph         | JorgeVidVen         |              C              |            **L**             |                 C                 |                 C                 |                     C                     |
-| Yanac Flores, Gabriel Stefano        | u20241d945          |              C              |              C               |                 C                 |               **L**               |                     C                     |
+| **Team Member** | **GitHub Username** | **IAM & Shared Experience** | **Profiles & Family Access** | **Monitoring & Clinical Records** | **Assets, Dashboard & Emergency** | **Planning, Subscriptions & Integration** |
+| --- | --- | :---: | :---: | :---: | :---: | :---: |
+| Espinoza Lopez, Paul Alejandro Angel | R3memo | C | C | **L** | C | C |
+| Navarro Chang, Alicia Avril | Alice-keys | **L** | C | C | C | C |
+| Roque Tello, Jack Eddie | UPC-Skylar | C | C | C | C | **L** |
+| Videla Ventura, Jorge Joseph | JorgeVidVen | C | **L** | C | C | C |
+| Yanac Flores, Gabriel Stefano | u20241d945 | C | C | C | **L** | C |
 
 **L:** Leader / **C:** Collaborator
 
 #### 5.2.2.3. Sprint Backlog 2
 
-**Trello Board:** [https://trello.com/b/B4BpwdYB/vitalita-trello](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+**Trello Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
 ![Sprint 2 Trello](assets/images/others/Trello-Sprint-2.png)
 
-| **Story ID** | **Story Title**                                             | **Task ID** | **Task Title**                                                             |  **SP** | **Hours**         | **Assigned Area Leader** | **Status**  |
-| ------------ | ----------------------------------------------------------- | ----------- | -------------------------------------------------------------------------- | ------: | ----------------- | ------------------------ | ----------- |
-| US39         | Cambiar el idioma del sitio                                 | T11         | Implementar internacionalización en español e inglés                       |       1 | No registrado     | Alicia Navarro           | Done        |
-| US40         | Consultar los términos y condiciones                        | T12         | Integrar enlaces legales consistentes en la aplicación                     |       1 | No registrado     | Alicia Navarro           | Done        |
-| US07         | Registrar un adulto mayor                                   | T13         | Implementar formulario y registro de adultos mayores                       |       5 | No registrado     | Jorge Videla             | Done        |
-| US13         | Registrar un reporte diario                                 | T14         | Implementar reporte diario y línea de tiempo                               |       3 | No registrado     | Paul Espinoza            | Done        |
-| US14         | Registrar signos vitales                                    | T15         | Implementar formulario y resumen de signos vitales                         |       3 | No registrado     | Paul Espinoza            | Done        |
-| US15         | Registrar la administración de medicamentos                 | T16         | Implementar medicación y registro de dosis                                 |       5 | No registrado     | Paul Espinoza            | Done        |
-| US16         | Registrar una cita médica                                   | T17         | Implementar registro de citas médicas                                      |       3 | No registrado     | Paul Espinoza            | Done        |
-| US17         | Registrar el resultado de una cita médica                   | T18         | Incorporar resultados y observaciones de citas                             |       3 | No registrado     | Paul Espinoza            | Done        |
-| US18         | Registrar un examen médico                                  | T19         | Implementar registro y consulta de exámenes                                |       3 | No registrado     | Paul Espinoza            | Done        |
-| US19         | Adjuntar evidencia fotográfica de un examen                 | T20         | Integrar evidencias clínicas y almacenamiento de archivos                  |       5 | No registrado     | Gabriel Yanac            | Done        |
-| US11         | Invitar a un familiar autorizado                            | T21         | Implementar invitación y asociación de familiares                          |       5 | No registrado     | Jorge Videla             | Done        |
-| US31         | Crear cuenta de familiar mediante invitación                | T22         | Implementar registro mediante código de invitación                         |       3 | No registrado     | Alicia Navarro           | Done        |
-| US22         | Consultar el panel familiar de solo lectura                 | T23         | Implementar dashboard familiar sin edición                                 |       5 | No registrado     | Gabriel Yanac            | Done        |
-| US23         | Consultar el historial centralizado del adulto mayor        | T24         | Integrar historial clínico y de cuidados                                   |       5 | No registrado     | Gabriel Yanac            | Done        |
-| US26         | Consultar el resumen de emergencia                          | T25         | Implementar resumen clínico de emergencia                                  |       3 | No registrado     | Gabriel Yanac            | Done        |
-| US37         | Exportar el resumen de emergencia en PDF                    | T26         | Generar documento PDF para atención de emergencia                          |       3 | No registrado     | Gabriel Yanac            | Done        |
-| US33         | Consultar el calendario de actividades                      | T27         | Implementar calendario integrado del cuidado                               |       3 | No registrado     | Jack Roque               | Done        |
-| US25         | Recibir recordatorios automáticos de actividades pendientes | T28         | Implementar reglas y panel de recordatorios                                |       5 | No registrado     | Jack Roque               | Done        |
-| US34         | Crear un recordatorio personalizado                         | T29         | Implementar formulario y validación de recordatorios                       |       2 | No registrado     | Jack Roque               | Done        |
-| US24         | Recibir notificaciones ante actualizaciones relevantes      | T30         | Integrar notificaciones para familiares autorizados                        |       5 | No registrado     | Jack Roque               | Done        |
-| US20         | Registrar terapias y actividades de cuidado                 | T31         | Incorporar actividades al seguimiento del paciente                         |       3 | No registrado     | Paul Espinoza            | Done        |
-| US36         | Filtrar el historial del adulto mayor                       | T32         | Implementar filtros por tipo, fecha y palabra clave                        |       3 | No registrado     | Gabriel Yanac            | Done        |
-| US08         | Consultar el perfil de un adulto mayor                      | T33         | Implementar consulta y selección del paciente                              |       2 | No registrado     | Jorge Videla             | Done        |
-| US09         | Actualizar los datos básicos del adulto mayor               | T34         | Implementar edición validada del perfil                                    |       3 | No registrado     | Jorge Videla             | Done        |
-| US32         | Gestionar los familiares autorizados                        | T35         | Implementar consulta y revocación de accesos                               |       3 | No registrado     | Jorge Videla             | Done        |
-| US35         | Actualizar mi perfil profesional                            | T36         | Implementar perfil profesional de la cuidadora                             |       2 | No registrado     | Jorge Videla             | Done        |
-| US10         | Gestionar múltiples adultos mayores                         | T37         | Implementar selector y contexto independiente por paciente                 |       5 | No registrado     | Jorge Videla             | Done        |
-| US28         | Seleccionar un plan de suscripción                          | T38         | Implementar selección de planes y capacidades                              |       3 | No registrado     | Jack Roque               | Done        |
-| US29         | Pagar la suscripción mediante la pasarela                   | T39         | Integrar flujo simulado de pago con Culqi                                  |       5 | No registrado     | Jack Roque               | Done        |
-| US38         | Consultar el estado de mi suscripción y pagos               | T40         | Implementar consulta de plan y pagos                                       |       3 | No registrado     | Jack Roque               | Done        |
-| US05         | Registrar una cuenta de cuidadora o enfermera               | T41         | Implementar registro de cuidadora y creación de perfil                     |       5 | No registrado     | Alicia Navarro           | Done        |
-| US06         | Iniciar sesión con permisos según el rol                    | T42         | Implementar autenticación, sesión y autorización por rol                   |       5 | No registrado     | Alicia Navarro           | Done        |
-| US04         | Acceder a la experiencia web desde cada segmento            | T43         | Conectar los call-to-action del Landing Page con la Web Application        |       2 | No registrado     | Alicia Navarro           | Done        |
-| US02         | Consultar las funcionalidades principales                   | T44         | Incorporar galería de capturas del producto en el Landing Page             |       2 | No registrado     | Alicia Navarro           | Done        |
-| US03         | Consultar los planes del servicio                           | T45         | Alinear los planes del Landing Page con los de la Web Application          |       2 | No registrado     | Alicia Navarro           | Done        |
-| US01         | Conocer la propuesta de valor de Vitalita                   | T46         | Completar el contenido de preguntas frecuentes del Landing Page            |       1 | No registrado     | Alicia Navarro           | Done        |
-| US40         | Consultar los términos y condiciones                        | T47         | Corregir la navegación y los accesos del footer del Landing Page           |       1 | No registrado     | Alicia Navarro           | Done        |
-| US39         | Cambiar el idioma del sitio                                 | T48         | Completar la internacionalización y fijar inglés por defecto en el Landing |       2 | No registrado     | Alicia Navarro           | Done        |
-| **Total**    |                                                             |             |                                                                            | **123** | **No registrado** |                          | **38 Done** |
+| **Story ID** | **Story Title** | **Task ID** | **Task Title** | **SP** | **Hours** | **Assigned Area Leader** | **Status** |
+| --- | --- | --- | --- | ---: | --- | --- | --- |
+| US39 | Cambiar el idioma del sitio | T11 | Implementar internacionalización en español e inglés | 1 | No registrado | Alicia Navarro | Done |
+| US40 | Consultar los términos y condiciones | T12 | Integrar enlaces legales consistentes en la aplicación | 1 | No registrado | Alicia Navarro | Done |
+| US07 | Registrar un adulto mayor | T13 | Implementar formulario y registro de adultos mayores | 5 | No registrado | Jorge Videla | Done |
+| US13 | Registrar un reporte diario | T14 | Implementar reporte diario y línea de tiempo | 3 | No registrado | Paul Espinoza | Done |
+| US14 | Registrar signos vitales | T15 | Implementar formulario y resumen de signos vitales | 3 | No registrado | Paul Espinoza | Done |
+| US15 | Registrar la administración de medicamentos | T16 | Implementar medicación y registro de dosis | 5 | No registrado | Paul Espinoza | Done |
+| US16 | Registrar una cita médica | T17 | Implementar registro de citas médicas | 3 | No registrado | Paul Espinoza | Done |
+| US17 | Registrar el resultado de una cita médica | T18 | Incorporar resultados y observaciones de citas | 3 | No registrado | Paul Espinoza | Done |
+| US18 | Registrar un examen médico | T19 | Implementar registro y consulta de exámenes | 3 | No registrado | Paul Espinoza | Done |
+| US19 | Adjuntar evidencia fotográfica de un examen | T20 | Integrar evidencias clínicas y almacenamiento de archivos | 5 | No registrado | Gabriel Yanac | Done |
+| US11 | Invitar a un familiar autorizado | T21 | Implementar invitación y asociación de familiares | 5 | No registrado | Jorge Videla | Done |
+| US31 | Crear cuenta de familiar mediante invitación | T22 | Implementar registro mediante código de invitación | 3 | No registrado | Alicia Navarro | Done |
+| US22 | Consultar el panel familiar de solo lectura | T23 | Implementar dashboard familiar sin edición | 5 | No registrado | Gabriel Yanac | Done |
+| US23 | Consultar el historial centralizado del adulto mayor | T24 | Integrar historial clínico y de cuidados | 5 | No registrado | Gabriel Yanac | Done |
+| US26 | Consultar el resumen de emergencia | T25 | Implementar resumen clínico de emergencia | 3 | No registrado | Gabriel Yanac | Done |
+| US37 | Exportar el resumen de emergencia en PDF | T26 | Generar documento PDF para atención de emergencia | 3 | No registrado | Gabriel Yanac | Done |
+| US33 | Consultar el calendario de actividades | T27 | Implementar calendario integrado del cuidado | 3 | No registrado | Jack Roque | Done |
+| US25 | Recibir recordatorios automáticos de actividades pendientes | T28 | Implementar reglas y panel de recordatorios | 5 | No registrado | Jack Roque | Done |
+| US34 | Crear un recordatorio personalizado | T29 | Implementar formulario y validación de recordatorios | 2 | No registrado | Jack Roque | Done |
+| US24 | Recibir notificaciones ante actualizaciones relevantes | T30 | Integrar notificaciones para familiares autorizados | 5 | No registrado | Jack Roque | Done |
+| US20 | Registrar terapias y actividades de cuidado | T31 | Incorporar actividades al seguimiento del paciente | 3 | No registrado | Paul Espinoza | Done |
+| US36 | Filtrar el historial del adulto mayor | T32 | Implementar filtros por tipo, fecha y palabra clave | 3 | No registrado | Gabriel Yanac | Done |
+| US08 | Consultar el perfil de un adulto mayor | T33 | Implementar consulta y selección del paciente | 2 | No registrado | Jorge Videla | Done |
+| US09 | Actualizar los datos básicos del adulto mayor | T34 | Implementar edición validada del perfil | 3 | No registrado | Jorge Videla | Done |
+| US32 | Gestionar los familiares autorizados | T35 | Implementar consulta y revocación de accesos | 3 | No registrado | Jorge Videla | Done |
+| US35 | Actualizar mi perfil profesional | T36 | Implementar perfil profesional de la cuidadora | 2 | No registrado | Jorge Videla | Done |
+| US10 | Gestionar múltiples adultos mayores | T37 | Implementar selector y contexto independiente por paciente | 5 | No registrado | Jorge Videla | Done |
+| US28 | Seleccionar un plan de suscripción | T38 | Implementar selección de planes y capacidades | 3 | No registrado | Jack Roque | Done |
+| US29 | Pagar la suscripción mediante la pasarela | T39 | Integrar flujo simulado de pago con Culqi | 5 | No registrado | Jack Roque | Done |
+| US38 | Consultar el estado de mi suscripción y pagos | T40 | Implementar consulta de plan y pagos | 3 | No registrado | Jack Roque | Done |
+| US05 | Registrar una cuenta de cuidadora o enfermera | T41 | Implementar registro de cuidadora y creación de perfil | 5 | No registrado | Alicia Navarro | Done |
+| US06 | Iniciar sesión con permisos según el rol | T42 | Implementar autenticación, sesión y autorización por rol | 5 | No registrado | Alicia Navarro | Done |
+| US04 | Acceder a la experiencia web desde cada segmento | T43 | Conectar los call-to-action del Landing Page con la Web Application | 2 | No registrado | Alicia Navarro | Done |
+| US02 | Consultar las funcionalidades principales | T44 | Incorporar galería de capturas del producto en el Landing Page | 2 | No registrado | Alicia Navarro | Done |
+| US03 | Consultar los planes del servicio | T45 | Alinear los planes del Landing Page con los de la Web Application | 2 | No registrado | Alicia Navarro | Done |
+| US01 | Conocer la propuesta de valor de Vitalita | T46 | Completar el contenido de preguntas frecuentes del Landing Page | 1 | No registrado | Alicia Navarro | Done |
+| US40 | Consultar los términos y condiciones | T47 | Corregir la navegación y los accesos del footer del Landing Page | 1 | No registrado | Alicia Navarro | Done |
+| US39 | Cambiar el idioma del sitio | T48 | Completar la internacionalización y fijar inglés por defecto en el Landing | 2 | No registrado | Alicia Navarro | Done |
+| **Total** |  |  |  | **123** | **No registrado** |  | **38 Done** |
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
 La tabla reúne commits representativos y verificables de los repositorios [vitalita-frontend](https://github.com/Mobvite/vitalita-frontend) y [langing-page](https://github.com/Mobvite/langing-page). La columna Author conserva la identidad registrada por Git.
 
-| **Repository**    | **Branch**                             | **Commit**                                                                                              | **Message**                                                                                                                                                                                                                                                                                              | **Author** | **Date**   | **Related Stories**          |
-| ----------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------- | ---------------------------- |
-| vitalita-frontend | feature/project-setup                  | [012823b](https://github.com/Mobvite/vitalita-frontend/commit/012823ba6290e14a0933f56b93cf682dd005273a) | chore: initialize vue3 frontend with vite                                                                                                                                                                                                                                                                | UPC-Skylar | 29/09/2026 | Technical foundation         |
-| vitalita-frontend | feature/fake-api-server                | [0c9106c](https://github.com/Mobvite/vitalita-frontend/commit/0c9106cefefbf1c807180861089bd47ed1906eb1) | feat(server): add json-server routes and start script                                                                                                                                                                                                                                                    | UPC-Skylar | 29/09/2026 | All data-backed stories      |
-| vitalita-frontend | feature/shared-layout                  | [e9ebf73](https://github.com/Mobvite/vitalita-frontend/commit/e9ebf738b3863a8572da8d1ca0ee29444374f5e4) | feat(shared): add side navigation and layout                                                                                                                                                                                                                                                             | UPC-Skylar | 29/09/2026 | US06–US40                    |
-| vitalita-frontend | feature/iam-sign-in                    | [1f102b7](https://github.com/Mobvite/vitalita-frontend/commit/1f102b7d9b27d775cc4da1075d31cf16c0cad101) | feat(iam): add sign-in view with role selection                                                                                                                                                                                                                                                          | UPC-Skylar | 29/09/2026 | US06                         |
-| vitalita-frontend | feature/iam-family-sign-up             | [4576243](https://github.com/Mobvite/vitalita-frontend/commit/457624314fb03106eabc4a20b69dd492a4542839) | feat(iam): add family sign-up with invitation code                                                                                                                                                                                                                                                       | UPC-Skylar | 29/09/2026 | US31                         |
-| vitalita-frontend | feature/profiles-older-adults          | [5b80a44](https://github.com/Mobvite/vitalita-frontend/commit/5b80a446d273e2ab4be3f10e4ee9c43125003531) | feat(profiles): add older adult list and form views                                                                                                                                                                                                                                                      | UPC-Skylar | 29/09/2026 | US07–US10                    |
-| vitalita-frontend | feature/profiles-family-access         | [85a6bff](https://github.com/Mobvite/vitalita-frontend/commit/85a6bffbce702080f27fcb7dbffa8752396945af) | feat(profiles): add family member invitation dialog and add family members list with access revocation                                                                                                                                                                                                   | UPC-Skylar | 29/09/2026 | US11, US32                   |
-| vitalita-frontend | feature/profiles-caregiver-profile     | [adfca72](https://github.com/Mobvite/vitalita-frontend/commit/adfca72ff0af2d97cf5462332662d06e8eb84eca) | feat(profiles): add caregiver professional profile view                                                                                                                                                                                                                                                  | UPC-Skylar | 29/09/2026 | US35                         |
-| vitalita-frontend | feature/monitoring-health-summary      | [878de7e](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) | feat(monitoring): add appointment dialog, add clinical records view, add exam dialog, add daily report dialog, add patient notes view with timeline, add health summary view, open health summary as caregiver home, add medication schedule with dose registration, add vital signs registration dialog | UPC-Skylar | 30/09/2026 | US13–US18, US20              |
-| vitalita-frontend | feature/asset-management-evidences     | [e84565f](https://github.com/Mobvite/vitalita-frontend/commit/e84565faddc422068bbddb7bf28fc5371f8c2d67) | feat(asset-management): add asset api and assembler, add cloudinary file storage adapter, add asset management store, add evidence dialog with drag and drop, show exam evidences in clinical records                                                                                                    | UPC-Skylar | 30/09/2026 | US19                         |
-| vitalita-frontend | fix/latest-feature-integration         | [873f14a](https://github.com/Mobvite/vitalita-frontend/commit/873f14a690f1702ff573c2efb4c833fb953f5ff1) | feat(asset-management and dashboard): add family dashboard read model, add dashboard store, add home view, add patient history view with filters, add role home redirect and history navigation, and for i18n add asset management and dashboard transaltions                                            | UPC-Skylar | 30/09/2026 | US22, US23, US26, US36, US37 |
-| vitalita-frontend | feature/planning-calendar              | [f798b83](https://github.com/Mobvite/vitalita-frontend/commit/f798b83310ea6dbd39c970911c1121224c0f2287) | feat(planning): add planning routes, data composable and care calendar view                                                                                                                                                                                                                              | UPC-Skylar | 30/09/2026 | US33                         |
-| vitalita-frontend | feature/planning-reminders             | [f7b0b12](https://github.com/Mobvite/vitalita-frontend/commit/f7b0b123768af5023eb405807c2c8e272db130de) | feat(planning): add reminder dialog and upcoming reminders panel                                                                                                                                                                                                                                         | UPC-Skylar | 30/09/2026 | US25, US34                   |
-| vitalita-frontend | feature/planning-calendar              | [8434385](https://github.com/Mobvite/vitalita-frontend/commit/84343852e556d447b99fb38bc8cb5bb73a571a3a) | feat(planning): add notification bell, translations and family notifications                                                                                                                                                                                                                             | UPC-Skylar | 30/09/2026 | US24                         |
-| vitalita-frontend | fix/planning-subscriptions-integration | [79a705a](https://github.com/Mobvite/vitalita-frontend/commit/79a705a718bfbe64449ec596660b01ff8085e79a) | feat: add suscriptions, i18n, document environment variables, add culqi simulated payment gateway, add subscribe and payment history to the store, add payments endopoints and assembler                                                                                                                 | UPC-Skylar | 30/09/2026 | US28, US29, US38             |
-| vitalita-frontend | feature/app-configuration              | [20d03ae](https://github.com/Mobvite/vitalita-frontend/commit/20d03ae20376a0de0f64531b25cfe9c03dcec3ff) | feat(i18n): add i18n setup with english and spanish locales                                                                                                                                                                                                                                              | UPC-Skylar | 29/09/2026 | US39                         |
-| vitalita-frontend | feature/shared-layout                  | [9d66df1](https://github.com/Mobvite/vitalita-frontend/commit/9d66df127c0c768a0a926c8284629786e8b5af0c) | feat(shared): add header and footer                                                                                                                                                                                                                                                                      | UPC-Skylar | 29/09/2026 | US40                         |
-| vitalita-frontend | fix/iam-session-inactivity-timeout     | [6430154](https://github.com/Mobvite/vitalita-frontend/commit/643015421b04110cfd7e6e5e70832cb574828563) | fix(iam): expire sessions after 30 minutes of inactivity                                                                                                                                                                                                                                                 | UPC-Skylar | 05/10/2026 | US06                         || langing-page | feature/landing-course-requirements | [06d27f6](https://github.com/Mobvite/langing-page/commit/06d27f6f7fb2b8e176bad68a5eb5ee64a8f22ea5) | fix(i18n): add missing translation attributes to all sections | Alice-keys | 2026-10-05 | US39 |
+| **Repository** | **Branch** | **Commit** | **Message** | **Author** | **Date** | **Related Stories** |
+| --- | --- | --- | --- | --- | --- | --- |
+| vitalita-frontend | feature/project-setup | [012823b](https://github.com/Mobvite/vitalita-frontend/commit/012823ba6290e14a0933f56b93cf682dd005273a) | chore: initialize vue3 frontend with vite | UPC-Skylar | 29/09/2026 | Technical foundation |
+| vitalita-frontend | feature/fake-api-server | [0c9106c](https://github.com/Mobvite/vitalita-frontend/commit/0c9106cefefbf1c807180861089bd47ed1906eb1) | feat(server): add json-server routes and start script | UPC-Skylar | 29/09/2026 | All data-backed stories |
+| vitalita-frontend | feature/shared-layout | [e9ebf73](https://github.com/Mobvite/vitalita-frontend/commit/e9ebf738b3863a8572da8d1ca0ee29444374f5e4) | feat(shared): add side navigation and layout | UPC-Skylar | 29/09/2026 | US06–US40 |
+| vitalita-frontend | feature/iam-sign-in | [1f102b7](https://github.com/Mobvite/vitalita-frontend/commit/1f102b7d9b27d775cc4da1075d31cf16c0cad101) | feat(iam): add sign-in view with role selection | UPC-Skylar | 29/09/2026 | US06 |
+| vitalita-frontend | feature/iam-family-sign-up | [4576243](https://github.com/Mobvite/vitalita-frontend/commit/457624314fb03106eabc4a20b69dd492a4542839) | feat(iam): add family sign-up with invitation code | UPC-Skylar | 29/09/2026 | US31 |
+| vitalita-frontend | feature/profiles-older-adults | [5b80a44](https://github.com/Mobvite/vitalita-frontend/commit/5b80a446d273e2ab4be3f10e4ee9c43125003531) | feat(profiles): add older adult list and form views | UPC-Skylar | 29/09/2026 | US07–US10 |
+| vitalita-frontend | feature/profiles-family-access | [85a6bff](https://github.com/Mobvite/vitalita-frontend/commit/85a6bffbce702080f27fcb7dbffa8752396945af) | feat(profiles): add family member invitation dialog and add family members list with access revocation | UPC-Skylar | 29/09/2026 | US11, US32 |
+| vitalita-frontend | feature/profiles-caregiver-profile | [adfca72](https://github.com/Mobvite/vitalita-frontend/commit/adfca72ff0af2d97cf5462332662d06e8eb84eca) | feat(profiles): add caregiver professional profile view | UPC-Skylar | 29/09/2026 | US35 |
+| vitalita-frontend | feature/monitoring-health-summary | [878de7e](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) | feat(monitoring): add appointment dialog, add clinical records view, add exam dialog, add daily report dialog, add patient notes view with timeline, add health summary view, open health summary as caregiver home, add medication schedule with dose registration, add vital signs registration dialog | UPC-Skylar | 30/09/2026 | US13–US18, US20 |
+| vitalita-frontend | feature/asset-management-evidences | [e84565f](https://github.com/Mobvite/vitalita-frontend/commit/e84565faddc422068bbddb7bf28fc5371f8c2d67) | feat(asset-management): add asset api and assembler, add cloudinary file storage adapter, add asset management store, add evidence dialog with drag and drop, show exam evidences in clinical records | UPC-Skylar | 30/09/2026 | US19 |
+| vitalita-frontend | fix/latest-feature-integration | [873f14a](https://github.com/Mobvite/vitalita-frontend/commit/873f14a690f1702ff573c2efb4c833fb953f5ff1) | feat(asset-management and dashboard): add family dashboard read model, add dashboard store, add home view, add patient history view with filters, add role home redirect and history navigation, and for i18n add asset management and dashboard transaltions | UPC-Skylar | 30/09/2026 | US22, US23, US26, US36, US37 |
+| vitalita-frontend | feature/planning-calendar | [f798b83](https://github.com/Mobvite/vitalita-frontend/commit/f798b83310ea6dbd39c970911c1121224c0f2287) | feat(planning): add planning routes, data composable and care calendar view | UPC-Skylar | 30/09/2026 | US33 |
+| vitalita-frontend | feature/planning-reminders | [f7b0b12](https://github.com/Mobvite/vitalita-frontend/commit/f7b0b123768af5023eb405807c2c8e272db130de) | feat(planning): add reminder dialog and upcoming reminders panel | UPC-Skylar | 30/09/2026 | US25, US34 |
+| vitalita-frontend | feature/planning-calendar | [8434385](https://github.com/Mobvite/vitalita-frontend/commit/84343852e556d447b99fb38bc8cb5bb73a571a3a) | feat(planning): add notification bell, translations and family notifications | UPC-Skylar | 30/09/2026 | US24 |
+| vitalita-frontend | fix/planning-subscriptions-integration | [79a705a](https://github.com/Mobvite/vitalita-frontend/commit/79a705a718bfbe64449ec596660b01ff8085e79a) | feat: add suscriptions, i18n, document environment variables, add culqi simulated payment gateway, add subscribe and payment history to the store, add payments endopoints and assembler | UPC-Skylar | 30/09/2026 | US28, US29, US38 |
+| vitalita-frontend | feature/app-configuration | [20d03ae](https://github.com/Mobvite/vitalita-frontend/commit/20d03ae20376a0de0f64531b25cfe9c03dcec3ff) | feat(i18n): add i18n setup with english and spanish locales | UPC-Skylar | 29/09/2026 | US39 |
+| vitalita-frontend | feature/shared-layout | [9d66df1](https://github.com/Mobvite/vitalita-frontend/commit/9d66df127c0c768a0a926c8284629786e8b5af0c) | feat(shared): add header and footer | UPC-Skylar | 29/09/2026 | US40 |
+| vitalita-frontend | fix/iam-session-inactivity-timeout | [6430154](https://github.com/Mobvite/vitalita-frontend/commit/643015421b04110cfd7e6e5e70832cb574828563) | fix(iam): expire sessions after 30 minutes of inactivity | UPC-Skylar | 05/10/2026 | US06 |
+| langing-page | feature/landing-course-requirements | [06d27f6](https://github.com/Mobvite/langing-page/commit/06d27f6f7fb2b8e176bad68a5eb5ee64a8f22ea5) | fix(i18n): add missing translation attributes to all sections | Alice-keys | 2026-10-05 | US39 |
 | langing-page | feature/landing-course-requirements | [5e1d990](https://github.com/Mobvite/langing-page/commit/5e1d990f8dde955f3230d9150b403949ec03a512) | fix(footer): give placeholder links a real target | Alice-keys | 2026-10-05 | US40 |
 | langing-page | feature/landing-course-requirements | [f4a4d1c](https://github.com/Mobvite/langing-page/commit/f4a4d1c7b306d5852a92294df6c73c097a13188b) | feat: add product overview and call-to-action sections | Alice-keys | 2026-10-05 | US01, US02 |
 | langing-page | feature/landing-course-requirements | [07f4e65](https://github.com/Mobvite/langing-page/commit/07f4e656764d832edc8fb8d07578839a80e01aec) | fix(responsive): fix navbar wrapping and hero overflow | Alice-keys | 2026-10-05 | US01 |
@@ -2188,112 +2526,113 @@ Las siguientes capturas corresponden a los dos productos desplegados durante est
 
 ![Vitalita sign-in](assets/images/sprint-02/sign-in.png)
 
-_Figura X. Inicio de sesión con selección de rol, evidencia de US06._
+_Figura 26. Inicio de sesión con selección de rol, evidencia de US06._
 
 ##### Caregiver Health Summary
 
 ![Caregiver health summary](assets/images/sprint-02/caregiver-health-summary.png)
 
-_Figura X. Resumen de salud del paciente con signos vitales, medicación, actividad y recordatorios; evidencia de US14, US15 y US25._
+_Figura 27. Resumen de salud del paciente con signos vitales, medicación, actividad y recordatorios; evidencia de US14, US15 y US25._
 
 ##### Daily Monitoring
 
 ![Patient notes](assets/images/sprint-02/patient-notes.png)
 
-_Figura X. Registro diario y línea de tiempo de cuidados; evidencia de US13, US15 y US20._
+_Figura 28. Registro diario y línea de tiempo de cuidados; evidencia de US13, US15 y US20._
 
 ![Clinical records](assets/images/sprint-02/clinical-records.png)
 
-_Figura X. Registro de citas, exámenes y evidencias clínicas; evidencia de US16, US17, US18 y US19._
+_Figura 29. Registro de citas, exámenes y evidencias clínicas; evidencia de US16, US17, US18 y US19._
 
 ![Patient history](assets/images/sprint-02/patient-history.png)
 
-_Figura X. Historial centralizado con filtros de búsqueda; evidencia de US23 y US36._
+_Figura 30. Historial centralizado con filtros de búsqueda; evidencia de US23 y US36._
 
 ##### Care Planning
 
 ![Care calendar and reminders](assets/images/sprint-02/care-calendar-reminders.png)
 
-_Figura X. Calendario de cuidado y recordatorios; evidencia de US25, US33 y US34._
+_Figura 31. Calendario de cuidado y recordatorios; evidencia de US25, US33 y US34._
 
 ##### Profiles and Family Access
 
 ![Caregiver family members](assets/images/sprint-02/caregiver-family-members.png)
 
-_Figura X. Gestión de familiares autorizados; evidencia de US11 y US32._
+_Figura 32. Gestión de familiares autorizados; evidencia de US11 y US32._
 
 ![Caregiver professional profile](assets/images/sprint-02/caregiver-profile.png)
 
-_Figura X. Perfil profesional de la cuidadora; evidencia de US35._
+_Figura 33. Perfil profesional de la cuidadora; evidencia de US35._
 
 ##### Subscription Management
 
 ![Subscription status](assets/images/sprint-02/subscription-status.png)
 
-_Figura X. Estado de la suscripción y registro de pagos; evidencia de US28 y US38._
+_Figura 34. Estado de la suscripción y registro de pagos; evidencia de US28 y US38._
 
 ##### Emergency Information
 
 ![Emergency summary](assets/images/sprint-02/emergency-summary.png)
 
-_Figura X. Resumen de emergencia con exportación a PDF; evidencia de US26 y US37._
+_Figura 35. Resumen de emergencia con exportación a PDF; evidencia de US26 y US37._
 
 ##### Family Experience
 
 ![Family dashboard](assets/images/sprint-02/family-dashboard.png)
 
-_Figura X. Panel familiar de solo lectura; evidencia de US22._
+_Figura 36. Panel familiar de solo lectura; evidencia de US22._
 
 ![Caregiver information for family](assets/images/sprint-02/family-caregiver-profile.png)
 
-_Figura X. Visualización familiar de la información profesional de la cuidadora._
+_Figura 37. Visualización familiar de la información profesional de la cuidadora._
 
 Las historias que no poseen una captura exclusiva se respaldan mediante la evidencia de desarrollo y la integración observada en estos recorridos.
+
 ##### Landing Page
 
 ![Landing Page hero](assets/images/sprint-02/landing1.jpeg)
 
-_Figura X. Sección principal del Landing Page con la propuesta de valor y los call-to-action diferenciados por segmento objetivo; evidencia de US01 y US04._
+_Figura 38. Sección principal del Landing Page con la propuesta de valor y los call-to-action diferenciados por segmento objetivo; evidencia de US01 y US04._
 
 ![Landing Page propósito de la plataforma](assets/images/sprint-02/landing2.jpeg)
 
-_Figura X. Explicación del propósito de la plataforma dirigida al visitante; evidencia de US01._
+_Figura 39. Explicación del propósito de la plataforma dirigida al visitante; evidencia de US01._
 
 ![Landing Page galería de producto](assets/images/sprint-02/landing3.jpeg)
 
-_Figura X. Galería de capturas de la Web Application incorporada al Landing Page; evidencia de US02._
+_Figura 40. Galería de capturas de la Web Application incorporada al Landing Page; evidencia de US02._
 
 ![Landing Page beneficios](assets/images/sprint-02/landing4.jpeg)
 
-_Figura X. Beneficios de la solución frente al registro en papel, derivados de los hallazgos del proceso de needfinding; evidencia de US01._
+_Figura 41. Beneficios de la solución frente al registro en papel, derivados de los hallazgos del proceso de needfinding; evidencia de US01._
 
 ![Landing Page segmento de cuidadoras](assets/images/sprint-02/landing5.jpeg)
 
-_Figura X. Sección dirigida a enfermeras y cuidadoras, con call-to-action hacia el registro de cuenta profesional de la Web Application; evidencia de US04._
+_Figura 42. Sección dirigida a enfermeras y cuidadoras, con call-to-action hacia el registro de cuenta profesional de la Web Application; evidencia de US04._
 
 ![Landing Page segmento de familiares](assets/images/sprint-02/landing6.jpeg)
 
-_Figura X. Sección dirigida a familias, con call-to-action hacia el acceso por invitación de la Web Application; evidencia de US04._
+_Figura 43. Sección dirigida a familias, con call-to-action hacia el acceso por invitación de la Web Application; evidencia de US04._
 
 ![Landing Page planes](assets/images/sprint-02/landing7.jpeg)
 
-_Figura X. Planes Freemium, Pro y Agencia del Landing Page, alineados con los de la Web Application; evidencia de US03._
+_Figura 44. Planes Freemium, Pro y Agencia del Landing Page, alineados con los de la Web Application; evidencia de US03._
 
 ![Landing Page sobre Vitalita](assets/images/sprint-02/landing8.jpeg)
 
-_Figura X. Presentación de la startup y de los integrantes del equipo; evidencia de US01._
+_Figura 45. Presentación de la startup y de los integrantes del equipo; evidencia de US01._
 
 ![Landing Page preguntas frecuentes](assets/images/sprint-02/landing9.jpeg)
 
-_Figura X. Contenido de preguntas frecuentes sobre planes, vinculación familiar y controles de acceso a la información del adulto mayor; evidencia de US01._
+_Figura 46. Contenido de preguntas frecuentes sobre planes, vinculación familiar y controles de acceso a la información del adulto mayor; evidencia de US01._
 
 ![Landing Page llamado a la acción final](assets/images/sprint-02/landing10.jpeg)
 
-_Figura X. Llamado a la acción de cierre con redirección a la Web Application; evidencia de US04._
+_Figura 47. Llamado a la acción de cierre con redirección a la Web Application; evidencia de US04._
 
 ![Landing Page footer](assets/images/sprint-02/landing11.jpeg)
 
-_Figura X. Footer con navegación corregida, accesos a redes sociales, información de contacto y enlaces a términos y política de privacidad; evidencia de US40._
+_Figura 48. Footer con navegación corregida, accesos a redes sociales, información de contacto y enlaces a términos y política de privacidad; evidencia de US40._
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -2301,28 +2640,28 @@ La primera versión utiliza JSON Server como API provisional. Durante la validac
 
 **Local base URL:** http://localhost:3000/api/v1
 
-| **Resource**               | **Endpoint**                | **Supported Operations** | **Purpose**                                |
-| -------------------------- | --------------------------- | ------------------------ | ------------------------------------------ |
-| Users                      | /users                      | GET, POST, PATCH         | Cuentas y autenticación simulada           |
-| Caregiver profiles         | /caregiver-profiles         | GET, POST, PATCH         | Perfil profesional de cuidadoras           |
-| Family member profiles     | /family-member-profiles     | GET, POST, PATCH         | Perfiles de familiares                     |
-| Older adults               | /older-adults               | GET, POST, PATCH, DELETE | Gestión de adultos mayores                 |
-| Family access              | /family-access              | GET, POST, PATCH, DELETE | Invitaciones y accesos familiares          |
-| Daily reports              | /daily-reports              | GET, POST, PATCH         | Seguimiento diario                         |
-| Vital signs                | /vital-signs                | GET, POST                | Controles de signos vitales                |
-| Medications                | /medications                | GET, POST, PATCH         | Medicación planificada                     |
-| Medication administrations | /medication-administrations | GET, POST                | Registro de dosis                          |
-| Medical appointments       | /medical-appointments       | GET, POST, PATCH         | Citas y resultados                         |
-| Medical exams              | /medical-exams              | GET, POST, PATCH         | Exámenes médicos                           |
-| Care activities            | /care-activities            | GET, POST, PATCH         | Terapias y actividades                     |
-| Clinical assets            | /clinical-assets            | GET, POST, PATCH         | Recursos clínicos                          |
-| Exam evidences             | /exam-evidences             | GET, POST, DELETE        | Evidencias adjuntas                        |
-| Emergency reports          | /emergency-reports          | GET, POST, PATCH         | Resumen de emergencia                      |
-| Reminders                  | /reminders                  | GET, POST, PATCH, DELETE | Recordatorios automáticos y personalizados |
-| Notifications              | /notifications              | GET, POST, PATCH         | Notificaciones relevantes                  |
-| Plans                      | /plans                      | GET                      | Planes disponibles                         |
-| Subscriptions              | /subscriptions              | GET, POST, PATCH         | Estado de suscripción                      |
-| Payments                   | /payments                   | GET, POST                | Historial de pagos                         |
+| **Resource** | **Endpoint** | **Supported Operations** | **Purpose** |
+| --- | --- | --- | --- |
+| Users | /users | GET, POST, PATCH | Cuentas y autenticación simulada |
+| Caregiver profiles | /caregiver-profiles | GET, POST, PATCH | Perfil profesional de cuidadoras |
+| Family member profiles | /family-member-profiles | GET, POST, PATCH | Perfiles de familiares |
+| Older adults | /older-adults | GET, POST, PATCH, DELETE | Gestión de adultos mayores |
+| Family access | /family-access | GET, POST, PATCH, DELETE | Invitaciones y accesos familiares |
+| Daily reports | /daily-reports | GET, POST, PATCH | Seguimiento diario |
+| Vital signs | /vital-signs | GET, POST | Controles de signos vitales |
+| Medications | /medications | GET, POST, PATCH | Medicación planificada |
+| Medication administrations | /medication-administrations | GET, POST | Registro de dosis |
+| Medical appointments | /medical-appointments | GET, POST, PATCH | Citas y resultados |
+| Medical exams | /medical-exams | GET, POST, PATCH | Exámenes médicos |
+| Care activities | /care-activities | GET, POST, PATCH | Terapias y actividades |
+| Clinical assets | /clinical-assets | GET, POST, PATCH | Recursos clínicos |
+| Exam evidences | /exam-evidences | GET, POST, DELETE | Evidencias adjuntas |
+| Emergency reports | /emergency-reports | GET, POST, PATCH | Resumen de emergencia |
+| Reminders | /reminders | GET, POST, PATCH, DELETE | Recordatorios automáticos y personalizados |
+| Notifications | /notifications | GET, POST, PATCH | Notificaciones relevantes |
+| Plans | /plans | GET | Planes disponibles |
+| Subscriptions | /subscriptions | GET, POST, PATCH | Estado de suscripción |
+| Payments | /payments | GET, POST | Historial de pagos |
 
 Ejemplo verificado durante la revisión:
 
@@ -2330,7 +2669,7 @@ Ejemplo verificado durante la revisión:
 
 ![JSON Server older adults response](assets/images/sprint-02/json-server-older-adults.png)
 
-_Figura X. Respuesta HTTP 200 del recurso older-adults en el JSON Server local._
+_Figura 49. Respuesta HTTP 200 del recurso older-adults en el JSON Server local._
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -2344,7 +2683,7 @@ URL desplegada: [https://vitalita-frontend.onrender.com](https://vitalita-fronte
 
 ![Web Application desplegada](assets/images/sprint-02/frontend-deployment-sign-in.png)
 
-_Figura X. Web Application desplegada en Render, accesible desde su URL pública._
+_Figura 50. Web Application desplegada en Render, accesible desde su URL pública._
 
 **API provisional**
 
@@ -2354,7 +2693,7 @@ URL desplegada: [https://vitalita-fake-api.onrender.com/api/v1](https://vitalita
 
 ![API provisional desplegada en Render](assets/images/sprint-02/json-server-render-older-adults.png)
 
-_Figura X. Respuesta de la API provisional desplegada en Render, consumida por la Web Application en producción._
+_Figura 51. Respuesta de la API provisional desplegada en Render, consumida por la Web Application en producción._
 
 **Landing Page**
 
@@ -2364,7 +2703,7 @@ URL desplegada: [https://mobvite.github.io/langing-page/](https://mobvite.github
 
 ![Despliegue del Landing Page](assets/images/sprint-02/landing1.jpeg)
 
-_Figura X. Publicación del Landing Page tras la integración de las correcciones del Sprint 2._
+_Figura 52. Publicación del Landing Page tras la integración de las correcciones del Sprint 2._
 
 **Resumen de productos desplegados**
 
@@ -2378,15 +2717,25 @@ _Figura X. Publicación del Landing Page tras la integración de las correccione
 
 La colaboración se organizó por áreas funcionales para cubrir el alcance completo del frontend. La tabla documenta responsabilidades y aportes acordados; no presenta métricas individuales de commits.
 
-| **Team Member** | **Principal Responsibility**          | **Collaboration during Sprint 2**                                                                                    |
-| --------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Paul Espinoza   | Monitoring & Clinical Records         | Definición y validación de reportes diarios, signos vitales, medicación, citas, exámenes y actividades de cuidado.   |
-| Alicia Navarro  | IAM & Shared Experience               | Definición de acceso por roles, registro, internacionalización y consistencia de navegación y contenido legal.       |
-| Jack Roque      | Planning, Subscriptions & Integration | Coordinación de calendario, recordatorios, notificaciones, suscripciones e integración transversal de la aplicación. |
-| Jorge Videla    | Profiles & Family Access              | Definición de perfiles de pacientes, cuidadoras, invitaciones y control de familiares autorizados.                   |
-| Gabriel Yanac   | Assets, Dashboard & Emergency         | Definición de evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia.                |
+| **Team Member** | **Principal Responsibility** | **Collaboration during Sprint 2** |
+| --- | --- | --- |
+| Paul Espinoza | Monitoring & Clinical Records | Definición y validación de reportes diarios, signos vitales, medicación, citas, exámenes y actividades de cuidado. |
+| Alicia Navarro | IAM & Shared Experience | Definición de acceso por roles, registro, internacionalización y consistencia de navegación y contenido legal. |
+| Jack Roque | Planning, Subscriptions & Integration | Coordinación de calendario, recordatorios, notificaciones, suscripciones e integración transversal de la aplicación. |
+| Jorge Videla | Profiles & Family Access | Definición de perfiles de pacientes, cuidadoras, invitaciones y control de familiares autorizados. |
+| Gabriel Yanac | Assets, Dashboard & Emergency | Definición de evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia. |
 
 El equipo trabajó con una separación por bounded contexts y revisiones cruzadas entre líderes y colaboradores. La integración final se validó localmente ejecutando el frontend junto con JSON Server y recorriendo los flujos documentados en las evidencias de ejecución.
+
+La matriz de responsabilidades expresa coordinación funcional; la tabla siguiente registra evidencia de autoría en Git. Ambas vistas son complementarias y no deben confundirse.
+
+| **Team Member** | **Responsabilidad principal** | **Evidencia verificable** |
+| --- | --- | --- |
+| Paul Espinoza | Monitoring & Clinical Records; consolidación del informe | [`9025611`](https://github.com/Mobvite/Vitalita-Report/commit/9025611), [`c1211c0`](https://github.com/Mobvite/Vitalita-Report/commit/c1211c0) y [`45c22d0`](https://github.com/Mobvite/Vitalita-Report/commit/45c22d0) actualizan evidencias de Trello. |
+| Alicia Navarro | IAM & Shared Experience; Landing Page | [`d3ac3ce`](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f) incorpora contenido legal bilingüe en la versión desplegada. |
+| Jack Roque | Planning, Subscriptions & Integration; integración técnica | [`878de7e`](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) integra monitoreo y [`3e149ab`](https://github.com/Mobvite/Vitalita-Report/commit/3e149ab) corrige trazabilidad arquitectónica. |
+| Jorge Videla | Profiles & Family Access; evidencia de Sprint | [`a2eb39f`](https://github.com/Mobvite/Vitalita-Report/commit/a2eb39f) documenta las evidencias del Sprint 2. |
+| Gabriel Yanac | Assets, Dashboard & Emergency; diagramas | [`c82128e`](https://github.com/Mobvite/Vitalita-Report/commit/c82128e) y [`cf476bc`](https://github.com/Mobvite/Vitalita-Report/commit/cf476bc) corrigen diagramas generales. |
 
 ### 5.2.3. Sprint 3
 
@@ -2428,36 +2777,35 @@ La organización del Sprint 3 se realizó por bounded contexts y capacidades tra
 | Documentación y Swagger | Jorge Videla | Paul Espinoza, Jack Roque | OpenAPI, ejemplos HTTP, scripts y localización. |
 | Integración frontend/backend | Equipo Vitalita | Todos los integrantes | Sustitución gradual del API provisional mediante contratos compatibles. |
 
-La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: el historial disponible concentra la implementación del backend en `UPC-Skylar` y registra integraciones de `Jack Tello`.
+La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: en el historial disponible, la implementación del backend y las integraciones de ramas corresponden a Jack Roque, que figura en Git como `UPC-Skylar` y `Jack Tello`.
 
 | Integrante / autor Git | Evidencia verificable | Alcance observado |
 | --- | --- | --- |
-| UPC-Skylar | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas. |
-| Jack Tello | Merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Integración de ramas de IAM, Profiles y Monitoring. |
+| Jack Roque (`UPC-Skylar` / `Jack Tello`) | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`; merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas, e integración de ramas de IAM, Profiles y Monitoring. |
 | Equipo Vitalita | Matriz de planificación, contratos y revisión del informe. | Coordinación de responsabilidades y preparación de la integración frontend. |
 
 #### 5.2.3.3. Sprint Backlog 3
 
 El backlog se reconstruyó a partir de los módulos, commits, scripts y pruebas presentes en el backend. Las estimaciones de horas y Story Points corresponden a la planificación del Sprint y se mantienen consistentes con la velocidad comprometida.
 
-| ID | Technical story / work item | Evidencia | Estado | SP | Horas |
-| --- | --- | --- | --- | ---: | ---: |
-| ST03-01 | Configurar la fundación de la API, solución, entorno local y MySQL. | `README.md`, `Vitalita.sln` | Done | 2 | 3 |
-| ST03-02 | Implementar sign-up, sign-in, hashing y emisión de JWT. | `5308019`, `29bde73` | Done | 3 | 5 |
-| ST03-03 | Implementar usuario actual, refresh y búsqueda de usuarios. | `7ccddcd`, `29bde73`, `a36857e` | Done | 2 | 3 |
-| ST03-04 | Implementar Profiles: cuidadores, familiares y adultos mayores. | `0b1df83`, `5b54369` | Done | 3 | 5 |
-| ST03-05 | Implementar Family Access y la facade de Profiles. | `940321f`, `4ab611e` | Done | 2 | 3 |
-| ST03-06 | Crear agregados y reglas de dominio de Monitoring. | `36048a1` | Done | 3 | 6 |
-| ST03-07 | Implementar servicios de aplicación y políticas de acceso. | `c9bb446` | Done | 3 | 5 |
-| ST03-08 | Configurar persistencia, repositorios y migración `AddMonitoring`. | `58d92a0`, `bea0979` | Done | 3 | 7 |
-| ST03-09 | Exponer controladores REST y recursos de Monitoring. | `ab5405c` | Done | 3 | 6 |
-| ST03-10 | Incorporar validaciones y errores localizados `application/problem+json`. | `81d52ce`, `ab5405c` | Done | 2 | 4 |
-| ST03-11 | Configurar OpenAPI, Swagger UI y esquema Bearer. | `5ab46f9`, `a36857e` | Done | 1 | 2 |
-| ST03-12 | Documentar ejemplos HTTP y scripts reproducibles. | `387a513`, `43e6c95` | Done | 1 | 2 |
-| ST03-13 | Implementar pruebas de dominio, servicios y políticas. | `c0c3c66`, `6654ca7`, `3f4df20` | Done | 3 | 4 |
-| ST03-14 | Ejecutar pruebas de integración y validación smoke local. | `Vitalita.API.IntegrationTests` | Done | 2 | 4 |
-| ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | Contratos REST y configuración del frontend | In progress | 1 | 3 |
-| **Total** |  |  |  | **34 SP** | **62 h** |
+| Technical Story | ID | Technical story / work item | Evidencia | Assigned To | Estado | SP | Horas |
+| --- | --- | --- | --- | --- | --- | ---: | ---: |
+| TS01 | ST03-01 | Configurar la fundación de la API, solución, entorno local y MySQL. | `README.md`, `Vitalita.sln` | Jack Roque | Done | 2 | 3 |
+| TS01 | ST03-02 | Implementar sign-up, sign-in, hashing y emisión de JWT. | `5308019`, `29bde73` | Jack Roque | Done | 3 | 5 |
+| TS01 | ST03-03 | Implementar usuario actual, refresh y búsqueda de usuarios. | `7ccddcd`, `29bde73`, `a36857e` | Jack Roque | Done | 2 | 3 |
+| TS02 | ST03-04 | Implementar Profiles: cuidadores, familiares y adultos mayores. | `0b1df83`, `5b54369` | Jack Roque | Done | 3 | 5 |
+| TS03 | ST03-05 | Implementar Family Access y la facade de Profiles. | `940321f`, `4ab611e` | Jack Roque | Done | 2 | 3 |
+| TS04 | ST03-06 | Crear agregados y reglas de dominio de Monitoring. | `36048a1` | Jack Roque | Done | 3 | 6 |
+| TS04 | ST03-07 | Implementar servicios de aplicación y políticas de acceso. | `c9bb446` | Jack Roque | Done | 3 | 5 |
+| TS04 | ST03-08 | Configurar persistencia, repositorios y migración `AddMonitoring`. | `58d92a0`, `bea0979` | Jack Roque | Done | 3 | 7 |
+| TS04 | ST03-09 | Exponer controladores REST y recursos de Monitoring. | `ab5405c` | Jack Roque | Done | 3 | 6 |
+| TS04 | ST03-10 | Incorporar validaciones y errores localizados `application/problem+json`. | `81d52ce`, `ab5405c` | Jack Roque | Done | 2 | 4 |
+| TS01–TS04 | ST03-11 | Configurar OpenAPI, Swagger UI y esquema Bearer. | `5ab46f9`, `a36857e` | Jack Roque | Done | 1 | 2 |
+| TS01–TS04 | ST03-12 | Documentar ejemplos HTTP y scripts reproducibles. | `387a513`, `43e6c95` | Jack Roque | Done | 1 | 2 |
+| TS01–TS04 | ST03-13 | Implementar pruebas de dominio, servicios y políticas. | `c0c3c66`, `6654ca7`, `3f4df20` | Jack Roque | Done | 3 | 4 |
+| TS01–TS04 | ST03-14 | Ejecutar pruebas de integración y validación smoke local. | `Vitalita.API.IntegrationTests` | Jack Roque | Done | 2 | 4 |
+| TS01–TS04 | ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | Contratos REST y configuración del frontend | Jack Roque, Alicia Navarro | In-Process | 1 | 3 |
+|  | **Total** |  |  |  |  | **34 SP** | **62 h** |
 
 No existe evidencia de un tablero real del Sprint 3 en este repositorio; por ello se conserva esta reconstrucción documental y no se incorpora una captura de tablero.
 
@@ -2511,19 +2859,19 @@ Al término del Sprint 3, el backend local se validó con una instancia MySQL ai
 
 ![Swagger UI - overview](assets/images/sprint-03/swagger-overview.png)
 
-_Figura 27. Vista general de Vitalita API v1 en Swagger UI, con servidor local y autorización disponible._
+_Figura 53. Vista general de Vitalita API v1 en Swagger UI, con servidor local y autorización disponible._
 
 ![Swagger UI - family access and profiles](assets/images/sprint-03/swagger-family-access-profiles.png)
 
-_Figura 28. Endpoints de Family Access y Family Member Profiles documentados en Swagger._
+_Figura 54. Endpoints de Family Access y Family Member Profiles documentados en Swagger._
 
 ![Swagger UI - older adults and daily reports](assets/images/sprint-03/swagger-older-adults-daily-reports.png)
 
-_Figura 29. Endpoints de Older Adults y Daily Reports para gestionar información del adulto mayor._
+_Figura 55. Endpoints de Older Adults y Daily Reports para gestionar información del adulto mayor._
 
 ![Swagger UI - medications and vital signs](assets/images/sprint-03/swagger-medications-vital-signs.png)
 
-_Figura 30. Endpoints de Medications y Vital Signs para registrar el monitoreo clínico._
+_Figura 56. Endpoints de Medications y Vital Signs para registrar el monitoreo clínico._
 
 ![OpenAPI JSON local](assets/images/sprint-03/openapi-json-local.png)
 
@@ -2543,7 +2891,7 @@ _Evidencia visual adicional 3. Respuesta `401 Unauthorized` al consultar adultos
 - `GET /api/v1/users?email=admin@vitalita.local`: respuesta `200 OK` con búsqueda pública por correo.
 - `GET /api/v1/older-adults` sin token: respuesta `401 Unauthorized` con `application/problem+json`.
 - Swagger UI y OpenAPI JSON: disponibles localmente y con los recursos agrupados por tag.
-- Los escenarios `400` por validación de rangos y `403` por ownership deben conservarse como pendientes hasta disponer de una captura o prueba reproducible específica; no se presentan como ejecutados en esta evidencia.
+- Los escenarios `400` por validación y `403` por ownership de Monitoring no forman parte de la evidencia ejecutada en este Sprint; en el Sprint 4 quedaron cubiertos por las pruebas de integración de la rama `develop` de `vitalita-backend`: [`MonitoringEndpointsTests.cs`](https://github.com/Mobvite/vitalita-backend/blob/develop/Vitalita.API.IntegrationTests/MonitoringEndpointsTests.cs) (commit `a8e5419`, 13/11/2026), con `VitalSign_OutOfRangeOrWithoutDiastolic_Returns400WithTheFieldMessage` y `FutureReportDate_AndInvalidMedicationData_Return400` para `400`, y `FamilyMember_CannotWriteRecords` y `AnotherCaregiver_IsForbidden_AndAnUnknownOlderAdultIs403Not404` para `403`; y [`MonitoringRecordsEndpointsTests.cs`](https://github.com/Mobvite/vitalita-backend/blob/develop/Vitalita.API.IntegrationTests/MonitoringRecordsEndpointsTests.cs) (commit `9ad0b35`, 02/12/2026), con `Dose_WithAMedicationOfAnotherOlderAdult_Returns400_AndAnInvalidTimeReturns400` e `InvalidEnumsAndMovingARecord_Return400And409` para `400`, y `FamilyMember_ReadsButCannotWrite_AndOthersAreForbidden` para `403`.
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2576,8 +2924,8 @@ La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums co
 | --- | --- |
 | API pública | [https://vitalita-api.onrender.com](https://vitalita-api.onrender.com) |
 | Health check público | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) |
-| Swagger UI público | [https://vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) |
-| OpenAPI JSON público | [https://vitalita-api.onrender.com/swagger/v1/swagger.json](https://vitalita-api.onrender.com/swagger/v1/swagger.json) |
+| Scalar público | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| OpenAPI JSON público | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
 | API REST pública | `https://vitalita-api.onrender.com/api/v1` |
 | Swagger UI | [http://localhost:5240/swagger](http://localhost:5240/swagger) |
 | OpenAPI JSON | [http://localhost:5240/swagger/v1/swagger.json](http://localhost:5240/swagger/v1/swagger.json) |
@@ -2589,6 +2937,8 @@ La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums co
 | Localización | `Accept-Language: es` o `en` |
 | Errores | `application/problem+json` con extensión `message` |
 
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
+
 El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ownership y acceso familiar sin duplicar la lógica de Profiles. Los scripts y ejemplos HTTP permiten repetir los flujos contra `API_URL=http://localhost:5240`.
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
@@ -2597,13 +2947,15 @@ El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ow
 | --- | --- | --- | --- |
 | Backend ASP.NET Core | Render | [vitalita-api.onrender.com](https://vitalita-api.onrender.com) | Publicado desde `origin/main` |
 | Health check | Render | [vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) | Verificado con HTTP `200` |
-| Swagger UI | Render | [vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) | Publicado |
-| OpenAPI JSON | Render | [vitalita-api.onrender.com/swagger/v1/swagger.json](https://vitalita-api.onrender.com/swagger/v1/swagger.json) | Publicado |
+| Scalar | Render | [vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) | Publicado |
+| OpenAPI JSON | Render | [vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado |
 | Persistencia | TiDB Cloud Starter | Instancia `vitalita`, AWS Oregon (`us-west-2`) | Activa y compatible con MySQL |
 | Backend ASP.NET Core (desarrollo) | Entorno local | `http://localhost:5240` | Verificado localmente |
 | Frontend Web Application | Render | [vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) | Publicado |
 | API provisional del frontend | Render | [vitalita-fake-api.onrender.com/api/v1/older-adults](https://vitalita-fake-api.onrender.com/api/v1/older-adults) | Publicada; se conserva durante la integración progresiva |
 | Landing Page | GitHub Pages | [mobvite.github.io/langing-page](https://mobvite.github.io/langing-page/) | Publicado |
+
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
 
 El despliegue público se generó desde `origin/main` después de integrar `develop` mediante el commit [`07259bcc62e890e780c9c3537fed613f2b158a4e`](https://github.com/Mobvite/vitalita-backend/commit/07259bcc62e890e780c9c3537fed613f2b158a4e). Render completó correctamente el primer despliegue y publicó el servicio en `https://vitalita-api.onrender.com`. La aplicación utiliza TiDB Cloud como persistencia administrada compatible con MySQL.
 
@@ -2611,15 +2963,15 @@ El entorno local se mantiene como alternativa reproducible para desarrollo: inic
 
 ![Render backend deployment](assets/images/sprint-03/render-backend-deployment.png)
 
-_Figura 31. Despliegue exitoso del backend Vitalita en Render desde la rama `main`, con la URL pública del servicio._
+_Figura 57. Despliegue exitoso del backend Vitalita en Render desde la rama `main`, con la URL pública del servicio._
 
 ![Public Swagger on Render](assets/images/sprint-03/swagger-public-render.png)
 
-_Figura 32. Swagger UI de Vitalita API v1 disponible públicamente en Render._
+_Figura 58. Swagger UI de Vitalita API v1 disponible públicamente en Render._
 
 ![TiDB Cloud production overview](assets/images/sprint-03/tidb-cloud-production-overview.png)
 
-_Figura 33. Instancia `vitalita` activa en TiDB Cloud Starter, compatible con MySQL y desplegada en AWS Oregon (`us-west-2`)._
+_Figura 59. Instancia `vitalita` activa en TiDB Cloud Starter, compatible con MySQL y desplegada en AWS Oregon (`us-west-2`)._
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -2633,9 +2985,345 @@ El Sprint 3 combinó liderazgo planificado por bounded context con integración 
 | Integration | Merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Las ramas de IAM, Profiles y Monitoring se consolidaron en `develop`. |
 | Frontend coordination | Contratos REST y API provisional todavía disponibles. | La migración se plantea de forma gradual para evitar romper los flujos actuales del frontend. |
 
-Evidencia de contribuidores: 
+Evidencia de contribuidores:
 
 ![InterviewValidation1](assets/images/others/contributors3.png)
+
+### 5.2.4. Sprint 4
+
+El Sprint 4 cierra la versión final de Vitalita para TB2. Integra la Web Application con Vitalita API en reemplazo de la API provisional, implementa los bounded contexts pendientes (Subscriptions con cobro real mediante Culqi, Monitoring restante, Planning y Asset Management), atiende las observaciones de AV2 (documentación con Scalar y GitFlow) y despliega la versión final de los tres productos.
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Detalle |
+| --- | --- |
+| Sprint | Sprint 4 |
+| Fecha de inicio | 26/11/2026 |
+| Fecha de cierre | 30/11/2026 |
+| Lugar | Reuniones virtuales por WhatsApp y Google Meet |
+| Prepared By | Navarro Chang, Alicia Avril |
+| Participantes | Alicia Navarro y Jack Roque (desarrollo); Paul Espinoza, Jorge Videla y Gabriel Yanac (revisión y exposición) |
+| Sprint 3 Review Summary | Se implementaron en el backend real los contextos IAM, Profiles, Family Access y Monitoring (reportes diarios, signos vitales y medicamentos), con persistencia, JWT, pruebas y documentación OpenAPI, y se desplegó la API en Render con TiDB Cloud. La Web Application seguía consumiendo la API provisional. |
+| Sprint 3 Retrospective Summary | El equipo identificó que faltaba integrar la Web Application con la API real, completar los contextos pendientes y aplicar GitFlow también en el repositorio del informe, en línea con la retroalimentación de AV2. |
+| Sprint 4 Goal | Our focus is on delivering the final, integrated version of Vitalita. We believe it gives caregivers and family members a single, reliable record of daily care backed by a persistent API, with paid plans charged through a real payment gateway. This will be confirmed when a caregiver can register, manage an older adult's care, invite a family member and upgrade to a paid plan with Culqi on the deployed application. |
+| Sprint 4 Velocity | **23 Story Points** |
+| Sum of Story Points | **23 Story Points** |
+
+_En el Sprint 4 se comprometen las Technical Stories TS05, TS06, TS08, TS09 y TS10 (23 Story Points). Las User Stories ya se contabilizaron en el Sprint 2, contra la API provisional, y aquí solo se citan por trazabilidad._
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+La organización del Sprint 4 se realizó por bounded contexts y capacidades transversales. La matriz siguiente representa responsabilidades de planificación; la autoría efectiva se verifica por separado mediante Git.
+
+| Bounded context / aspecto | Líder | Colaboradores | Resultado esperado |
+| --- | --- | --- | --- |
+| Integración frontend/backend (IAM, Profiles, Monitoring) | Alicia Navarro | Jack Roque | Web Application conectada a Vitalita API con JWT y renovación de sesión. |
+| Subscriptions y pagos (Culqi) | Alicia Navarro | Jack Roque | Planes, suscripciones y cobro real con Culqi. |
+| Documentación de la API (Scalar) | Alicia Navarro | Jack Roque | OpenAPI nativo y Scalar en reemplazo de Swagger UI. |
+| Monitoring restante | Jack Roque | Alicia Navarro | Dosis, citas médicas, exámenes y actividades de cuidado. |
+| Planning | Jack Roque | Alicia Navarro | Recordatorios y notificaciones. |
+| Asset Management | Jack Roque | Alicia Navarro | Evidencias de exámenes, activos clínicos y reporte de emergencia. |
+| Despliegue final | Jack Roque | Alicia Navarro | Backend y frontend finales en Render, variables de entorno y datos de demostración. |
+| Informe y exposición | Alicia Navarro | Todos los integrantes | Informe, keynote y video de exposición de TB2. |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone las Technical Stories TS05, TS06, TS08, TS09 y TS10 y las User Stories que integran la Web Application en work items con estimación en horas, responsable y estado, siguiendo los estados To-do, In-Process, To-Review y Done del tablero del equipo.
+
+**Trello Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
+
+| User Story / TS | Work-Item ID | Title | Description | Estimation (Hours) | Assigned To | Status |
+| --- | --- | --- | --- | ---: | --- | --- |
+| US05, US06 | WI04-01 | Conexión base con la API | Cliente HTTP con token Bearer, idioma, renovación de sesión y errores ProblemDetails; sign-in contra la API. | 4 | Alicia Navarro | Done |
+| US05, US31 | WI04-02 | Registro de cuidadora y familiar | Registro de cuidadora y de familiar por código de invitación contra la API. | 3 | Alicia Navarro | Done |
+| US07, US08, US09, US35 | WI04-03 | Perfiles y adultos mayores | Carga y edición de perfiles; registro, edición y archivo de adultos mayores. | 4 | Alicia Navarro | Done |
+| US11, US32 | WI04-04 | Acceso familiar | Invitaciones generadas por la API, listado y revocación de accesos. | 3 | Alicia Navarro | Done |
+| US13, US14 | WI04-05 | Monitoreo en la Web Application | Reportes diarios, signos vitales (presión sistólica/diastólica) y medicamentos contra la API. | 4 | Alicia Navarro | Done |
+| TS09 | WI04-06 | Bounded context Subscriptions | Dominio, persistencia, migración y endpoints de planes y suscripciones con los cinco planes precargados. | 6 | Alicia Navarro | Done |
+| TS10 | WI04-07 | Cobro con Culqi | Adaptador de Culqi (anticorrupción), pasarela simulada y endpoint de pagos con monto calculado desde el plan. | 5 | Alicia Navarro | Done |
+| US28, US29 | WI04-08 | Pantallas de planes y pago | Catálogo de planes, checkout con Culqi e historial de pagos contra la API. | 4 | Alicia Navarro | Done |
+| — | WI04-09 | Documentación con Scalar | Reemplazo de Swagger UI por OpenAPI nativo y Scalar; limpieza de configuraciones heredadas. | 2 | Alicia Navarro | Done |
+| TS05, US15 | WI04-10 | Administración de medicamentos | Endpoints y pantalla de registro de dosis. | 4 | Jack Roque | Done |
+| TS05, US16, US17, US18 | WI04-11 | Citas y exámenes | Endpoints y pantallas de citas médicas, resultados y exámenes. | 6 | Jack Roque | Done |
+| TS05, US20 | WI04-12 | Actividades de cuidado | Endpoints y pantalla de terapias y actividades. | 3 | Jack Roque | Done |
+| TS06, US19, US26 | WI04-13 | Asset Management | Evidencias de exámenes, activos clínicos y reporte de emergencia. | 6 | Jack Roque | Done |
+| TS08, US24, US25, US34 | WI04-14 | Planning | Recordatorios y notificaciones. | 5 | Jack Roque | Done |
+| — | WI04-15 | Despliegue final y datos de demostración | Integración develop→main, despliegue en Render, variables de entorno y datos demo. | 3 | Jack Roque, Alicia Navarro | Done |
+| **Total** |  |  |  | **62** |  |  |
+
+![Sprint 4 Trello board](assets/images/sprint-04/trello-board-sprint-4.png)
+
+_Figura 60. Tablero de Trello del Sprint 4 de Vitalita con las listas To Do, In progress y Done del Sprint Backlog 4._
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+La tabla contiene los commits del Sprint 4 (desde el 26/11/2026) de los repositorios `Mobvite/vitalita-frontend` y `Mobvite/vitalita-backend`, obtenidos con `git log` sobre los repositorios publicados en GitHub. La rama indicada es la rama de trabajo integrada en `develop` mediante pull request; las filas con rama `main` corresponden a los merges de `develop` hacia `main` que publican cada versión.
+
+| Repositorio | Rama | Commit | Mensaje | Fecha |
+| --- | --- | --- | --- | --- |
+| vitalita-frontend | `feature/backend-api-integration` | [831247d](https://github.com/Mobvite/vitalita-frontend/commit/831247d) | `chore(config): point development environment to the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [4aeffcb](https://github.com/Mobvite/vitalita-frontend/commit/4aeffcb) | `feat(shared): send bearer token and locale on api requests` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [e055bb6](https://github.com/Mobvite/vitalita-frontend/commit/e055bb6) | `feat(iam): refresh expired tokens and handle problem details errors` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [8502cf8](https://github.com/Mobvite/vitalita-frontend/commit/8502cf8) | `feat(iam): sign in against the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [a71e0a7](https://github.com/Mobvite/vitalita-frontend/commit/a71e0a7) | `test(iam): cover api interceptor and sign-in assembler` | 26/11/2026 |
+| vitalita-frontend | `feature/iam-sign-up-api` | [05f8009](https://github.com/Mobvite/vitalita-frontend/commit/05f8009) | `feat(iam): sign up caregivers against the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/iam-sign-up-api` | [feeea3c](https://github.com/Mobvite/vitalita-frontend/commit/feeea3c) | `feat(iam): sign up family members by invitation code` | 26/11/2026 |
+| vitalita-frontend | `feature/iam-sign-up-api` | [bc19137](https://github.com/Mobvite/vitalita-frontend/commit/bc19137) | `test(iam): cover caregiver and family sign-up flows` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [c19ed01](https://github.com/Mobvite/vitalita-frontend/commit/c19ed01) | `fix(profiles): skip loading profiles without a session` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [b18d0a7](https://github.com/Mobvite/vitalita-frontend/commit/b18d0a7) | `feat(profiles): load and update profiles from the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [4de3fdd](https://github.com/Mobvite/vitalita-frontend/commit/4de3fdd) | `feat(profiles): manage older adults through the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [16d73a0](https://github.com/Mobvite/vitalita-frontend/commit/16d73a0) | `feat(profiles): manage family access through the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [678318f](https://github.com/Mobvite/vitalita-frontend/commit/678318f) | `feat(monitoring): connect daily reports, vital signs and medications to the api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [0859332](https://github.com/Mobvite/vitalita-frontend/commit/0859332) | `test(monitoring): cover profiles and monitoring assemblers` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [c0ec16d](https://github.com/Mobvite/vitalita-frontend/commit/c0ec16d) | `fix(profiles): share concurrent profile loads` | 27/11/2026 |
+| vitalita-frontend | `feature/subscriptions-api` | [946c3e5](https://github.com/Mobvite/vitalita-frontend/commit/946c3e5) | `feat(shared): keep the problem details body on api errors` | 28/11/2026 |
+| vitalita-frontend | `feature/subscriptions-api` | [be4dfc7](https://github.com/Mobvite/vitalita-frontend/commit/be4dfc7) | `feat(subscriptions): subscribe and pay through the vitalita api` | 28/11/2026 |
+| vitalita-frontend | `feature/subscriptions-api` | [43fbfe4](https://github.com/Mobvite/vitalita-frontend/commit/43fbfe4) | `test(subscriptions): cover assemblers and approved, rejected and retried payments` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [918bd2d](https://github.com/Mobvite/vitalita-frontend/commit/918bd2d) | `chore(config): point the production build to the vitalita api` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [bf4b540](https://github.com/Mobvite/vitalita-frontend/commit/bf4b540) | `feat(config): hide the features the api does not support behind flags` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [00e2749](https://github.com/Mobvite/vitalita-frontend/commit/00e2749) | `test(config): cover the feature flags` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [ac98b52](https://github.com/Mobvite/vitalita-frontend/commit/ac98b52) | `docs(readme): describe the production api and the feature flags` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [fd9808a](https://github.com/Mobvite/vitalita-frontend/commit/fd9808a) | `feat(config): leave recent exams out of the emergency summary without the api` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [a803510](https://github.com/Mobvite/vitalita-frontend/commit/a803510) | `fix(profiles): show family members only their own access` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [a0304bb](https://github.com/Mobvite/vitalita-frontend/commit/a0304bb) | `fix(asset-management): do not request the caregiver plan as a family member` | 28/11/2026 |
+| vitalita-frontend | `main` | [2ff91e6](https://github.com/Mobvite/vitalita-frontend/commit/2ff91e6) | Merge pull request #42 (`develop` → `main`) | 28/11/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [34b2882](https://github.com/Mobvite/vitalita-frontend/commit/34b2882) | `feat(config): turn on the monitoring, planning and asset management flags` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [22e346c](https://github.com/Mobvite/vitalita-frontend/commit/22e346c) | `fix(shared): translate 409 and per-resource errors for monitoring and planning` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [7648b6e](https://github.com/Mobvite/vitalita-frontend/commit/7648b6e) | `fix(asset-management): translate evidence errors and reuse the uploaded asset on retry` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [b0a00d9](https://github.com/Mobvite/vitalita-frontend/commit/b0a00d9) | `fix(shared): prevent double submits and show validation errors per field` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [68931fc](https://github.com/Mobvite/vitalita-frontend/commit/68931fc) | `feat(monitoring): add smart forms for medications, appointments, exams, reminders and notes` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [0cac48f](https://github.com/Mobvite/vitalita-frontend/commit/0cac48f) | `feat(subscriptions): compare plans in my subscription and link plan limits to them` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [3166fc1](https://github.com/Mobvite/vitalita-frontend/commit/3166fc1) | `feat(profiles): suggest health data and show contact and detail of each older adult` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [04b8181](https://github.com/Mobvite/vitalita-frontend/commit/04b8181) | `style(shared): improve responsive layout and visual polish for mobile screens` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [4745cad](https://github.com/Mobvite/vitalita-frontend/commit/4745cad) | `feat(profiles): add profile photo and suggestions to my profile` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [d726d2a](https://github.com/Mobvite/vitalita-frontend/commit/d726d2a) | `style(profiles): make the avatar the photo picker` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [f7ff331](https://github.com/Mobvite/vitalita-frontend/commit/f7ff331) | `feat(shared): use the official vitalita logo` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [6b57c6f](https://github.com/Mobvite/vitalita-frontend/commit/6b57c6f) | `style(shared): redesign the language switcher` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [8f95ce2](https://github.com/Mobvite/vitalita-frontend/commit/8f95ce2) | `fix(iam): clarify how family members sign up` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [344e333](https://github.com/Mobvite/vitalita-frontend/commit/344e333) | `style(shared): polish mobile header and navigation drawer` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [65d2afd](https://github.com/Mobvite/vitalita-frontend/commit/65d2afd) | `feat(monitoring): group blood pressure and show live ranges in vital signs` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [f1971c3](https://github.com/Mobvite/vitalita-frontend/commit/f1971c3) | `style(shared): add the vitalita theme preset and brand colors` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [bd951fe](https://github.com/Mobvite/vitalita-frontend/commit/bd951fe) | `fix(shared): remove duplicated page titles and unify section names` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [52f834a](https://github.com/Mobvite/vitalita-frontend/commit/52f834a) | `feat(profiles): add an optional photo to older adults` | 02/12/2026 |
+| vitalita-frontend | `main` | [258fb38](https://github.com/Mobvite/vitalita-frontend/commit/258fb38) | Merge pull request #44 (`develop` → `main`) | 02/12/2026 |
+| vitalita-frontend | `feature/family-member-profile` | [f286d96](https://github.com/Mobvite/vitalita-frontend/commit/f286d96) | `feat(profiles): let family members edit their profile and photo` | 02/12/2026 |
+| vitalita-frontend | `main` | [04d4c7d](https://github.com/Mobvite/vitalita-frontend/commit/04d4c7d) | Merge pull request #46 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `feature/subscriptions` | [6d62a15](https://github.com/Mobvite/vitalita-backend/commit/6d62a15) | `feat(subscriptions): add domain model` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [9ab0fbe](https://github.com/Mobvite/vitalita-backend/commit/9ab0fbe) | `feat(subscriptions): add application services and payment gateway port` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [404bf5c](https://github.com/Mobvite/vitalita-backend/commit/404bf5c) | `feat(subscriptions): add persistence and seed the plan catalog` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [33a9edc](https://github.com/Mobvite/vitalita-backend/commit/33a9edc) | `feat(subscriptions): add culqi payment gateway and simulated fallback` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [dae5528](https://github.com/Mobvite/vitalita-backend/commit/dae5528) | `feat(subscriptions): add plans, subscriptions and payments endpoints` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [73a9202](https://github.com/Mobvite/vitalita-backend/commit/73a9202) | `test(subscriptions): add domain, command service and gateway unit tests` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [823cfa5](https://github.com/Mobvite/vitalita-backend/commit/823cfa5) | `docs(subscriptions): document endpoints and culqi secret key` | 27/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [53e273e](https://github.com/Mobvite/vitalita-backend/commit/53e273e) | `refactor(shared): replace swagger ui with scalar api reference` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [822cd1c](https://github.com/Mobvite/vitalita-backend/commit/822cd1c) | `test(shared): cover openapi document, security and scalar` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [7e2874b](https://github.com/Mobvite/vitalita-backend/commit/7e2874b) | `docs(shared): point api documentation links to scalar` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [7cc3d22](https://github.com/Mobvite/vitalita-backend/commit/7cc3d22) | `fix(shared): stop documenting request bodies with the cancellation token comment` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [9c4a23a](https://github.com/Mobvite/vitalita-backend/commit/9c4a23a) | `chore(shared): remove unused docker ignore entries and duplicated logging settings` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [7b31608](https://github.com/Mobvite/vitalita-backend/commit/7b31608) | `docs(shared): clean up the http request file and add subscriptions` | 28/11/2026 |
+| vitalita-backend | `fix/subscriptions-plan-not-found` | [5c2350a](https://github.com/Mobvite/vitalita-backend/commit/5c2350a) | `fix(subscriptions): return 404 when the plan of a new subscription does not exist` | 28/11/2026 |
+| vitalita-backend | `main` | [2c4d20d](https://github.com/Mobvite/vitalita-backend/commit/2c4d20d) | Merge pull request #16 (`develop` → `main`) | 28/11/2026 |
+| vitalita-backend | `feature/remaining-bounded-contexts` | [9ad0b35](https://github.com/Mobvite/vitalita-backend/commit/9ad0b35) | `feat(monitoring): add medication administrations, medical appointments, medical exams and care activities` | 02/12/2026 |
+| vitalita-backend | `feature/remaining-bounded-contexts` | [ba9bfb5](https://github.com/Mobvite/vitalita-backend/commit/ba9bfb5) | `feat(planning): add reminders and notifications` | 02/12/2026 |
+| vitalita-backend | `feature/remaining-bounded-contexts` | [5a521ea](https://github.com/Mobvite/vitalita-backend/commit/5a521ea) | `feat(asset-management): add clinical assets, exam evidences and emergency reports` | 02/12/2026 |
+| vitalita-backend | `main` | [dcc005d](https://github.com/Mobvite/vitalita-backend/commit/dcc005d) | Merge pull request #19 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `fix/scalar-tag-names` | [bc9e7bc](https://github.com/Mobvite/vitalita-backend/commit/bc9e7bc) | `docs(shared): use title case for the new openapi tags` | 02/12/2026 |
+| vitalita-backend | `main` | [3f3e1a0](https://github.com/Mobvite/vitalita-backend/commit/3f3e1a0) | Merge pull request #21 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `feature/older-adult-photo` | [6ecdadb](https://github.com/Mobvite/vitalita-backend/commit/6ecdadb) | `feat(profiles): add an optional photo to older adults` | 02/12/2026 |
+| vitalita-backend | `main` | [f7ac7a9](https://github.com/Mobvite/vitalita-backend/commit/f7ac7a9) | Merge pull request #23 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `feature/family-member-photo` | [cf4da34](https://github.com/Mobvite/vitalita-backend/commit/cf4da34) | `feat(profiles): add an optional photo to family member profiles` | 02/12/2026 |
+| vitalita-backend | `main` | [39e50d3](https://github.com/Mobvite/vitalita-backend/commit/39e50d3) | Merge pull request #25 (`develop` → `main`) | 02/12/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 4, la Web Application desplegada en Render consume Vitalita API en reemplazo de la API provisional. Las capturas se tomaron sobre la versión publicada con una cuenta de cuidadora y una de familiar de demostración, y se agrupan según el recorrido de cada usuario: cuidadora, familiar, suscripción y pago, y versión móvil.
+
+##### Recorrido de la cuidadora
+
+![Caregiver sign-in](assets/images/sprint-04/caregiver-sign-in.png)
+
+_Figura 61. Inicio de sesión con selección de perfil (cuidadora o familiar), autenticado contra Vitalita API con JWT._
+
+![Caregiver dashboard](assets/images/sprint-04/caregiver-dashboard.png)
+
+_Figura 62. Panel de la cuidadora con el estado del adulto mayor seleccionado, últimos signos vitales, medicación del día y recordatorios._
+
+![Older adults](assets/images/sprint-04/caregiver-older-adults.png)
+
+_Figura 63. Listado de adultos mayores con el límite del plan, contacto de emergencia y acciones de edición y archivo._
+
+![Older adult detail](assets/images/sprint-04/caregiver-older-adult-detail.png)
+
+_Figura 64. Detalle del adulto mayor con foto, datos de salud, contacto de emergencia y accesos a medicación, exámenes y familiares._
+
+![Register vital signs](assets/images/sprint-04/caregiver-health-summary-vital-signs.png)
+
+_Figura 65. Registro de signos vitales con presión sistólica y diastólica agrupadas y rangos normales de referencia._
+
+![Daily report](assets/images/sprint-04/caregiver-daily-report.png)
+
+_Figura 66. Registro del reporte diario con estado de ánimo, condición general y observaciones de cuidado._
+
+![Daily notes and care activities](assets/images/sprint-04/caregiver-care-activities.png)
+
+_Figura 67. Notas diarias por categoría (observación, medicación, alimentación, síntomas y terapia) con el resumen del día._
+
+![Manage medications](assets/images/sprint-04/caregiver-medications.png)
+
+_Figura 68. Gestión de medicamentos activos con sus horarios de administración._
+
+![Dose registration](assets/images/sprint-04/caregiver-dose-registration.png)
+
+_Figura 69. Medicación del día con la dosis de las 08:00 marcada como administrada y la acción para registrar la de las 20:00._
+
+![Medical appointments](assets/images/sprint-04/caregiver-medical-appointments.png)
+
+_Figura 70. Citas médicas programadas con especialidad, profesional, lugar, fecha y estado._
+
+![Medical exams](assets/images/sprint-04/caregiver-medical-exams.png)
+
+_Figura 71. Exámenes médicos con indicadores, búsqueda, resultado registrado y evidencia adjunta._
+
+![Exam evidences](assets/images/sprint-04/caregiver-exam-evidences.png)
+
+_Figura 72. Evidencias de un examen con el archivo cargado y la zona para adjuntar nuevos documentos._
+
+![Calendar and reminders](assets/images/sprint-04/caregiver-reminders.png)
+
+_Figura 73. Calendario mensual con próximos eventos y recordatorios de medicación y citas._
+
+![Emergency summary](assets/images/sprint-04/caregiver-emergency-summary.png)
+
+_Figura 74. Resumen de emergencia con alergias, condiciones crónicas, medicación actual, últimos signos vitales y exámenes recientes, exportable a PDF._
+
+![Invite family member](assets/images/sprint-04/caregiver-invite-family-member.png)
+
+_Figura 75. Invitación de un familiar con acceso de solo lectura, indicando su correo y parentesco._
+
+##### Recorrido del familiar
+
+![Family dashboard](assets/images/sprint-04/family-dashboard.png)
+
+_Figura 76. Panel del familiar con el estado del día, signos vitales, resumen de dosis y citas y últimos registros._
+
+![Family notifications](assets/images/sprint-04/family-notifications.png)
+
+_Figura 77. Notificaciones del familiar con el aviso de un nuevo resultado de examen._
+
+![Older adult history](assets/images/sprint-04/family-older-adult-history.png)
+
+_Figura 78. Historial consolidado del adulto mayor con filtros por palabra clave, fecha y tipo de registro._
+
+##### Suscripción y pago
+
+![Plan catalog](assets/images/sprint-04/caregiver-plan-catalog.png)
+
+_Figura 79. Catálogo de planes Freemium, Pro y Agencia con el plan vigente destacado._
+
+![Culqi checkout](assets/images/sprint-04/caregiver-culqi-checkout.png)
+
+_Figura 80. Checkout de Culqi en modo prueba para el plan Agencia, con pago por tarjeta o Yape._
+
+![My subscription](assets/images/sprint-04/caregiver-my-subscription.png)
+
+_Figura 81. Suscripción activa con vigencia, uso del plan e historial de pagos aprobados y rechazados._
+
+##### Versión móvil
+
+![Mobile sign-in](assets/images/sprint-04/mobile-sign-in.png)
+
+_Figura 82. Inicio de sesión en la versión móvil, con el selector de idioma en la cabecera._
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La documentación de Vitalita API se genera con OpenAPI nativo de ASP.NET Core y se publica con Scalar en [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar). La tabla se obtuvo del documento [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json), que registra **45 rutas y 83 operaciones** organizadas en 22 tags. Las rutas siguen el formato `api/v1/<kebab-case-plural>`, requieren `Authorization: Bearer <token>` salvo el registro, el inicio de sesión, la consulta del catálogo de planes y el health check, y devuelven los errores como `application/problem+json`.
+
+| Bounded context | Recurso (tag) | Endpoint | Método(s) | Descripción |
+| --- | --- | --- | --- | --- |
+| IAM | Authentication | `/api/v1/authentication/sign-up` | POST | Registrar una cuenta de cuidadora o de familiar. |
+| IAM | Authentication | `/api/v1/authentication/sign-in` | POST | Autenticar y devolver un JWT. |
+| IAM | Authentication | `/api/v1/authentication/me` | GET | Obtener el usuario asociado al token. |
+| IAM | Authentication | `/api/v1/authentication/refresh` | POST | Renovar el token de acceso. |
+| IAM | Users | `/api/v1/users` | GET, POST | Buscar usuarios por correo, listarlos o crear uno (Admin). |
+| IAM | Users | `/api/v1/users/{id}` | GET, PUT, DELETE | Consultar, actualizar o desactivar un usuario (Admin). |
+| Profiles | Caregiver Profiles | `/api/v1/caregiver-profiles` | GET, POST | Listar o crear perfiles de cuidadora. |
+| Profiles | Caregiver Profiles | `/api/v1/caregiver-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de cuidadora. |
+| Profiles | Family Access | `/api/v1/family-access` | GET, POST | Buscar una invitación, listar accesos o invitar a un familiar. |
+| Profiles | Family Access | `/api/v1/family-access/{id}` | GET, PUT | Consultar, aceptar, revocar o actualizar un acceso familiar. |
+| Profiles | Family Member Profiles | `/api/v1/family-member-profiles` | GET, POST | Listar o crear perfiles de familiar. |
+| Profiles | Family Member Profiles | `/api/v1/family-member-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de familiar. |
+| Profiles | Older Adults | `/api/v1/older-adults` | GET, POST | Listar o registrar adultos mayores. |
+| Profiles | Older Adults | `/api/v1/older-adults/{id}` | GET, PUT | Consultar o actualizar un adulto mayor. |
+| Monitoring | Care Activities | `/api/v1/care-activities` | GET, POST | Listar o registrar actividades de cuidado. |
+| Monitoring | Care Activities | `/api/v1/care-activities/{id}` | GET, PUT | Consultar o actualizar una actividad de cuidado. |
+| Monitoring | Daily Reports | `/api/v1/daily-reports` | GET, POST | Listar o registrar reportes diarios. |
+| Monitoring | Daily Reports | `/api/v1/daily-reports/{id}` | GET, PUT | Consultar o actualizar un reporte diario. |
+| Monitoring | Medical Appointments | `/api/v1/medical-appointments` | GET, POST | Listar o registrar citas médicas. |
+| Monitoring | Medical Appointments | `/api/v1/medical-appointments/{id}` | GET, PUT | Consultar, actualizar, completar o cancelar una cita. |
+| Monitoring | Medical Exams | `/api/v1/medical-exams` | GET, POST | Listar o registrar exámenes médicos. |
+| Monitoring | Medical Exams | `/api/v1/medical-exams/{id}` | GET, PUT | Consultar o actualizar un examen y registrar su resultado. |
+| Monitoring | Medication Administrations | `/api/v1/medication-administrations` | GET, POST | Listar o registrar dosis administradas. |
+| Monitoring | Medication Administrations | `/api/v1/medication-administrations/{id}` | GET, PUT | Consultar o actualizar una dosis administrada. |
+| Monitoring | Medications | `/api/v1/medications` | GET, POST | Listar o registrar medicamentos. |
+| Monitoring | Medications | `/api/v1/medications/{id}` | GET, PUT | Consultar, actualizar o desactivar un medicamento. |
+| Monitoring | Vital Signs | `/api/v1/vital-signs` | GET, POST | Listar o registrar signos vitales. |
+| Monitoring | Vital Signs | `/api/v1/vital-signs/{id}` | GET, PUT | Consultar o corregir un signo vital. |
+| Planning | Notifications | `/api/v1/notifications` | GET, POST | Listar o enviar notificaciones. |
+| Planning | Notifications | `/api/v1/notifications/{id}` | GET, PUT | Consultar una notificación o marcarla como leída. |
+| Planning | Reminders | `/api/v1/reminders` | GET, POST | Listar o crear recordatorios. |
+| Planning | Reminders | `/api/v1/reminders/{id}` | GET, PUT | Consultar, actualizar, revisar o cancelar un recordatorio. |
+| Asset Management | Clinical Assets | `/api/v1/clinical-assets` | GET, POST | Listar o registrar activos clínicos. |
+| Asset Management | Clinical Assets | `/api/v1/clinical-assets/{id}` | GET, PUT | Consultar o actualizar un activo clínico. |
+| Asset Management | Emergency Reports | `/api/v1/emergency-reports` | GET, POST | Listar o registrar reportes de emergencia. |
+| Asset Management | Emergency Reports | `/api/v1/emergency-reports/{id}` | GET, PUT | Consultar o actualizar un reporte de emergencia. |
+| Asset Management | Exam Evidences | `/api/v1/exam-evidences` | GET, POST | Listar evidencias o vincular un archivo a un examen. |
+| Asset Management | Exam Evidences | `/api/v1/exam-evidences/{id}` | GET, PUT | Consultar o actualizar una evidencia de examen. |
+| Subscriptions | Payments | `/api/v1/payments` | GET, POST | Listar mis pagos o pagar una suscripción con Culqi. |
+| Subscriptions | Payments | `/api/v1/payments/{id}` | GET | Consultar un pago. |
+| Subscriptions | Plans | `/api/v1/plans` | GET | Listar el catálogo de planes. |
+| Subscriptions | Plans | `/api/v1/plans/{id}` | GET | Consultar un plan. |
+| Subscriptions | Subscriptions | `/api/v1/subscriptions` | GET, POST | Listar mis suscripciones o suscribirse a un plan. |
+| Subscriptions | Subscriptions | `/api/v1/subscriptions/{id}` | GET, PUT | Consultar o cancelar una suscripción. |
+| Shared | Health | `/health` | GET | Verificar la disponibilidad del servicio. |
+
+En el Sprint 4 se incorporaron los recursos de Subscriptions (Plans, Subscriptions y Payments), los recursos restantes de Monitoring (Medication Administrations, Medical Appointments, Medical Exams y Care Activities), Planning (Reminders y Notifications) y Asset Management (Clinical Assets, Exam Evidences y Emergency Reports).
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Los tres productos se publican desde la rama `main` de su repositorio. La Web Application y Vitalita API se despliegan en Render cada vez que se integra `develop` en `main`; el Landing Page se publica con GitHub Pages.
+
+| Producto | Plataforma | Rama | URL | Estado |
+| --- | --- | --- | --- | --- |
+| Landing Page | GitHub Pages | `main` | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/) | Publicado |
+| Web Application | Render | `main` | [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com) | Publicada y conectada a Vitalita API |
+| Vitalita API | Render | `main` | [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1) | Publicada |
+| Health check | Render | `main` | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) | Disponible |
+| Scalar | Render | `main` | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) | Publicado |
+| OpenAPI JSON | Render | `main` | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado |
+| Base de datos | TiDB Cloud | — | Instancia `vitalita` en TiDB Cloud Starter, AWS Oregon (`us-west-2`) | Activa; compatible con MySQL y con SSL obligatorio |
+| Pasarela de pago | Culqi | — | [https://culqi.com](https://culqi.com) | Modo prueba (llaves `pk_test` y `sk_test`) |
+
+Vitalita API aplica las migraciones pendientes sobre TiDB Cloud al iniciar y recibe la cadena de conexión, el secreto JWT, los orígenes CORS y la llave secreta de Culqi como variables de entorno de Render. La Web Application obtiene la URL de la API y la llave pública de Culqi de `.env.production`. Culqi opera en modo prueba: los cobros se procesan con tarjetas de prueba y no generan cargos reales. Las últimas publicaciones del Sprint corresponden a los merges [`04d4c7d`](https://github.com/Mobvite/vitalita-frontend/commit/04d4c7d) en `vitalita-frontend` y [`39e50d3`](https://github.com/Mobvite/vitalita-backend/commit/39e50d3) en `vitalita-backend`, ambos del 02/12/2026.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+La tabla resume los commits por autor en los cuatro repositorios durante TB2, desde el 14/11/2026 (día siguiente a la entrega de AV2) hasta el 02/12/2026, contados en todas las ramas publicadas en GitHub antes de este pull request. Los autores Git se consolidaron por integrante: `UPC-Skylar` y `Jack Tello` corresponden a Jack Roque; `Alice-keys` y `Alicia Navarro Chang`, a Alicia Navarro; `u20241d945`, a Gabriel Yanac; y `JorgeVidVen`, a Jorge Videla. Entre paréntesis se indica cuántos de esos commits son merges de pull requests.
+
+| Integrante | Autores Git | Vitalita-Report | vitalita-frontend | vitalita-backend | langing-page | Total |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Alicia Navarro | `Alice-keys`, `Alicia Navarro Chang` | 34 (6) | 33 (8) | 18 (4) | 11 (3) | **96** |
+| Jack Roque | `UPC-Skylar`, `Jack Tello` | 0 | 23 (4) | 14 (8) | 0 | **37** |
+| Gabriel Yanac | `u20241d945` | 7 (1) | 0 | 0 | 0 | **7** |
+| Paul Espinoza | `Paul Espinoza` | 4 | 0 | 0 | 0 | **4** |
+| Jorge Videla | `JorgeVidVen` | 2 | 0 | 0 | 0 | **2** |
+| **Total** |  | **47** | **56** | **32** | **11** | **146** |
+
+| Actividad | Evidencia | Insight de colaboración |
+| --- | --- | --- |
+| Integración frontend | Ramas `feature/backend-api-integration`, `feature/iam-sign-up-api`, `feature/profiles-monitoring-api` y `feature/subscriptions-api`. | Alicia Navarro conectó la Web Application con Vitalita API por bounded context, con pruebas en cada rama. |
+| Backend | Ramas `feature/subscriptions`, `feature/scalar-api-docs` y `feature/remaining-bounded-contexts`. | Alicia Navarro implementó Subscriptions y Scalar; Jack Roque completó Monitoring, Planning y Asset Management. |
+| Revisión e integración | Merges de pull requests hacia `develop` y de `develop` hacia `main` en los cuatro repositorios. | Cada cambio se integró por pull request; Jack Roque integró las ramas del backend y del frontend del cierre del Sprint. |
+| Informe | Ramas `docs/*` integradas en `develop` del repositorio Vitalita-Report. | El informe se trabajó con GitFlow; Gabriel Yanac completó la evaluación heurística y el análisis de entrevistas, Paul Espinoza incorporó las capturas de los tableros de Trello y Jorge Videla, la evidencia de colaboración y del video About-the-Team. |
 
 ---
 
@@ -2738,158 +3426,700 @@ Estas preguntas se realizarán a ambos segmentos después de completar las activ
 ---
 
 **Protocolo:** entrevista semiestructurada de 20–30 minutos, modalidad remota o presencial, con consentimiento para registrar observaciones. No se deben almacenar nombres, datos clínicos reales ni información personal innecesaria.
-### 5.3.2. Registro de Entrevistas
 
-El registro detallado queda **pendiente de completar** porque no se cuenta todavía con nombres, fechas, respuestas textuales ni consentimientos verificables para las seis capturas existentes en `assets/images/interviews/`.
+### 5.3.2. Registro de Entrevistas
 
 ### Entrevista N.º1
 
-| Campo | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![InterviewValidation1](assets/images/interviews/InterviewValidation1.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Inicia** | 08:50                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Duración** | 13:42                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Nombre completo** | Alvaro Salazar                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Edad** | 27 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Distrito** | Pueblo Libre                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| **Segmento objetivo** | Enfermera o cuidadora                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![InterviewValidation1](assets/images/interviews/InterviewValidation1.png) |
+| **Inicia** | 08:50 |
+| **Duración** | 13:42 |
+| **Nombre completo** | Alvaro Salazar |
+| **Edad** | 27 años |
+| **Distrito** | Pueblo Libre |
+| **Segmento objetivo** | Enfermera o cuidadora |
 | **Resumen** | El entrevistado cuenta con aproximadamente cinco años de experiencia en el cuidado de adultos mayores. Actualmente organiza la información de sus pacientes mediante cuadernos y WhatsApp, lo que provoca que los registros estén dispersos. Considera que Vitalita es una herramienta útil para centralizar la información, registrar reportes diarios, gestionar citas médicas y consultar historiales. Como principales mejoras, recomienda hacer más visibles algunos botones, simplificar la navegación y mejorar los mensajes de confirmación. |
-| **URL** | [Ver entrevista N.º1](https://youtu.be/kEA6nsTNg8k)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **URL** | [Ver entrevista N.º1](https://youtu.be/kEA6nsTNg8k) |
 
 ### Entrevista N.º2
 
-| Campo | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º2](assets/images/interviews/InterviewValidation2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Inicia** | 10:04                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Duración** | 18:40                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Nombre completo** | Jennifer Riveros                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Edad** | 26 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Distrito** | Chorrillos                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **Segmento objetivo** | Enfermera o cuidadora                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista N.º2](assets/images/interviews/InterviewValidation2.png) |
+| **Inicia** | 10:04 |
+| **Duración** | 18:40 |
+| **Nombre completo** | Jennifer Riveros |
+| **Edad** | 26 años |
+| **Distrito** | Chorrillos |
+| **Segmento objetivo** | Enfermera o cuidadora |
 | **Resumen** | La entrevistada cuenta con ocho años de experiencia trabajando con adultos mayores y realiza actividades como el control de signos vitales y la administración de medicamentos. Actualmente utiliza hojas de control y alarmas en su celular, lo que dificulta consultar registros anteriores. Considera que Vitalita facilitaría el seguimiento de los pacientes y la organización de medicamentos. Recomienda incorporar indicaciones en los formularios, diferenciar visualmente los medicamentos pendientes y administrados, y mejorar los accesos rápidos desde dispositivos móviles. |
-| **URL** | [Ver entrevista N.º2](https://www.youtube.com/watch?v=q-U1TOLrZms)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **URL** | [Ver entrevista N.º2](https://www.youtube.com/watch?v=q-U1TOLrZms) |
 
 ### Entrevista N.º3
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º3](assets/images/interviews/InterviewValidation3.png)                                                   |
-| **Inicia** | 13:47                                                                                                                   |
-| **Duración** | 22:12                                                                                                                   |
-| **Nombre completo** | Winnie Merino                                                                                                           |
-| **Edad** | 27 años                                                                                                                 |
-| **Distrito** | Breña                                                                                                                   |
-| **Segmento objetivo** | Enfermera o cuidadora                                                                                                   |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista N.º3](assets/images/interviews/InterviewValidation3.png) |
+| **Inicia** | 13:47 |
+| **Duración** | 22:12 |
+| **Nombre completo** | Winnie Merino |
+| **Edad** | 27 años |
+| **Distrito** | Breña |
+| **Segmento objetivo** | Enfermera o cuidadora |
 | **Resumen** | La entrevistada tiene nueve años de experiencia como cuidadora domiciliaria y actualmente atiende a dos adultos mayores en diferentes horarios. Utiliza cuadernos y su celular para organizar la información, pero encuentra dificultades para mantener separados los registros y recordar las actividades pendientes. Valora positivamente la gestión de múltiples pacientes y los reportes diarios de Vitalita. Recomienda incorporar opciones rápidas para registrar observaciones frecuentes, organizar las actividades por horarios y mejorar la visualización de pacientes y tareas pendientes. |
-| **URL** | [Ver entrevista N.º3](https://www.youtube.com/watch?v=vI2cMLiW3LA)                                                      |
+| **URL** | [Ver entrevista N.º3](https://www.youtube.com/watch?v=vI2cMLiW3LA) |
 
 ### Entrevista N.º4
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º4](assets/images/interviews/InterviewValidation4.png)                                                   |
-| **Inicia** | 09:00                                                                                                                   |
-| **Duración** | 17:23                                                                                                                   |
-| **Nombre completo** | Kiara Poma                                                                                                              |
-| **Edad** | 24 años                                                                                                                 |
-| **Distrito** | Chorrillos                                                                                                              |
-| **Segmento objetivo** | Familiar de adulto mayor                                                                                                |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista N.º4](assets/images/interviews/InterviewValidation4.png) |
+| **Inicia** | 09:00 |
+| **Duración** | 17:23 |
+| **Nombre completo** | Kiara Poma |
+| **Edad** | 24 años |
+| **Distrito** | Chorrillos |
+| **Segmento objetivo** | Familiar de adulto mayor |
 | **Resumen** | La entrevistada tiene un padre de 78 años que cuenta con el apoyo de una cuidadora durante el día. Actualmente recibe información mediante WhatsApp y llamadas, pero no siempre puede revisar los mensajes debido a sus responsabilidades laborales. Considera que Vitalita facilitaría el seguimiento del estado de salud de su padre mediante el panel familiar, el historial y las notificaciones. Recomienda utilizar explicaciones sencillas para los datos médicos, destacar las novedades recientes y facilitar el acceso al resumen de emergencia desde el celular. |
-| **URL** | [Ver entrevista N.º4](https://www.youtube.com/watch?v=NNcSk5A3WqI)                                                      |
+| **URL** | [Ver entrevista N.º4](https://www.youtube.com/watch?v=NNcSk5A3WqI) |
 
 ### Entrevista N.º5
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º5](assets/images/interviews/InterviewValidation5.png)                                                   |
-| **Inicia** | 07:23                                                                                                                   |
-| **Duración** | 13:36                                                                                                                   |
-| **Nombre completo** | Luis Cisneros                                                                                                           |
-| **Edad** | 27 años                                                                                                                 |
-| **Distrito** | La Molina                                                                                                               |
-| **Segmento objetivo** | Familiar de adulto mayor                                                                                                |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista N.º5](assets/images/interviews/InterviewValidation5.png) |
+| **Inicia** | 07:23 |
+| **Duración** | 13:36 |
+| **Nombre completo** | Luis Cisneros |
+| **Edad** | 27 años |
+| **Distrito** | La Molina |
+| **Segmento objetivo** | Familiar de adulto mayor |
 | **Resumen** | El entrevistado tiene una madre de 81 años y comparte las responsabilidades de su cuidado con sus hermanos. Identifica dificultades para compartir información familiar, debido a que las indicaciones médicas y novedades suelen quedar dispersas en diferentes conversaciones de WhatsApp. Valora la centralización de información y el acceso mediante invitaciones para familiares autorizados. Recomienda mejorar los filtros del historial, diferenciar los registros por categorías y mostrar claramente la fecha y hora de la última actualización. |
-| **URL** | [Ver entrevista N.º5](https://youtu.be/rXvJUCXHsxk)                                                                     |
+| **URL** | [Ver entrevista N.º5](https://youtu.be/rXvJUCXHsxk) |
 
 ### Entrevista N.º6
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º6](assets/images/interviews/InterviewValidation6.png)                                                   |
-| **Inicia** | 08:50                                                                                                                   |
-| **Duración** | 17:15                                                                                                                   |
-| **Nombre completo** | Matthew Okuhama                                                                                                         |
-| **Edad** | 22 años                                                                                                                 |
-| **Distrito** | Jesus Maria                                                                                                             |
-| **Segmento objetivo** | Familiar de adulto mayor                                                                                                |
+| Campo | Información |
+| --- | --- |
+| **Screenshot** | ![Entrevista N.º6](assets/images/interviews/InterviewValidation6.png) |
+| **Inicia** | 08:50 |
+| **Duración** | 17:15 |
+| **Nombre completo** | Matthew Okuhama |
+| **Edad** | 22 años |
+| **Distrito** | Jesus Maria |
+| **Segmento objetivo** | Familiar de adulto mayor |
 | **Resumen** | El entrevistado tiene 23 años y participa en el cuidado de su abuela de 79 años, aunque sus estudios y trabajo limitan el tiempo que puede dedicarle. Actualmente utiliza WhatsApp para mantenerse informado junto con su familia, pero considera complicado encontrar información específica entre tantos mensajes. Destaca la utilidad del panel familiar, el historial, las citas médicas y las notificaciones de Vitalita. Recomienda agregar una sección de novedades recientes, mejorar los accesos directos y permitir personalizar las notificaciones para facilitar el seguimiento desde el celular. |
-| **URL** | [Ver entrevista N.º6](https://www.youtube.com/watch?v=Hlw0I6FHhkU)                                                      |
-
+| **URL** | [Ver entrevista N.º6](https://www.youtube.com/watch?v=Hlw0I6FHhkU) |
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-La matriz heurística queda preparada para completarse después de realizar las entrevistas y observar las tareas con participantes reales.
+Con el objetivo de identificar problemas de usabilidad y
+oportunidades de mejora en Vitalita, se realizó una evaluación
+heurística basada en los diez principios de usabilidad
+propuestos por Jakob Nielsen.
 
-| Heurística de Nielsen | Pantalla objetivo | Evidencia requerida | Estado |
-| --- | --- | --- | --- |
-| Visibilidad del estado del sistema | Login, reportes, signos vitales | Mensajes de carga, éxito y error | Pendiente |
-| Correspondencia con el mundo real | Resumen de salud, historial | Terminología comprensible para cuidadora y familiar | Pendiente |
-| Control y libertad | Formularios y navegación | Cancelar, volver y corregir registros | Pendiente |
-| Consistencia y estándares | Todas las vistas | Botones, etiquetas, iconos y colores coherentes | Pendiente |
-| Prevención de errores | Signos vitales y medicamentos | Validaciones antes de guardar | Pendiente |
-| Reconocimiento antes que recuerdo | Dashboard e historial | Acciones visibles y datos contextualizados | Pendiente |
-| Flexibilidad y eficiencia | Historial y calendario | Filtros, selección de paciente y accesos rápidos | Pendiente |
-| Diseño estético y minimalista | Landing Page y dashboard | Jerarquía visual y densidad de información | Pendiente |
-| Recuperación ante errores | Login y formularios | Mensajes accionables y conservación de datos | Pendiente |
-| Ayuda y documentación | Suscripciones y resumen de emergencia | Textos de apoyo y estados explicativos | Pendiente |
+La evaluación comprende el Landing Page y la Web Application,
+considerando aspectos de navegación, consistencia visual,
+accesibilidad, comprensión de la información, prevención de
+errores y facilidad de interacción.
 
+Para clasificar los problemas identificados se emplea la
+siguiente escala de severidad:
 
----
+| Severidad | Clasificación | Descripción |
+| --- | --- | --- |
+| 1 | Cosmético | Problema de presentación que no impide completar una tarea. |
+| 2 | Menor | Problema que genera dificultades leves durante la interacción. |
+| 3 | Mayor | Problema que dificulta considerablemente una tarea importante. |
+| 4 | Crítico | Problema grave que requiere una corrección prioritaria. |
+
+#### Evaluación heurística del Landing Page
+
+Se evaluó la versión desplegada del Landing Page de Vitalita,
+considerando su presentación en escritorio y una vista móvil.
+
+Durante la evaluación se revisó la navegación entre secciones,
+el selector de idioma, el carrusel de planes, los botones de
+registro e inicio de sesión, las preguntas frecuentes, la
+navegación mediante teclado y los enlaces del footer.
+
+Las pruebas realizadas permitieron comprobar el funcionamiento
+de estos elementos en los escenarios evaluados.
+
+#### Resultados de la evaluación
+
+| ID | Heurística | Resultado |
+| --- | --- | --- |
+| H01 | Visibilidad del estado del sistema | La navegación identifica la sección activa y el selector de idioma indica la opción seleccionada. |
+| H02 | Correspondencia con el mundo real | Se identificó una oportunidad de mejora en la descripción del monitoreo en tiempo real. |
+| H03 | Control y libertad del usuario | El usuario puede desplazarse entre las diferentes secciones mediante el menú de navegación. |
+| H04 | Consistencia y estándares | Se identificó una inconsistencia en la denominación del plan gratuito. |
+| H05 | Prevención de errores | Los botones redirigen correctamente a la aplicación. La evaluación de formularios se realizará en la Web Application. |
+| H06 | Reconocimiento antes que recuerdo | Se identificó una oportunidad de mejora en la presentación de la acción dirigida a familiares. |
+| H07 | Flexibilidad y eficiencia de uso | Se verificó la navegación mediante teclado y el funcionamiento del selector de idioma. |
+| H08 | Diseño estético y minimalista | Se identificó una oportunidad de mejora en la distribución del espacio del Hero. |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | El Landing Page no incluye formularios con validación; esta heurística se evalúa en la Web Application (ver HE-09). |
+| H10 | Ayuda y documentación | Se dispone de preguntas frecuentes, información legal y canales de contacto visibles. |
+
+#### HE-01. Diferencia de jerarquía entre segmentos objetivo
+
+- **Heurística:** H06. Reconocimiento antes que recuerdo.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Hero principal del Landing Page.
+- **Problema:** La opción dirigida a cuidadores se presenta
+  como un botón sólido, mientras que la opción dirigida a
+  familiares aparece únicamente como texto. Esta diferencia
+  puede dificultar el reconocimiento de la segunda opción
+  como elemento interactivo.
+- **Recomendación:** Incorporar un estilo de botón secundario
+  con borde visible para la opción dirigida a familiares.
+
+![HE-01](assets/images/new_landing/hero_principal.png)
+
+_Evidencia HE-01. Presentación de las acciones principales._
+
+#### HE-02. Interpretación ambigua del monitoreo en tiempo real
+
+- **Heurística:** H02. Correspondencia entre el sistema y el mundo real.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Sección For Families and Emergencies.
+- **Problema:** La expresión Real-Time Monitoring y la imagen
+  de monitoreo 24/7 podrían generar expectativas de un
+  seguimiento automatizado y continuo del estado del adulto
+  mayor, cuando la plataforma permite consultar los registros
+  introducidos en el sistema.
+- **Recomendación:** Emplear una descripción más precisa del
+  seguimiento e incorporar una captura representativa del
+  dashboard familiar.
+
+![HE-02](assets/images/new_landing/for_families.png)
+
+_Evidencia HE-02. Descripción del seguimiento familiar._
+
+#### HE-03. Inconsistencia en la nomenclatura de los planes
+
+- **Heurística:** H04. Consistencia y estándares.
+- **Severidad:** 1 - Cosmético.
+- **Ubicación:** Secciones Plans y FAQ.
+- **Problema:** El plan gratuito se denomina Freemium en la
+  sección de planes y Free Plan en las preguntas frecuentes,
+  lo que puede generar confusión.
+- **Recomendación:** Unificar la denominación del plan gratuito
+  en todas las secciones del producto.
+
+![HE-03A](assets/images/new_landing/for_families.png)
+
+_Evidencia HE-03A. Denominación Freemium en la sección de planes._
+
+![HE-03B](assets/images/new_landing/faq.png)
+
+_Evidencia HE-03B. Denominación Free Plan en las preguntas frecuentes._
+
+#### HE-04. Aprovechamiento del espacio en pantallas amplias
+
+- **Heurística:** H08. Diseño estético y minimalista.
+- **Severidad:** 1 - Cosmético.
+- **Ubicación:** Hero principal del Landing Page.
+- **Problema:** En resoluciones amplias existe una separación
+  considerable entre el contenido textual y el elemento
+  gráfico, generando un espacio central poco aprovechado.
+- **Recomendación:** Establecer un ancho máximo para el
+  contenedor principal y ajustar la distribución de columnas
+  para mejorar el equilibrio visual.
+
+![HE-04](assets/images/new_landing/hero_principal.png)
+
+_Evidencia HE-04. Distribución del contenido en escritorio._
+
+#### Conclusiones de la evaluación del Landing Page
+
+La evaluación permitió identificar cuatro oportunidades de
+mejora, correspondientes a dos problemas cosméticos y dos
+problemas de severidad menor.
+
+En los escenarios revisados no se identificaron problemas
+de severidad mayor o crítica. Los elementos de navegación,
+internacionalización y acceso a las funcionalidades principales
+respondieron correctamente durante las pruebas realizadas.
+
+Las recomendaciones se orientan principalmente a mejorar
+la consistencia de la información, la identificación de las
+acciones interactivas y el equilibrio visual del contenido.
+
+La evaluación se complementará con la revisión de los flujos
+funcionales de la Web Application.
+
+#### Evaluación heurística de la Web Application
+
+Se realizó la evaluación heurística de la versión desplegada de
+Vitalita utilizando cuentas de prueba correspondientes a los
+roles de cuidador y familiar de adulto mayor.
+
+Durante la evaluación se revisaron los módulos de autenticación,
+gestión de adultos mayores, resumen de salud, reportes diarios,
+historial, acceso familiar, resumen de emergencia, suscripciones
+y actualización de perfiles.
+
+Asimismo, se realizaron pruebas de validación de campos
+obligatorios, registro de información, cancelación de formularios,
+filtrado de registros, cambio de idioma y navegación mediante
+teclado.
+
+##### Resultados de la evaluación
+
+| ID | Heurística | Resultado |
+| --- | --- | --- |
+| H01 | Visibilidad del estado del sistema | Se presentan notificaciones de éxito y estados de suscripción. Sin embargo, se identificó una oportunidad de mejora en la comunicación de la antigüedad de los registros clínicos. |
+| H02 | Correspondencia entre el sistema y el mundo real | La terminología utilizada resulta comprensible en general, aunque algunos datos clínicos faltantes se representan mediante símbolos ambiguos. |
+| H03 | Control y libertad del usuario | Se verificó la cancelación de formularios y el retorno entre pantallas. No se identificó una opción visible de recuperación de contraseña. |
+| H04 | Consistencia y estándares | La aplicación mantiene una identidad visual uniforme. Se identificó una inconsistencia en la presentación del perfil del cuidador desde la cuenta familiar. |
+| H05 | Prevención de errores | Los formularios identifican campos obligatorios y presentan validaciones. La confirmación de operaciones destructivas y los límites de valores clínicos requieren pruebas adicionales. |
+| H06 | Reconocimiento antes que recuerdo | La navegación lateral utiliza iconos acompañados de texto. Algunas acciones secundarias se representan únicamente mediante iconos. |
+| H07 | Flexibilidad y eficiencia de uso | Se verificó el funcionamiento de los filtros del historial, el selector de idioma y la navegación mediante teclado. |
+| H08 | Diseño estético y minimalista | La información se organiza mediante tarjetas, formularios y tablas con una jerarquía visual clara. |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | El inicio de sesión presenta mensajes específicos de validación. En la actualización del perfil se identificó un mensaje de error genérico. |
+| H10 | Ayuda y documentación | Se presentan instrucciones en formularios, explicaciones sobre permisos de acceso y textos informativos en el resumen de emergencia. |
+
+#### HE-05. Información antigua presentada como estado actual
+
+- **Heurística:** H01. Visibilidad del estado del sistema.
+- **Severidad:** 3 - Mayor.
+- **Ubicación:** Dashboard del cuidador y del familiar.
+- **Problema:** El dashboard presenta el estado del adulto
+  mayor como información correspondiente al día actual.
+  Sin embargo, los registros mostrados corresponden al
+  26 de noviembre de 2026, mientras que la fecha indicada
+  en el dashboard del cuidador es el 2 de diciembre de 2026.
+  Aunque se muestra la fecha de actualización del reporte,
+  no existe una advertencia destacada sobre la antigüedad
+  de la información. Esto podría ocasionar que el usuario
+  interprete registros anteriores como indicadores actuales
+  del estado del adulto mayor.
+- **Recomendación:** Incorporar indicadores de antigüedad
+  de los registros, mostrar la fecha y hora completa de
+  cada medición y presentar una advertencia cuando los
+  datos no correspondan al día actual. Diferenciar el
+  último estado registrado del estado actual del paciente.
+
+![HE-05A](assets/images/heuristic-evaluation/web-aplication/caregiver/caregiver_dashboard.png)
+
+_Evidencia HE-05A. Resumen de salud del cuidador con registros anteriores._
+
+![HE-05B](assets/images/heuristic-evaluation/web-aplication/family/family_dashboard.png)
+
+_Evidencia HE-05B. Dashboard familiar con fecha de actualización anterior._
+
+#### HE-06. Representación ambigua de datos clínicos faltantes
+
+- **Heurística:** H02. Correspondencia entre el sistema y el mundo real.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Dashboard y resumen de emergencia.
+- **Problema:** Los valores de signos vitales que no cuentan
+  con información registrada se representan mediante guiones.
+  Esta representación no permite identificar claramente si
+  el dato no ha sido registrado, no está disponible o existe
+  algún problema durante su recuperación.
+- **Recomendación:** Sustituir los guiones por mensajes
+  descriptivos como "Sin medición registrada" o
+  "Información no disponible". En el perfil del cuidador,
+  proporcionar un acceso directo al registro correspondiente
+  cuando sea aplicable.
+
+![HE-06](assets/images/heuristic-evaluation/web-aplication/family/family_dashboard.png)
+
+_Evidencia HE-06. Saturación de oxígeno sin información registrada._
+
+#### HE-07. Ausencia de etiquetas visibles en acciones secundarias
+
+- **Heurística:** H06. Reconocimiento antes que recuerdo.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Dashboard del cuidador, sección Today's medication.
+- **Problema:** Las acciones ubicadas en la tarjeta de
+  medicamentos se representan mediante iconos de lista
+  y adición sin etiquetas textuales visibles. Los usuarios
+  con menor experiencia tecnológica podrían tener
+  dificultades para identificar la finalidad de cada acción.
+- **Recomendación:** Incorporar etiquetas visibles como
+  "Ver medicamentos" y "Registrar medicamento", o
+  complementar los iconos con textos de ayuda accesibles
+  mediante el foco del teclado y el puntero.
+
+![HE-07](assets/images/heuristic-evaluation/web-aplication/caregiver/caregiver_dashboard.png)
+
+_Evidencia HE-07. Acciones secundarias del módulo de medicamentos._
+
+#### HE-08. Confusión entre el perfil del cuidador y los datos del familiar
+
+- **Heurística:** H04. Consistencia y estándares.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Sección Caregiver profile de la cuenta familiar.
+- **Problema:** Al acceder desde el rol de familiar, la opción
+  Caregiver profile presenta una tarjeta con información
+  del profesional responsable del cuidado. En la misma
+  pantalla aparece un formulario denominado My data que
+  permite actualizar información personal. La combinación
+  de ambos elementos bajo el encabezado Professional profile
+  dificulta reconocer a qué usuario pertenecen los datos
+  editables.
+- **Recomendación:** Separar la consulta de información del
+  cuidador de la edición de los datos personales del familiar.
+  Incorporar una sección My profile para el familiar y
+  mantener Caregiver profile como una vista claramente
+  identificada de consulta.
+
+![HE-08](assets/images/heuristic-evaluation/web-aplication/family/success_data_updated.png)
+
+_Evidencia HE-08. Información del cuidador y formulario de datos personales en una misma pantalla._
+
+#### HE-09. Mensaje de validación poco específico
+
+- **Heurística:** H09. Reconocimiento, diagnóstico y recuperación de errores.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Formulario de actualización de datos personales.
+- **Problema:** Al intentar actualizar el perfil sin completar
+  uno de los campos obligatorios, la aplicación presenta
+  el mensaje general "Complete the required fields".
+  Sin embargo, no resalta visualmente el campo que necesita
+  ser corregido ni incorpora un mensaje específico junto
+  a este, a diferencia de las validaciones del inicio
+  de sesión.
+- **Recomendación:** Identificar individualmente los campos
+  inválidos mediante bordes, mensajes descriptivos y un
+  desplazamiento del foco hacia el primer campo que
+  requiere corrección.
+
+![HE-09A](assets/images/heuristic-evaluation/web-aplication/family/caregiver_profile.png)
+
+_Evidencia HE-09A. Mensaje general de validación en el perfil._
+
+![HE-09B](assets/images/heuristic-evaluation/web-aplication/login_error.png)
+
+_Evidencia HE-09B. Validación específica de campos en el inicio de sesión, utilizada como referencia de mejora._
+
+#### HE-10. Ausencia de una opción visible de recuperación de contraseña
+
+- **Heurística:** H03. Control y libertad del usuario.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Pantalla de inicio de sesión.
+- **Problema:** En la pantalla de autenticación se presentan
+  los campos de correo electrónico y contraseña, además
+  de una opción para crear una cuenta de cuidador.
+  No obstante, no se identifica un enlace visible para
+  recuperar la contraseña en caso de olvido.
+- **Recomendación:** Incorporar una opción de recuperación
+  de contraseña que permita iniciar un procedimiento
+  seguro de restablecimiento mediante el correo electrónico
+  registrado por el usuario.
+
+![HE-10](assets/images/heuristic-evaluation/web-aplication/main_screen_login.png)
+
+_Evidencia HE-10. Pantalla de autenticación sin opción visible de recuperación de contraseña._
+
+#### Evidencias de cumplimiento de heurísticas
+
+Además de los problemas identificados, se encontraron
+elementos que contribuyen positivamente a la usabilidad
+de la Web Application.
+
+**Validación de campos obligatorios**
+
+La aplicación identifica los campos obligatorios y presenta
+mensajes de validación al introducir información incorrecta
+o incompleta.
+
+![Validación de campos](assets/images/heuristic-evaluation/web-aplication/register_validation.png)
+
+_Evidencia de validación de campos en el inicio de sesión._
+
+**Control y libertad del usuario**
+
+Los formularios cuentan con acciones de guardado y cancelación,
+permitiendo que el usuario abandone una operación antes
+de completarla.
+
+![Formulario de adulto mayor](assets/images/heuristic-evaluation/web-aplication/caregiver/older_adults_form.png)
+
+_Evidencia de identificación de campos obligatorios y opción de cancelación._
+
+**Visibilidad del estado del sistema**
+
+La aplicación presenta notificaciones de confirmación
+cuando los datos personales se actualizan correctamente.
+Asimismo, el módulo de suscripciones permite identificar
+el plan activo, su vigencia y los estados de las
+operaciones de pago registradas.
+
+![Confirmación de actualización](assets/images/heuristic-evaluation/web-aplication/family/success_data_updated.png)
+
+_Evidencia de notificación de éxito al actualizar información._
+
+![Estado de suscripción](assets/images/heuristic-evaluation/web-aplication/caregiver/subscriptions.png)
+
+_Evidencia de visualización de estados de suscripción y pagos._
+
+**Flexibilidad y eficiencia de uso**
+
+El historial del adulto mayor dispone de filtros por
+palabras clave, rangos de fechas y tipos de registros.
+También permite restablecer los filtros seleccionados.
+
+![Filtros del historial](assets/images/heuristic-evaluation/web-aplication/family/family_history.png)
+
+_Evidencia de las opciones de filtrado del historial._
+
+**Ayuda y documentación**
+
+El formulario de invitación familiar explica que los
+familiares tendrán acceso de solo lectura al seguimiento
+del adulto mayor. Esta información permite comprender
+el alcance de la autorización antes de realizar la acción.
+
+![Invitación familiar](assets/images/heuristic-evaluation/web-aplication/caregiver/family_invitation.png)
+
+_Evidencia de información contextual durante la creación de invitaciones._
+
+#### Conclusiones de la evaluación de la Web Application
+
+La evaluación heurística de la Web Application permitió
+identificar seis oportunidades de mejora, correspondientes
+a cinco problemas de severidad menor y un problema de
+severidad mayor.
+
+Los principales hallazgos se relacionan con la comunicación
+de la antigüedad de la información clínica, la representación
+de datos faltantes, la identificación de acciones y la
+claridad de los formularios.
+
+Las pruebas realizadas también evidenciaron aspectos
+favorables en la validación de campos, la navegación,
+la cancelación de operaciones, la confirmación de
+actualizaciones y el filtrado de información.
+
+Se recomienda priorizar la mejora de los indicadores
+de actualización de registros clínicos, debido a la
+importancia de distinguir información histórica de
+información correspondiente al día actual.
+
+#### Resumen general de la evaluación heurística
+
+| Severidad | Landing Page | Web Application | Total |
+| --- | ---: | ---: | ---: |
+| 1 - Cosmético | 2 | 0 | 2 |
+| 2 - Menor | 2 | 5 | 7 |
+| 3 - Mayor | 0 | 1 | 1 |
+| 4 - Crítico | 0 | 0 | 0 |
+| **Total** | **4** | **6** | **10** |
+
+La evaluación conjunta del Landing Page y la Web Application
+permitió identificar diez oportunidades de mejora orientadas
+a incrementar la claridad, consistencia y facilidad de
+uso de Vitalita.
+
+En los escenarios evaluados no se identificaron problemas
+de severidad crítica. Sin embargo, esto no implica la
+ausencia de problemas en funcionalidades o escenarios
+que no formaron parte de la evaluación.
+
+La evaluación se realizó mediante inspección de las
+interfaces y pruebas de interacción con cuentas de prueba.
+Las severidades corresponden al criterio del evaluador.
+No se realizaron pagos reales ni una auditoría exhaustiva
+de seguridad, accesibilidad o validación clínica.
+
+Los hallazgos constituyen una referencia para la mejora
+continua del producto, considerando especialmente las
+necesidades de cuidadores y familiares con diferentes
+niveles de familiaridad con la tecnología.
 
 ## 5.4. Video About-the-Product
 
-El video de presentación del producto queda **pendiente de grabación y publicación**. No se incorpora una URL ficticia.
+El video **About-the-Product** presenta la versión final de Vitalita en 5:00 minutos. Inicia con el problema de la información dispersa en el cuidado de adultos mayores y expone la propuesta de valor de Vitalita, junto con el Landing Page: un registro único del cuidado diario compartido entre la cuidadora y la familia. Luego muestra el recorrido de la cuidadora en la Web Application y el recorrido del familiar que accede por invitación al seguimiento. A continuación presenta los testimonios de Winnie Merino, cuidadora, y Matthew Okuhama, familiar, ambos participantes de las entrevistas de validación descritas en el [apartado 5.3.2](#532-registro-de-entrevistas). Finalmente, presenta los planes de suscripción y termina con un cierre que resume la propuesta.
 
-**Guion recomendado:**
+| Inicio aproximado | Sección |
+| --- | --- |
+| `00:00` | Problema |
+| `00:13` | Propuesta de valor y Landing Page |
+| `00:24` | Recorrido de la cuidadora |
+| `01:07` | Recorrido del familiar |
+| `01:23` | Testimonios |
+| `04:37` | Planes |
+| `04:52` | Cierre |
 
-1. Presentar el problema de información dispersa en el cuidado de adultos mayores.
-2. Presentar a Mobvite y los segmentos objetivo.
-3. Explicar la propuesta de valor de Vitalita.
-4. Mostrar el recorrido de la cuidadora: login, resumen, monitoreo, medicación e historial.
-5. Mostrar el recorrido del familiar: invitación, dashboard, historial y resumen de emergencia.
-6. Mostrar la arquitectura y la evidencia local de Swagger del backend.
-7. Cerrar con el estado actual, limitaciones y próximos pasos.
+![Captura del Video About-the-Product](assets/images/others/about-the-product-tb2.jpg)
 
-| Campo | Estado                                                  |
-| --- |---------------------------------------------------------|
-| Plataforma | YouTube                                                 |
-| URL | [Video About the product](https://youtu.be/hL29tWQcrhQ) |
-| Plataforma | Clipcharm                                               |
+_Figura 83. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
+
+| Campo | Estado |
+| --- | --- |
+| Plataforma | YouTube |
+| URL | [Video About the product](https://youtu.be/d3d6P8uDLns) |
+| Plataforma | Clipcharm |
 | URL | [Video About the product](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) |
-| Duración | 2:02 min                                                |
-| Participantes | Equipo Vitalita                                         |
+| Duración | 5:00 min |
+| Participantes | Equipo Vitalita |
+
+# Conclusiones
+
+## Conclusiones y recomendaciones
+
+En esta sección se contrastan los Problem Statements, Assumptions y Hypothesis Statements definidos en el proceso de Lean UX (sección 1.2.2) con los resultados obtenidos en las entrevistas de validación (sección 5.3.2), realizadas con tres enfermeras o cuidadoras y tres familiares de adultos mayores que interactuaron con el Landing Page y la Web Application. A partir de ello se plantean recomendaciones para el Roadmap de los productos digitales de Vitalita.
+
+### Conclusiones
+
+**1. Sobre el Problem Statement.** Las entrevistas confirmaron el problema planteado: los seis participantes organizan hoy la información del cuidado con medios dispersos, como cuadernos, hojas de control, alarmas del celular y conversaciones de WhatsApp, y reconocieron que esto dificulta consultar registros anteriores y mantener informada a la familia. La propuesta de centralizar el seguimiento en un espacio compartido fue valorada positivamente por los dos segmentos. Sin embargo, el criterio de éxito del Problem Statement, que exige observar un uso recurrente de la plataforma, no puede verificarse todavía, porque la validación fue cualitativa y no incluyó un periodo de uso continuo.
+
+**2. Sobre las Assumptions.** El comportamiento observado confirmó las principales suposiciones de usuario: las cuidadoras usan el celular a diario, una cuidadora puede atender a más de un adulto mayor (caso de Winnie Merino, que atiende a dos) y el cuidado de un adulto mayor puede involucrar a varios familiares (caso de Luis Cisneros, que lo comparte con sus hermanos). También se confirmó que Vitalita compite principalmente contra un hábito, el registro en papel, y no contra otra aplicación. Como diferencia frente a lo supuesto, varios participantes pidieron acceder desde el celular con mayor rapidez, lo que muestra que el uso móvil es más importante de lo previsto. Además, los participantes de la validación tuvieron entre 22 y 27 años, mientras que en el needfinding dos de tres cuidadoras superaban los 50 años, por lo que la muestra no representa a todo el segmento.
+
+**3. Sobre los Hypothesis Statements.** La siguiente tabla resume el estado de cada hipótesis frente a su criterio de éxito:
+
+| Hipótesis | Criterio de éxito | Evidencia de la validación | Estado |
+| --- | --- | --- | --- |
+| H1. Registro de citas médicas | 80 % de las citas registradas dentro de las 24 horas | Alvaro Salazar y Matthew Okuhama destacaron la gestión de citas médicas | Evidencia cualitativa favorable; criterio cuantitativo no medido |
+| H2. Exámenes con evidencia | 70 % de exámenes con resultado o evidencia, localizables después | Ningún participante se refirió directamente a esta funcionalidad | Sin evidencia suficiente |
+| H3. Seguimiento diario | 60 % de cuidadoras registrando cinco de cada siete días | Alvaro Salazar, Jennifer Riveros y Winnie Merino valoraron los reportes diarios y el seguimiento de pacientes | Evidencia cualitativa favorable; criterio cuantitativo no medido |
+| H4. Recordatorios | 75 % de recordatorios revisados antes de su fecha | Jennifer Riveros usa alarmas y Winnie Merino tiene dificultades para recordar actividades pendientes | Necesidad confirmada; criterio cuantitativo no medido |
+| H5. Panel para familiares | 60 % de familiares invitados activos al menos una vez por semana | Kiara Poma, Luis Cisneros y Matthew Okuhama destacaron el panel familiar, el historial y el acceso por invitación | Evidencia cualitativa favorable; criterio cuantitativo no medido |
+| H6. Reporte consolidado | 80 % de participantes generan el reporte y encuentran la información | Kiara Poma pidió facilitar el acceso al resumen de emergencia desde el celular | Evidencia parcial |
+| H7. Suscripción y pagos | Usuarios completan el flujo de suscripción y se observa conversión | No se evaluó durante las entrevistas | No validada |
+
+En conjunto, las hipótesis relacionadas con el seguimiento diario, las citas y el panel familiar cuentan con evidencia cualitativa favorable. Ninguna puede darse por validada según sus criterios cuantitativos, porque estos requieren medir el uso real durante un periodo determinado.
+
+**4. Sobre la solución desarrollada.** Al cierre del proyecto, Vitalita cuenta con un Landing Page desplegado en GitHub Pages, con soporte en inglés y español y llamadas a la acción hacia la Web Application para cada segmento; una Web Application desplegada en Render; y un RESTful API propio desarrollado con ASP.NET Core, organizado por bounded contexts siguiendo Domain-Driven Design, con autenticación mediante JWT, persistencia en TiDB Cloud y documentación con OpenAPI. [Confirmar al cierre del Sprint 4: la Web Application consume el RESTful API desplegado en todos sus módulos.]
+
+**5. Sobre el trabajo en equipo.** El uso de GitFlow, Conventional Commits y Pull Requests permitió mantener la trazabilidad entre las User Stories, los commits y las evidencias de cada Sprint. Como aprendizaje, la autoría técnica quedó concentrada en pocos integrantes y el tablero de gestión no siempre se actualizó al ritmo del desarrollo, lo que dificultó reflejar el avance real en algunos Sprints.
+
+### Recomendaciones
+
+Las recomendaciones para el Roadmap de los productos digitales de Vitalita se organizan por horizonte:
+
+| Horizonte | Recomendación | Origen |
+| --- | --- | --- |
+| Corto plazo | Realizar un piloto de cuatro semanas con cuidadoras y familiares reales para medir los criterios de éxito de H1 a H7 con datos de uso | Conclusión 3 |
+| Corto plazo | Validar con usuarios el flujo completo de suscripción y pago (H7), y el reporte consolidado (H6) | Conclusión 3 |
+| Corto plazo | Ampliar la validación a cuidadoras mayores de 50 años, que son parte importante del segmento | Conclusión 2 |
+| Corto plazo | Aplicar las mejoras de usabilidad pedidas en la validación: botones más visibles, mensajes de confirmación más claros, indicaciones en los formularios y diferencia visual entre medicamentos pendientes y administrados | Entrevistas 1 y 2 |
+| Mediano plazo | Priorizar la experiencia móvil, con accesos rápidos y acceso directo al resumen de emergencia, evaluando una Progressive Web App | Entrevistas 2, 4 y 6 |
+| Mediano plazo | Agregar una sección de novedades recientes, filtros y categorías en el historial, la fecha de la última actualización y notificaciones personalizables para los familiares | Entrevistas 4, 5 y 6 |
+| Mediano plazo | Incorporar plantillas de observaciones frecuentes y organizar las actividades por horario, para cuidadoras que atienden a varios adultos mayores | Entrevista 3 |
+| Largo plazo | Explorar a las agencias de cuidado como canal de adquisición, a través del plan Agencia | Business Assumption 6 |
+| Largo plazo | Revisar con asesoría legal el tratamiento de datos de salud conforme a la Ley N.° 29733, antes de una operación comercial | Marco normativo |
+
+Para el equipo, se recomienda distribuir la autoría técnica mediante programación en pares y revisiones cruzadas de Pull Requests, y actualizar el tablero de gestión durante el Sprint y no solo al cerrarlo.
+
+## Video About-the-Team
+
+El video **About the team** presenta a los cinco integrantes de Mobvite y resume sus responsabilidades, aportes técnicos y aprendizajes durante el desarrollo de Vitalita. Cada participación relaciona el trabajo individual con el resultado colaborativo: planificación y coordinación, investigación con usuarios, implementación del frontend, integración de servicios, documentación y organización de los artefactos del proyecto.
+
+| Sección | Responsable | Contenido principal | Inicio | Fin |
+| --- | --- | --- | --- | --- |
+| Presentación y coordinación del trabajo | Paul Alexandro Espinoza Lopez | Organización del equipo, distribución de tareas, comunicación y seguimiento de los entregables | `00:00:00` | `00:03:13` |
+| Investigación, experiencia de usuario y Landing Page | Alicia Avril Navarro Chang | Entrevistas, análisis de usuarios, decisiones de diseño y aportes al Landing Page | `00:03:14` | `00:04:51` |
+| Implementación e integración de la Web Application | Jack Eddie Roque Tello | Desarrollo del frontend con Vue, integración de bounded contexts y servicios externos | `00:04:52` | `00:05:58` |
+| Apoyo en artefactos y consolidación del informe | Jorge Joseph Videla Ventura | Participación en la organización de artefactos y documentación del proyecto | `00:05:59` | `00:06:05` |
+| Arquitectura, documentación y cierre | Gabriel Stefano Yanac Flores | Planificación, diseño, documentación técnica y relación entre autenticación, perfiles y monitoreo | `00:06:06` | `00:07:14` |
+
+![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
+
+_Figura 84. Captura del Video About-the-Team de Mobvite._
+
+| Campo | Detalle |
+| --- | --- |
+| Título | About the team |
+| Plataforma | YouTube |
+| URL | [https://www.youtube.com/watch?v=bSnPePx1Fz0](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
+| Duración | `00:07:14` |
+| Público objetivo | Docentes, evaluadores, usuarios y visitantes interesados en conocer al equipo responsable de Vitalita |
+
+# Bibliografía
+
+## Contexto del problema y marco normativo
+
+- World Health Organization. (2025). [Ageing and health](https://www.who.int/news-room/fact-sheets/detail/ageing-and-health).
+- Instituto Nacional de Estadística e Informática. (2026). [INEI: población del Perú totalizó 34 millones 157 mil 732 habitantes al 2025](https://www.gob.pe/institucion/inei/noticias/1399446-inei-poblacion-del-peru-totalizo-34-millones-157-mil-732-habitantes-al-2025).
+- Instituto Nacional de Estadística e Informática. (2025). [Situación de la Población Adulta Mayor: III Trimestre 2025](https://www.inei.gob.pe/media/MenuRecursivo/boletines/situacion-de-la-poblacion-adulta-mayor-iii-trimestre-2025.pdf).
+- Congreso de la República del Perú. (2011). [Ley N.° 29733 — Ley de Protección de Datos Personales](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733).
+
+## Experiencia de usuario y validación
+
+- Gothelf, J., & Seiden, J. (2021). [Lean UX, 3rd Edition](https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/). O'Reilly Media.
+- Nielsen, J. (2024). [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/). Nielsen Norman Group.
+- Association for Computing Machinery. (2018). [ACM Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics).
+
+## Arquitectura de software
+
+- Evans, E. (2003). _Domain-Driven Design: Tackling complexity in the heart of software_. Addison-Wesley.
+- Vernon, V. (2013). _Implementing Domain-Driven Design_. Addison-Wesley.
+- Brown, S. (2026). [C4 model: Diagrams](https://c4model.com/diagrams).
+- Mermaid. (2026). [Flowcharts](https://mermaid.js.org/syntax/flowchart.html).
+- Mermaid. (2026). [Class diagrams](https://mermaid.js.org/syntax/classDiagram.html).
+
+## Desarrollo del Landing Page y la Web Application
+
+- Vue.js. (2026). [Introduction](https://vuejs.org/guide/introduction.html).
+- Vite. (2026). [Building for production](https://vite.dev/guide/build).
+- Vue Router. (2026). [Getting started](https://router.vuejs.org/guide/).
+- Pinia. (2026). [Introduction](https://pinia.vuejs.org/introduction.html).
+- Vue I18n. (2026). [What is Vue I18n?](https://vue-i18n.intlify.dev/guide/introduction.html).
+- PrimeVue. (2026). [PrimeVue documentation](https://primevue.org/).
+- PrimeFlex. (2026). [PrimeFlex documentation](https://primeflex.org/).
+- Axios. (2026). [First steps](https://axios-http.com/docs/intro).
+- three.js. (2026). [three.js documentation](https://threejs.org/docs/).
+- typicode. (2026). [JSON Server](https://github.com/typicode/json-server).
+- Cloudinary. (2026). [Upload API reference](https://cloudinary.com/documentation/image_upload_api_reference).
+- Culqi. (2026). [Culqi API 2.0](https://apidocs.culqi.com/).
+
+## Desarrollo del RESTful API
+
+- Microsoft. (2026). [ASP.NET Core documentation](https://learn.microsoft.com/aspnet/core/).
+- Microsoft. (2026). [Entity Framework Core](https://learn.microsoft.com/ef/core/).
+- Oracle. (2026). [MySQL Connector/NET Developer Guide](https://dev.mysql.com/doc/connector-net/en/).
+- PingCAP. (2026). [TiDB Cloud documentation](https://docs.pingcap.com/tidbcloud/).
+- Jones, M., Bradley, J., & Sakimura, N. (2015). [_JSON Web Token (JWT)_ (RFC 7519)](https://www.rfc-editor.org/rfc/rfc7519). Internet Engineering Task Force.
+- Nottingham, M., & Wilde, E. (2016). [_Problem Details for HTTP APIs_ (RFC 7807)](https://www.rfc-editor.org/rfc/rfc7807). Internet Engineering Task Force.
+- OpenAPI Initiative. (2026). [OpenAPI Specification](https://spec.openapis.org/oas/latest.html).
+- Scalar. (2026). [Scalar API Reference](https://github.com/scalar/scalar).
+
+## Gestión del proyecto, código fuente y despliegue
+
+- Schwaber, K., & Sutherland, J. (2020). [The Scrum Guide](https://scrumguides.org/scrum-guide.html).
+- Driessen, V. (2010). [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/).
+- Conventional Commits. (2026). [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/).
+- GitHub. (2026). [Getting started with GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages).
+- Render. (2026). [Static Sites](https://render.com/docs/static-sites).
+- Render. (2026). [Web Services](https://render.com/docs/web-services).
+- Render. (2026). [Docker on Render](https://render.com/docs/docker).
 
 # Anexos
 
 **Anexo A. Diagramas**
 
-| Diagrama                      | Enlace al diagrama                                                                                                                                                                |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%25E2%2580%2594-Vitalita-BC-Corregidos?node-id=0-1&t=V7E9hCmnzgNpmGT9-0) |
-| **DesignLevel EventStorming** | [DesignLevel EventStorming]()                                                                                                                                                     |
-| **Class Diagram**             | [Class Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-class-diagram.png)                                                            |
-| **Database Diagram**          | [Database Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-database-diagram.png)                                                      |
+| Diagrama | Enlace al diagrama |
+| --- | --- |
+| **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%E2%80%94-Vitalita-BC-Corregidos?node-id=0-1) |
+| **Class Diagram** | [Class Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-class-diagram.png) |
+| **Database Diagram** | [Database Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-database-diagram.png) |
 
 **Anexo B. Enlaces relevantes**
 
-| Título                                     | Enlace                                                                                                   |
-| ------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
-| Organización de GitHub                     | [https://github.com/orgs/Mobvite/repositories](https://github.com/orgs/Mobvite/repositories)             |
-| Repositorio de documentación               | [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)                 |
-| Repositorio de la Landing Page             | [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)                       |
-| Landing Page Desplegada                    | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/)                       |
-| Repositorio del Frontend                   | [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend) |
-| Frontend Desplegado                        | [https://vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) |
-| Repositorio del Backend                    | [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)                                                                                                     |
-| Backend Desplegado (Swagger Documentation) | [https://vitalita-api.onrender.com/swagger/index.html](https://vitalita-api.onrender.com/swagger/index.html) |
+| Título | Enlace |
+| --- | --- |
+| Organización de GitHub | [https://github.com/orgs/Mobvite/repositories](https://github.com/orgs/Mobvite/repositories) |
+| Repositorio de documentación | [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report) |
+| Repositorio de la Landing Page | [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page) |
+| Landing Page Desplegada | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/) |
+| Repositorio del Frontend | [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend) |
+| Frontend Desplegado | [https://vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) |
+| Repositorio del Backend | [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend) |
+| Backend Desplegado (Scalar Documentation) | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| Documento OpenAPI | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
+
+_Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
+
+**Anexo C. Videos de Exposiciones**
+
+| Video | Contenido | Duración | Microsoft Stream | YouTube |
+| --- | --- | --- | --- | --- |
+| **Video About-the-Product** | Problema, propuesta de valor, recorrido de la cuidadora y del familiar, testimonios de usuarios y planes de Vitalita | `00:05:00` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/d3d6P8uDLns) |
+| **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Publicado | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
