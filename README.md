@@ -3372,6 +3372,288 @@ acciones interactivas y el equilibrio visual del contenido.
 La evaluación se complementará con la revisión de los flujos
 funcionales de la Web Application.
 
+#### Evaluación heurística de la Web Application
+
+Se realizó la evaluación heurística de la versión desplegada de
+Vitalita utilizando cuentas de prueba correspondientes a los
+roles de cuidador y familiar de adulto mayor.
+
+Durante la evaluación se revisaron los módulos de autenticación,
+gestión de adultos mayores, resumen de salud, reportes diarios,
+historial, acceso familiar, resumen de emergencia, suscripciones
+y actualización de perfiles.
+
+Asimismo, se realizaron pruebas de validación de campos
+obligatorios, registro de información, cancelación de formularios,
+filtrado de registros, cambio de idioma y navegación mediante
+teclado.
+
+##### Resultados de la evaluación
+
+| ID  | Heurística                                            | Resultado                                                                                                                                                                              |
+| --- | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| H01 | Visibilidad del estado del sistema                    | Se presentan notificaciones de éxito y estados de suscripción. Sin embargo, se identificó una oportunidad de mejora en la comunicación de la antigüedad de los registros clínicos.     |
+| H02 | Correspondencia entre el sistema y el mundo real      | La terminología utilizada resulta comprensible en general, aunque algunos datos clínicos faltantes se representan mediante símbolos ambiguos.                                          |
+| H03 | Control y libertad del usuario                        | Se verificó la cancelación de formularios y el retorno entre pantallas. No se identificó una opción visible de recuperación de contraseña.                                             |
+| H04 | Consistencia y estándares                             | La aplicación mantiene una identidad visual uniforme. Se identificó una inconsistencia en la presentación del perfil del cuidador desde la cuenta familiar.                            |
+| H05 | Prevención de errores                                 | Los formularios identifican campos obligatorios y presentan validaciones. La confirmación de operaciones destructivas y los límites de valores clínicos requieren pruebas adicionales. |
+| H06 | Reconocimiento antes que recuerdo                     | La navegación lateral utiliza iconos acompañados de texto. Algunas acciones secundarias se representan únicamente mediante iconos.                                                     |
+| H07 | Flexibilidad y eficiencia de uso                      | Se verificó el funcionamiento de los filtros del historial, el selector de idioma y la navegación mediante teclado.                                                                    |
+| H08 | Diseño estético y minimalista                         | La información se organiza mediante tarjetas, formularios y tablas con una jerarquía visual clara.                                                                                     |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | El inicio de sesión presenta mensajes específicos de validación. En la actualización del perfil se identificó un mensaje de error genérico.                                            |
+| H10 | Ayuda y documentación                                 | Se presentan instrucciones en formularios, explicaciones sobre permisos de acceso y textos informativos en el resumen de emergencia.                                                   |
+
+#### HE-05. Información antigua presentada como estado actual
+
+- **Heurística:** H01. Visibilidad del estado del sistema.
+- **Severidad:** 3 - Mayor.
+- **Ubicación:** Dashboard del cuidador y del familiar.
+- **Problema:** El dashboard presenta el estado del adulto
+  mayor como información correspondiente al día actual.
+  Sin embargo, los registros mostrados corresponden al
+  26 de noviembre de 2026, mientras que la fecha indicada
+  en el dashboard del cuidador es el 2 de diciembre de 2026.
+  Aunque se muestra la fecha de actualización del reporte,
+  no existe una advertencia destacada sobre la antigüedad
+  de la información. Esto podría ocasionar que el usuario
+  interprete registros anteriores como indicadores actuales
+  del estado del adulto mayor.
+- **Recomendación:** Incorporar indicadores de antigüedad
+  de los registros, mostrar la fecha y hora completa de
+  cada medición y presentar una advertencia cuando los
+  datos no correspondan al día actual. Diferenciar el
+  último estado registrado del estado actual del paciente.
+
+![HE-05A](assets/images/heuristic-evaluation/web-aplication/caregiver/caregiver_dashboard.png)
+
+_Evidencia HE-05A. Resumen de salud del cuidador con registros anteriores._
+
+![HE-05B](assets/images/heuristic-evaluation/web-aplication/family/family_dashboard.png)
+
+_Evidencia HE-05B. Dashboard familiar con fecha de actualización anterior._
+
+#### HE-06. Representación ambigua de datos clínicos faltantes
+
+- **Heurística:** H02. Correspondencia entre el sistema y el mundo real.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Dashboard y resumen de emergencia.
+- **Problema:** Los valores de signos vitales que no cuentan
+  con información registrada se representan mediante guiones.
+  Esta representación no permite identificar claramente si
+  el dato no ha sido registrado, no está disponible o existe
+  algún problema durante su recuperación.
+- **Recomendación:** Sustituir los guiones por mensajes
+  descriptivos como "Sin medición registrada" o
+  "Información no disponible". En el perfil del cuidador,
+  proporcionar un acceso directo al registro correspondiente
+  cuando sea aplicable.
+
+![HE-06](assets/images/heuristic-evaluation/web-aplication/family/family_dashboard.png)
+
+_Evidencia HE-06. Saturación de oxígeno sin información registrada._
+
+#### HE-07. Ausencia de etiquetas visibles en acciones secundarias
+
+- **Heurística:** H06. Reconocimiento antes que recuerdo.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Dashboard del cuidador, sección Today's medication.
+- **Problema:** Las acciones ubicadas en la tarjeta de
+  medicamentos se representan mediante iconos de lista
+  y adición sin etiquetas textuales visibles. Los usuarios
+  con menor experiencia tecnológica podrían tener
+  dificultades para identificar la finalidad de cada acción.
+- **Recomendación:** Incorporar etiquetas visibles como
+  "Ver medicamentos" y "Registrar medicamento", o
+  complementar los iconos con textos de ayuda accesibles
+  mediante el foco del teclado y el puntero.
+
+![HE-07](assets/images/heuristic-evaluation/web-aplication/caregiver/caregiver_dashboard.png)
+
+_Evidencia HE-07. Acciones secundarias del módulo de medicamentos._
+
+#### HE-08. Confusión entre el perfil del cuidador y los datos del familiar
+
+- **Heurística:** H04. Consistencia y estándares.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Sección Caregiver profile de la cuenta familiar.
+- **Problema:** Al acceder desde el rol de familiar, la opción
+  Caregiver profile presenta una tarjeta con información
+  del profesional responsable del cuidado. En la misma
+  pantalla aparece un formulario denominado My data que
+  permite actualizar información personal. La combinación
+  de ambos elementos bajo el encabezado Professional profile
+  dificulta reconocer a qué usuario pertenecen los datos
+  editables.
+- **Recomendación:** Separar la consulta de información del
+  cuidador de la edición de los datos personales del familiar.
+  Incorporar una sección My profile para el familiar y
+  mantener Caregiver profile como una vista claramente
+  identificada de consulta.
+
+![HE-08](assets/images/heuristic-evaluation/web-aplication/family/success_data_updated.png)
+
+_Evidencia HE-08. Información del cuidador y formulario de datos personales en una misma pantalla._
+
+#### HE-09. Mensaje de validación poco específico
+
+- **Heurística:** H09. Reconocimiento, diagnóstico y recuperación de errores.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Formulario de actualización de datos personales.
+- **Problema:** Al intentar actualizar el perfil sin completar
+  uno de los campos obligatorios, la aplicación presenta
+  el mensaje general "Complete the required fields".
+  Sin embargo, no resalta visualmente el campo que necesita
+  ser corregido ni incorpora un mensaje específico junto
+  a este, a diferencia de las validaciones del inicio
+  de sesión.
+- **Recomendación:** Identificar individualmente los campos
+  inválidos mediante bordes, mensajes descriptivos y un
+  desplazamiento del foco hacia el primer campo que
+  requiere corrección.
+
+![HE-09A](assets/images/heuristic-evaluation/web-aplication/family/caregiver_profile.png)
+
+_Evidencia HE-09A. Mensaje general de validación en el perfil._
+
+![HE-09B](assets/images/heuristic-evaluation/web-aplication/login_error.png)
+
+_Evidencia HE-09B. Validación específica de campos en el inicio de sesión, utilizada como referencia de mejora._
+
+#### HE-10. Ausencia de una opción visible de recuperación de contraseña
+
+- **Heurística:** H03. Control y libertad del usuario.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Pantalla de inicio de sesión.
+- **Problema:** En la pantalla de autenticación se presentan
+  los campos de correo electrónico y contraseña, además
+  de una opción para crear una cuenta de cuidador.
+  No obstante, no se identifica un enlace visible para
+  recuperar la contraseña en caso de olvido.
+- **Recomendación:** Incorporar una opción de recuperación
+  de contraseña que permita iniciar un procedimiento
+  seguro de restablecimiento mediante el correo electrónico
+  registrado por el usuario.
+
+![HE-10](assets/images/heuristic-evaluation/web-aplication/main_screen_login.png)
+
+_Evidencia HE-10. Pantalla de autenticación sin opción visible de recuperación de contraseña._
+
+#### Evidencias de cumplimiento de heurísticas
+
+Además de los problemas identificados, se encontraron
+elementos que contribuyen positivamente a la usabilidad
+de la Web Application.
+
+**Validación de campos obligatorios**
+
+La aplicación identifica los campos obligatorios y presenta
+mensajes de validación al introducir información incorrecta
+o incompleta.
+
+![Validación de campos](assets/images/heuristic-evaluation/web-aplication/register_validation.png)
+
+_Evidencia de validación de campos en el inicio de sesión._
+
+**Control y libertad del usuario**
+
+Los formularios cuentan con acciones de guardado y cancelación,
+permitiendo que el usuario abandone una operación antes
+de completarla.
+
+![Formulario de adulto mayor](assets/images/heuristic-evaluation/web-aplication/caregiver/older_adults_form.png)
+
+_Evidencia de identificación de campos obligatorios y opción de cancelación._
+
+**Visibilidad del estado del sistema**
+
+La aplicación presenta notificaciones de confirmación
+cuando los datos personales se actualizan correctamente.
+Asimismo, el módulo de suscripciones permite identificar
+el plan activo, su vigencia y los estados de las
+operaciones de pago registradas.
+
+![Confirmación de actualización](assets/images/heuristic-evaluation/web-aplication/family/success_data_updated.png)
+
+_Evidencia de notificación de éxito al actualizar información._
+
+![Estado de suscripción](assets/images/heuristic-evaluation/web-aplication/caregiver/subscriptions.png)
+
+_Evidencia de visualización de estados de suscripción y pagos._
+
+**Flexibilidad y eficiencia de uso**
+
+El historial del adulto mayor dispone de filtros por
+palabras clave, rangos de fechas y tipos de registros.
+También permite restablecer los filtros seleccionados.
+
+![Filtros del historial](assets/images/heuristic-evaluation/web-aplication/family/family_history.png)
+
+_Evidencia de las opciones de filtrado del historial._
+
+**Ayuda y documentación**
+
+El formulario de invitación familiar explica que los
+familiares tendrán acceso de solo lectura al seguimiento
+del adulto mayor. Esta información permite comprender
+el alcance de la autorización antes de realizar la acción.
+
+![Invitación familiar](assets/images/heuristic-evaluation/web-aplication/caregiver/family_invitation.png)
+
+_Evidencia de información contextual durante la creación de invitaciones._
+
+#### Conclusiones de la evaluación de la Web Application
+
+La evaluación heurística de la Web Application permitió
+identificar seis oportunidades de mejora, correspondientes
+a cinco problemas de severidad menor y un problema de
+severidad mayor.
+
+Los principales hallazgos se relacionan con la comunicación
+de la antigüedad de la información clínica, la representación
+de datos faltantes, la identificación de acciones y la
+claridad de los formularios.
+
+Las pruebas realizadas también evidenciaron aspectos
+favorables en la validación de campos, la navegación,
+la cancelación de operaciones, la confirmación de
+actualizaciones y el filtrado de información.
+
+Se recomienda priorizar la mejora de los indicadores
+de actualización de registros clínicos, debido a la
+importancia de distinguir información histórica de
+información correspondiente al día actual.
+
+#### Resumen general de la evaluación heurística
+
+| Severidad     | Landing Page | Web Application |  Total |
+| ------------- | -----------: | --------------: | -----: |
+| 1 - Cosmético |            2 |               0 |      2 |
+| 2 - Menor     |            2 |               5 |      7 |
+| 3 - Mayor     |            0 |               1 |      1 |
+| 4 - Crítico   |            0 |               0 |      0 |
+| **Total**     |        **4** |           **6** | **10** |
+
+La evaluación conjunta del Landing Page y la Web Application
+permitió identificar diez oportunidades de mejora orientadas
+a incrementar la claridad, consistencia y facilidad de
+uso de Vitalita.
+
+En los escenarios evaluados no se identificaron problemas
+de severidad crítica. Sin embargo, esto no implica la
+ausencia de problemas en funcionalidades o escenarios
+que no formaron parte de la evaluación.
+
+La evaluación se realizó mediante inspección de las
+interfaces y pruebas de interacción con cuentas de prueba.
+Las severidades corresponden al criterio del evaluador.
+No se realizaron pagos reales ni una auditoría exhaustiva
+de seguridad, accesibilidad o validación clínica.
+
+Los hallazgos constituyen una referencia para la mejora
+continua del producto, considerando especialmente las
+necesidades de cuidadores y familiares con diferentes
+niveles de familiaridad con la tecnología.
+
 ## 5.4. Video About-the-Product
 
 El video de presentación del producto queda **pendiente de grabación y publicación**. No se incorpora una URL ficticia.
