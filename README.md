@@ -2769,7 +2769,7 @@ El backlog se reconstruyó a partir de los módulos, commits, scripts y pruebas 
 | ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | 1 SP / 3 h | Jorge Videla | In progress |
 | **Total** | | **34 SP / 62 h** | | |
 
-No existe evidencia de un tablero real del Sprint 3 en este repositorio; por ello se conserva esta reconstrucción documental y no se incorpora una captura de tablero.
+![Sprint 3 trello board](assets/images/sprint-03/trello-board-sprint-3.png)
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
