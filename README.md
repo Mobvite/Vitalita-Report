@@ -3056,6 +3056,276 @@ _Los estados reflejan el tablero al 28/11/2026 y se actualizan al cierre del Spr
 
 <!-- Pendiente: captura del tablero de Trello del Sprint 4 (assets/images/sprint-04/trello-board-sprint-4.png) -->
 
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+La tabla contiene los commits del Sprint 4 (desde el 26/11/2026) de los repositorios `Mobvite/vitalita-frontend` y `Mobvite/vitalita-backend`, obtenidos con `git log` sobre los repositorios publicados en GitHub. La rama indicada es la rama de trabajo integrada en `develop` mediante pull request; las filas con rama `main` corresponden a los merges de `develop` hacia `main` que publican cada versión.
+
+| Repositorio | Rama | Commit | Mensaje | Fecha |
+| --- | --- | --- | --- | --- |
+| vitalita-frontend | `feature/backend-api-integration` | [831247d](https://github.com/Mobvite/vitalita-frontend/commit/831247d) | `chore(config): point development environment to the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [4aeffcb](https://github.com/Mobvite/vitalita-frontend/commit/4aeffcb) | `feat(shared): send bearer token and locale on api requests` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [e055bb6](https://github.com/Mobvite/vitalita-frontend/commit/e055bb6) | `feat(iam): refresh expired tokens and handle problem details errors` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [8502cf8](https://github.com/Mobvite/vitalita-frontend/commit/8502cf8) | `feat(iam): sign in against the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/backend-api-integration` | [a71e0a7](https://github.com/Mobvite/vitalita-frontend/commit/a71e0a7) | `test(iam): cover api interceptor and sign-in assembler` | 26/11/2026 |
+| vitalita-frontend | `feature/iam-sign-up-api` | [05f8009](https://github.com/Mobvite/vitalita-frontend/commit/05f8009) | `feat(iam): sign up caregivers against the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/iam-sign-up-api` | [feeea3c](https://github.com/Mobvite/vitalita-frontend/commit/feeea3c) | `feat(iam): sign up family members by invitation code` | 26/11/2026 |
+| vitalita-frontend | `feature/iam-sign-up-api` | [bc19137](https://github.com/Mobvite/vitalita-frontend/commit/bc19137) | `test(iam): cover caregiver and family sign-up flows` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [c19ed01](https://github.com/Mobvite/vitalita-frontend/commit/c19ed01) | `fix(profiles): skip loading profiles without a session` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [b18d0a7](https://github.com/Mobvite/vitalita-frontend/commit/b18d0a7) | `feat(profiles): load and update profiles from the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [4de3fdd](https://github.com/Mobvite/vitalita-frontend/commit/4de3fdd) | `feat(profiles): manage older adults through the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [16d73a0](https://github.com/Mobvite/vitalita-frontend/commit/16d73a0) | `feat(profiles): manage family access through the vitalita api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [678318f](https://github.com/Mobvite/vitalita-frontend/commit/678318f) | `feat(monitoring): connect daily reports, vital signs and medications to the api` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [0859332](https://github.com/Mobvite/vitalita-frontend/commit/0859332) | `test(monitoring): cover profiles and monitoring assemblers` | 26/11/2026 |
+| vitalita-frontend | `feature/profiles-monitoring-api` | [c0ec16d](https://github.com/Mobvite/vitalita-frontend/commit/c0ec16d) | `fix(profiles): share concurrent profile loads` | 27/11/2026 |
+| vitalita-frontend | `feature/subscriptions-api` | [946c3e5](https://github.com/Mobvite/vitalita-frontend/commit/946c3e5) | `feat(shared): keep the problem details body on api errors` | 28/11/2026 |
+| vitalita-frontend | `feature/subscriptions-api` | [be4dfc7](https://github.com/Mobvite/vitalita-frontend/commit/be4dfc7) | `feat(subscriptions): subscribe and pay through the vitalita api` | 28/11/2026 |
+| vitalita-frontend | `feature/subscriptions-api` | [43fbfe4](https://github.com/Mobvite/vitalita-frontend/commit/43fbfe4) | `test(subscriptions): cover assemblers and approved, rejected and retried payments` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [918bd2d](https://github.com/Mobvite/vitalita-frontend/commit/918bd2d) | `chore(config): point the production build to the vitalita api` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [bf4b540](https://github.com/Mobvite/vitalita-frontend/commit/bf4b540) | `feat(config): hide the features the api does not support behind flags` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [00e2749](https://github.com/Mobvite/vitalita-frontend/commit/00e2749) | `test(config): cover the feature flags` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [ac98b52](https://github.com/Mobvite/vitalita-frontend/commit/ac98b52) | `docs(readme): describe the production api and the feature flags` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [fd9808a](https://github.com/Mobvite/vitalita-frontend/commit/fd9808a) | `feat(config): leave recent exams out of the emergency summary without the api` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [a803510](https://github.com/Mobvite/vitalita-frontend/commit/a803510) | `fix(profiles): show family members only their own access` | 28/11/2026 |
+| vitalita-frontend | `chore/production-api-url` | [a0304bb](https://github.com/Mobvite/vitalita-frontend/commit/a0304bb) | `fix(asset-management): do not request the caregiver plan as a family member` | 28/11/2026 |
+| vitalita-frontend | `main` | [2ff91e6](https://github.com/Mobvite/vitalita-frontend/commit/2ff91e6) | Merge pull request #42 (`develop` → `main`) | 28/11/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [34b2882](https://github.com/Mobvite/vitalita-frontend/commit/34b2882) | `feat(config): turn on the monitoring, planning and asset management flags` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [22e346c](https://github.com/Mobvite/vitalita-frontend/commit/22e346c) | `fix(shared): translate 409 and per-resource errors for monitoring and planning` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [7648b6e](https://github.com/Mobvite/vitalita-frontend/commit/7648b6e) | `fix(asset-management): translate evidence errors and reuse the uploaded asset on retry` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [b0a00d9](https://github.com/Mobvite/vitalita-frontend/commit/b0a00d9) | `fix(shared): prevent double submits and show validation errors per field` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [68931fc](https://github.com/Mobvite/vitalita-frontend/commit/68931fc) | `feat(monitoring): add smart forms for medications, appointments, exams, reminders and notes` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [0cac48f](https://github.com/Mobvite/vitalita-frontend/commit/0cac48f) | `feat(subscriptions): compare plans in my subscription and link plan limits to them` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [3166fc1](https://github.com/Mobvite/vitalita-frontend/commit/3166fc1) | `feat(profiles): suggest health data and show contact and detail of each older adult` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [04b8181](https://github.com/Mobvite/vitalita-frontend/commit/04b8181) | `style(shared): improve responsive layout and visual polish for mobile screens` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [4745cad](https://github.com/Mobvite/vitalita-frontend/commit/4745cad) | `feat(profiles): add profile photo and suggestions to my profile` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [d726d2a](https://github.com/Mobvite/vitalita-frontend/commit/d726d2a) | `style(profiles): make the avatar the photo picker` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [f7ff331](https://github.com/Mobvite/vitalita-frontend/commit/f7ff331) | `feat(shared): use the official vitalita logo` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [6b57c6f](https://github.com/Mobvite/vitalita-frontend/commit/6b57c6f) | `style(shared): redesign the language switcher` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [8f95ce2](https://github.com/Mobvite/vitalita-frontend/commit/8f95ce2) | `fix(iam): clarify how family members sign up` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [344e333](https://github.com/Mobvite/vitalita-frontend/commit/344e333) | `style(shared): polish mobile header and navigation drawer` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [65d2afd](https://github.com/Mobvite/vitalita-frontend/commit/65d2afd) | `feat(monitoring): group blood pressure and show live ranges in vital signs` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [f1971c3](https://github.com/Mobvite/vitalita-frontend/commit/f1971c3) | `style(shared): add the vitalita theme preset and brand colors` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [bd951fe](https://github.com/Mobvite/vitalita-frontend/commit/bd951fe) | `fix(shared): remove duplicated page titles and unify section names` | 02/12/2026 |
+| vitalita-frontend | `feature/enable-remaining-contexts` | [52f834a](https://github.com/Mobvite/vitalita-frontend/commit/52f834a) | `feat(profiles): add an optional photo to older adults` | 02/12/2026 |
+| vitalita-frontend | `main` | [258fb38](https://github.com/Mobvite/vitalita-frontend/commit/258fb38) | Merge pull request #44 (`develop` → `main`) | 02/12/2026 |
+| vitalita-frontend | `feature/family-member-profile` | [f286d96](https://github.com/Mobvite/vitalita-frontend/commit/f286d96) | `feat(profiles): let family members edit their profile and photo` | 02/12/2026 |
+| vitalita-frontend | `main` | [04d4c7d](https://github.com/Mobvite/vitalita-frontend/commit/04d4c7d) | Merge pull request #46 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `feature/subscriptions` | [6d62a15](https://github.com/Mobvite/vitalita-backend/commit/6d62a15) | `feat(subscriptions): add domain model` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [9ab0fbe](https://github.com/Mobvite/vitalita-backend/commit/9ab0fbe) | `feat(subscriptions): add application services and payment gateway port` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [404bf5c](https://github.com/Mobvite/vitalita-backend/commit/404bf5c) | `feat(subscriptions): add persistence and seed the plan catalog` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [33a9edc](https://github.com/Mobvite/vitalita-backend/commit/33a9edc) | `feat(subscriptions): add culqi payment gateway and simulated fallback` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [dae5528](https://github.com/Mobvite/vitalita-backend/commit/dae5528) | `feat(subscriptions): add plans, subscriptions and payments endpoints` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [73a9202](https://github.com/Mobvite/vitalita-backend/commit/73a9202) | `test(subscriptions): add domain, command service and gateway unit tests` | 27/11/2026 |
+| vitalita-backend | `feature/subscriptions` | [823cfa5](https://github.com/Mobvite/vitalita-backend/commit/823cfa5) | `docs(subscriptions): document endpoints and culqi secret key` | 27/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [53e273e](https://github.com/Mobvite/vitalita-backend/commit/53e273e) | `refactor(shared): replace swagger ui with scalar api reference` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [822cd1c](https://github.com/Mobvite/vitalita-backend/commit/822cd1c) | `test(shared): cover openapi document, security and scalar` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [7e2874b](https://github.com/Mobvite/vitalita-backend/commit/7e2874b) | `docs(shared): point api documentation links to scalar` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [7cc3d22](https://github.com/Mobvite/vitalita-backend/commit/7cc3d22) | `fix(shared): stop documenting request bodies with the cancellation token comment` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [9c4a23a](https://github.com/Mobvite/vitalita-backend/commit/9c4a23a) | `chore(shared): remove unused docker ignore entries and duplicated logging settings` | 28/11/2026 |
+| vitalita-backend | `feature/scalar-api-docs` | [7b31608](https://github.com/Mobvite/vitalita-backend/commit/7b31608) | `docs(shared): clean up the http request file and add subscriptions` | 28/11/2026 |
+| vitalita-backend | `fix/subscriptions-plan-not-found` | [5c2350a](https://github.com/Mobvite/vitalita-backend/commit/5c2350a) | `fix(subscriptions): return 404 when the plan of a new subscription does not exist` | 28/11/2026 |
+| vitalita-backend | `main` | [2c4d20d](https://github.com/Mobvite/vitalita-backend/commit/2c4d20d) | Merge pull request #16 (`develop` → `main`) | 28/11/2026 |
+| vitalita-backend | `feature/remaining-bounded-contexts` | [9ad0b35](https://github.com/Mobvite/vitalita-backend/commit/9ad0b35) | `feat(monitoring): add medication administrations, medical appointments, medical exams and care activities` | 02/12/2026 |
+| vitalita-backend | `feature/remaining-bounded-contexts` | [ba9bfb5](https://github.com/Mobvite/vitalita-backend/commit/ba9bfb5) | `feat(planning): add reminders and notifications` | 02/12/2026 |
+| vitalita-backend | `feature/remaining-bounded-contexts` | [5a521ea](https://github.com/Mobvite/vitalita-backend/commit/5a521ea) | `feat(asset-management): add clinical assets, exam evidences and emergency reports` | 02/12/2026 |
+| vitalita-backend | `main` | [dcc005d](https://github.com/Mobvite/vitalita-backend/commit/dcc005d) | Merge pull request #19 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `fix/scalar-tag-names` | [bc9e7bc](https://github.com/Mobvite/vitalita-backend/commit/bc9e7bc) | `docs(shared): use title case for the new openapi tags` | 02/12/2026 |
+| vitalita-backend | `main` | [3f3e1a0](https://github.com/Mobvite/vitalita-backend/commit/3f3e1a0) | Merge pull request #21 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `feature/older-adult-photo` | [6ecdadb](https://github.com/Mobvite/vitalita-backend/commit/6ecdadb) | `feat(profiles): add an optional photo to older adults` | 02/12/2026 |
+| vitalita-backend | `main` | [f7ac7a9](https://github.com/Mobvite/vitalita-backend/commit/f7ac7a9) | Merge pull request #23 (`develop` → `main`) | 02/12/2026 |
+| vitalita-backend | `feature/family-member-photo` | [cf4da34](https://github.com/Mobvite/vitalita-backend/commit/cf4da34) | `feat(profiles): add an optional photo to family member profiles` | 02/12/2026 |
+| vitalita-backend | `main` | [39e50d3](https://github.com/Mobvite/vitalita-backend/commit/39e50d3) | Merge pull request #25 (`develop` → `main`) | 02/12/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 4, la Web Application desplegada en Render consume Vitalita API en reemplazo de la API provisional. Las capturas se tomaron sobre la versión publicada con una cuenta de cuidadora y una de familiar de demostración, y se agrupan según el recorrido de cada usuario: cuidadora, familiar, suscripción y pago, y versión móvil.
+
+##### Recorrido de la cuidadora
+
+![Caregiver sign-in](assets/images/sprint-04/caregiver-sign-in.png)
+
+_Figura 60. Inicio de sesión con selección de perfil (cuidadora o familiar), autenticado contra Vitalita API con JWT._
+
+![Caregiver dashboard](assets/images/sprint-04/caregiver-dashboard.png)
+
+_Figura 61. Panel de la cuidadora con el estado del adulto mayor seleccionado, últimos signos vitales, medicación del día y recordatorios._
+
+![Older adults](assets/images/sprint-04/caregiver-older-adults.png)
+
+_Figura 62. Listado de adultos mayores con el límite del plan, contacto de emergencia y acciones de edición y archivo._
+
+![Older adult detail](assets/images/sprint-04/caregiver-older-adult-detail.png)
+
+_Figura 63. Detalle del adulto mayor con foto, datos de salud, contacto de emergencia y accesos a medicación, exámenes y familiares._
+
+![Register vital signs](assets/images/sprint-04/caregiver-health-summary-vital-signs.png)
+
+_Figura 64. Registro de signos vitales con presión sistólica y diastólica agrupadas y rangos normales de referencia._
+
+![Daily report](assets/images/sprint-04/caregiver-daily-report.png)
+
+_Figura 65. Registro del reporte diario con estado de ánimo, condición general y observaciones de cuidado._
+
+![Daily notes and care activities](assets/images/sprint-04/caregiver-care-activities.png)
+
+_Figura 66. Notas diarias por categoría (observación, medicación, alimentación, síntomas y terapia) con el resumen del día._
+
+![Manage medications](assets/images/sprint-04/caregiver-medications.png)
+
+_Figura 67. Gestión de medicamentos activos con sus horarios de administración._
+
+![Dose registration](assets/images/sprint-04/caregiver-dose-registration.png)
+
+_Figura 68. Medicación del día con la dosis de las 08:00 marcada como administrada y la acción para registrar la de las 20:00._
+
+![Medical appointments](assets/images/sprint-04/caregiver-medical-appointments.png)
+
+_Figura 69. Citas médicas programadas con especialidad, profesional, lugar, fecha y estado._
+
+![Medical exams](assets/images/sprint-04/caregiver-medical-exams.png)
+
+_Figura 70. Exámenes médicos con indicadores, búsqueda, resultado registrado y evidencia adjunta._
+
+![Exam evidences](assets/images/sprint-04/caregiver-exam-evidences.png)
+
+_Figura 71. Evidencias de un examen con el archivo cargado y la zona para adjuntar nuevos documentos._
+
+![Calendar and reminders](assets/images/sprint-04/caregiver-reminders.png)
+
+_Figura 72. Calendario mensual con próximos eventos y recordatorios de medicación y citas._
+
+![Emergency summary](assets/images/sprint-04/caregiver-emergency-summary.png)
+
+_Figura 73. Resumen de emergencia con alergias, condiciones crónicas, medicación actual, últimos signos vitales y exámenes recientes, exportable a PDF._
+
+![Invite family member](assets/images/sprint-04/caregiver-invite-family-member.png)
+
+_Figura 74. Invitación de un familiar con acceso de solo lectura, indicando su correo y parentesco._
+
+##### Recorrido del familiar
+
+![Family dashboard](assets/images/sprint-04/family-dashboard.png)
+
+_Figura 75. Panel del familiar con el estado del día, signos vitales, resumen de dosis y citas y últimos registros._
+
+![Family notifications](assets/images/sprint-04/family-notifications.png)
+
+_Figura 76. Notificaciones del familiar con el aviso de un nuevo resultado de examen._
+
+![Older adult history](assets/images/sprint-04/family-older-adult-history.png)
+
+_Figura 77. Historial consolidado del adulto mayor con filtros por palabra clave, fecha y tipo de registro._
+
+##### Suscripción y pago
+
+![Plan catalog](assets/images/sprint-04/caregiver-plan-catalog.png)
+
+_Figura 78. Catálogo de planes Freemium, Pro y Agencia con el plan vigente destacado._
+
+![Culqi checkout](assets/images/sprint-04/caregiver-culqi-checkout.png)
+
+_Figura 79. Checkout de Culqi en modo prueba para el plan Agencia, con pago por tarjeta o Yape._
+
+![My subscription](assets/images/sprint-04/caregiver-my-subscription.png)
+
+_Figura 80. Suscripción activa con vigencia, uso del plan e historial de pagos aprobados y rechazados._
+
+##### Versión móvil
+
+![Mobile sign-in](assets/images/sprint-04/mobile-sign-in.png)
+
+_Figura 81. Inicio de sesión en la versión móvil, con el selector de idioma en la cabecera._
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La documentación de Vitalita API se genera con OpenAPI nativo de ASP.NET Core y se publica con Scalar en [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar). La tabla se obtuvo del documento [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json), que registra **45 rutas y 83 operaciones** organizadas en 22 tags. Las rutas siguen el formato `api/v1/<kebab-case-plural>`, requieren `Authorization: Bearer <token>` salvo el registro, el inicio de sesión, la consulta del catálogo de planes y el health check, y devuelven los errores como `application/problem+json`.
+
+| Bounded context | Recurso (tag) | Endpoint | Método(s) | Descripción |
+| --- | --- | --- | --- | --- |
+| IAM | Authentication | `/api/v1/authentication/sign-up` | POST | Registrar una cuenta de cuidadora o de familiar. |
+| IAM | Authentication | `/api/v1/authentication/sign-in` | POST | Autenticar y devolver un JWT. |
+| IAM | Authentication | `/api/v1/authentication/me` | GET | Obtener el usuario asociado al token. |
+| IAM | Authentication | `/api/v1/authentication/refresh` | POST | Renovar el token de acceso. |
+| IAM | Users | `/api/v1/users` | GET, POST | Buscar usuarios por correo, listarlos o crear uno (Admin). |
+| IAM | Users | `/api/v1/users/{id}` | GET, PUT, DELETE | Consultar, actualizar o desactivar un usuario (Admin). |
+| Profiles | Caregiver Profiles | `/api/v1/caregiver-profiles` | GET, POST | Listar o crear perfiles de cuidadora. |
+| Profiles | Caregiver Profiles | `/api/v1/caregiver-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de cuidadora. |
+| Profiles | Family Access | `/api/v1/family-access` | GET, POST | Buscar una invitación, listar accesos o invitar a un familiar. |
+| Profiles | Family Access | `/api/v1/family-access/{id}` | GET, PUT | Consultar, aceptar, revocar o actualizar un acceso familiar. |
+| Profiles | Family Member Profiles | `/api/v1/family-member-profiles` | GET, POST | Listar o crear perfiles de familiar. |
+| Profiles | Family Member Profiles | `/api/v1/family-member-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de familiar. |
+| Profiles | Older Adults | `/api/v1/older-adults` | GET, POST | Listar o registrar adultos mayores. |
+| Profiles | Older Adults | `/api/v1/older-adults/{id}` | GET, PUT | Consultar o actualizar un adulto mayor. |
+| Monitoring | Care Activities | `/api/v1/care-activities` | GET, POST | Listar o registrar actividades de cuidado. |
+| Monitoring | Care Activities | `/api/v1/care-activities/{id}` | GET, PUT | Consultar o actualizar una actividad de cuidado. |
+| Monitoring | Daily Reports | `/api/v1/daily-reports` | GET, POST | Listar o registrar reportes diarios. |
+| Monitoring | Daily Reports | `/api/v1/daily-reports/{id}` | GET, PUT | Consultar o actualizar un reporte diario. |
+| Monitoring | Medical Appointments | `/api/v1/medical-appointments` | GET, POST | Listar o registrar citas médicas. |
+| Monitoring | Medical Appointments | `/api/v1/medical-appointments/{id}` | GET, PUT | Consultar, actualizar, completar o cancelar una cita. |
+| Monitoring | Medical Exams | `/api/v1/medical-exams` | GET, POST | Listar o registrar exámenes médicos. |
+| Monitoring | Medical Exams | `/api/v1/medical-exams/{id}` | GET, PUT | Consultar o actualizar un examen y registrar su resultado. |
+| Monitoring | Medication Administrations | `/api/v1/medication-administrations` | GET, POST | Listar o registrar dosis administradas. |
+| Monitoring | Medication Administrations | `/api/v1/medication-administrations/{id}` | GET, PUT | Consultar o actualizar una dosis administrada. |
+| Monitoring | Medications | `/api/v1/medications` | GET, POST | Listar o registrar medicamentos. |
+| Monitoring | Medications | `/api/v1/medications/{id}` | GET, PUT | Consultar, actualizar o desactivar un medicamento. |
+| Monitoring | Vital Signs | `/api/v1/vital-signs` | GET, POST | Listar o registrar signos vitales. |
+| Monitoring | Vital Signs | `/api/v1/vital-signs/{id}` | GET, PUT | Consultar o corregir un signo vital. |
+| Planning | Notifications | `/api/v1/notifications` | GET, POST | Listar o enviar notificaciones. |
+| Planning | Notifications | `/api/v1/notifications/{id}` | GET, PUT | Consultar una notificación o marcarla como leída. |
+| Planning | Reminders | `/api/v1/reminders` | GET, POST | Listar o crear recordatorios. |
+| Planning | Reminders | `/api/v1/reminders/{id}` | GET, PUT | Consultar, actualizar, revisar o cancelar un recordatorio. |
+| Asset Management | Clinical Assets | `/api/v1/clinical-assets` | GET, POST | Listar o registrar activos clínicos. |
+| Asset Management | Clinical Assets | `/api/v1/clinical-assets/{id}` | GET, PUT | Consultar o actualizar un activo clínico. |
+| Asset Management | Emergency Reports | `/api/v1/emergency-reports` | GET, POST | Listar o registrar reportes de emergencia. |
+| Asset Management | Emergency Reports | `/api/v1/emergency-reports/{id}` | GET, PUT | Consultar o actualizar un reporte de emergencia. |
+| Asset Management | Exam Evidences | `/api/v1/exam-evidences` | GET, POST | Listar evidencias o vincular un archivo a un examen. |
+| Asset Management | Exam Evidences | `/api/v1/exam-evidences/{id}` | GET, PUT | Consultar o actualizar una evidencia de examen. |
+| Subscriptions | Payments | `/api/v1/payments` | GET, POST | Listar mis pagos o pagar una suscripción con Culqi. |
+| Subscriptions | Payments | `/api/v1/payments/{id}` | GET | Consultar un pago. |
+| Subscriptions | Plans | `/api/v1/plans` | GET | Listar el catálogo de planes. |
+| Subscriptions | Plans | `/api/v1/plans/{id}` | GET | Consultar un plan. |
+| Subscriptions | Subscriptions | `/api/v1/subscriptions` | GET, POST | Listar mis suscripciones o suscribirse a un plan. |
+| Subscriptions | Subscriptions | `/api/v1/subscriptions/{id}` | GET, PUT | Consultar o cancelar una suscripción. |
+| Shared | Health | `/health` | GET | Verificar la disponibilidad del servicio. |
+
+En el Sprint 4 se incorporaron los recursos de Subscriptions (Plans, Subscriptions y Payments), los recursos restantes de Monitoring (Medication Administrations, Medical Appointments, Medical Exams y Care Activities), Planning (Reminders y Notifications) y Asset Management (Clinical Assets, Exam Evidences y Emergency Reports).
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Los tres productos se publican desde la rama `main` de su repositorio. La Web Application y Vitalita API se despliegan en Render cada vez que se integra `develop` en `main`; el Landing Page se publica con GitHub Pages.
+
+| Producto         | Plataforma   | Rama   | URL                                                                                                | Estado                                                  |
+| ---------------- | ------------ | ------ | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Landing Page     | GitHub Pages | `main` | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/)                 | Publicado                                               |
+| Web Application  | Render       | `main` | [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)                   | Publicada y conectada a Vitalita API                    |
+| Vitalita API     | Render       | `main` | [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1)               | Publicada                                               |
+| Health check     | Render       | `main` | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health)               | Disponible                                              |
+| Scalar           | Render       | `main` | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)               | Publicado                                               |
+| OpenAPI JSON     | Render       | `main` | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado                                           |
+| Base de datos    | TiDB Cloud   | —      | Instancia `vitalita` en TiDB Cloud Starter, AWS Oregon (`us-west-2`)                               | Activa; compatible con MySQL y con SSL obligatorio      |
+| Pasarela de pago | Culqi        | —      | [https://culqi.com](https://culqi.com)                                                             | Modo prueba (llaves `pk_test` y `sk_test`)              |
+
+Vitalita API aplica las migraciones pendientes sobre TiDB Cloud al iniciar y recibe la cadena de conexión, el secreto JWT, los orígenes CORS y la llave secreta de Culqi como variables de entorno de Render. La Web Application obtiene la URL de la API y la llave pública de Culqi de `.env.production`. Culqi opera en modo prueba: los cobros se procesan con tarjetas de prueba y no generan cargos reales. Las últimas publicaciones del Sprint corresponden a los merges [`04d4c7d`](https://github.com/Mobvite/vitalita-frontend/commit/04d4c7d) en `vitalita-frontend` y [`39e50d3`](https://github.com/Mobvite/vitalita-backend/commit/39e50d3) en `vitalita-backend`, ambos del 02/12/2026.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+La tabla resume los commits por autor en los cuatro repositorios durante TB2, desde el 14/11/2026 (día siguiente a la entrega de AV2) hasta el 02/12/2026, contados en todas las ramas publicadas en GitHub antes de este pull request. Los autores Git se consolidaron por integrante: `UPC-Skylar` y `Jack Tello` corresponden a Jack Roque; `Alice-keys` y `Alicia Navarro Chang`, a Alicia Navarro; `u20241d945`, a Gabriel Yanac; y `JorgeVidVen`, a Jorge Videla. Entre paréntesis se indica cuántos de esos commits son merges de pull requests.
+
+| Integrante     | Autores Git                          | Vitalita-Report | vitalita-frontend | vitalita-backend | langing-page |  Total |
+| -------------- | ------------------------------------ | --------------: | ----------------: | ---------------: | -----------: | -----: |
+| Alicia Navarro | `Alice-keys`, `Alicia Navarro Chang` |          34 (6) |            33 (8) |           18 (4) |       11 (3) | **96** |
+| Jack Roque     | `UPC-Skylar`, `Jack Tello`           |               0 |            23 (4) |           14 (8) |            0 | **37** |
+| Gabriel Yanac  | `u20241d945`                         |           7 (1) |                 0 |                0 |            0 |  **7** |
+| Paul Espinoza  | `Paul Espinoza`                      |               4 |                 0 |                0 |            0 |  **4** |
+| Jorge Videla   | `JorgeVidVen`                        |               2 |                 0 |                0 |            0 |  **2** |
+| **Total**      |                                      |          **47** |            **56** |           **32** |       **11** | **146** |
+
+| Actividad              | Evidencia                                                                                                  | Insight de colaboración                                                                                                   |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Integración frontend   | Ramas `feature/backend-api-integration`, `feature/iam-sign-up-api`, `feature/profiles-monitoring-api` y `feature/subscriptions-api`. | Alicia Navarro conectó la Web Application con Vitalita API por bounded context, con pruebas en cada rama.                 |
+| Backend                | Ramas `feature/subscriptions`, `feature/scalar-api-docs` y `feature/remaining-bounded-contexts`.           | Alicia Navarro implementó Subscriptions y Scalar; Jack Roque completó Monitoring, Planning y Asset Management.             |
+| Revisión e integración | Merges de pull requests hacia `develop` y de `develop` hacia `main` en los cuatro repositorios.            | Cada cambio se integró por pull request; Jack Roque integró las ramas del backend y del frontend del cierre del Sprint.    |
+| Informe                | Ramas `docs/*` integradas en `develop` del repositorio Vitalita-Report.                                    | El informe se trabajó con GitFlow; Gabriel Yanac completó la evaluación heurística y el análisis de entrevistas, Paul Espinoza incorporó las capturas de los tableros de Trello y Jorge Videla, la evidencia de colaboración y del video About-the-Team. |
+
 ---
 
 ## 5.3. Validation Interviews
@@ -3749,7 +4019,7 @@ El video **About the team** presenta a los cinco integrantes de Mobvite y resume
 
 ![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
 
-_Figura 60. Captura del Video About-the-Team de Mobvite._
+_Figura 82. Captura del Video About-the-Team de Mobvite._
 
 | Campo | Detalle |
 | --- | --- |
