@@ -2750,25 +2750,24 @@ La asignación anterior expresa liderazgo colaborativo para el Sprint. No se pre
 
 El backlog se reconstruyó a partir de los módulos, commits, scripts y pruebas presentes en el backend. Las estimaciones de horas y Story Points corresponden a la planificación del Sprint y se mantienen consistentes con la velocidad comprometida.
 
-| ID | Technical story / work item | Evidencia | Estado | SP | Horas |
-| --- | --- | --- | --- | ---: | ---: |
-| ST03-01 | Configurar la fundación de la API, solución, entorno local y MySQL. | `README.md`, `Vitalita.sln` | Done | 2 | 3 |
-| ST03-02 | Implementar sign-up, sign-in, hashing y emisión de JWT. | `5308019`, `29bde73` | Done | 3 | 5 |
-| ST03-03 | Implementar usuario actual, refresh y búsqueda de usuarios. | `7ccddcd`, `29bde73`, `a36857e` | Done | 2 | 3 |
-| ST03-04 | Implementar Profiles: cuidadores, familiares y adultos mayores. | `0b1df83`, `5b54369` | Done | 3 | 5 |
-| ST03-05 | Implementar Family Access y la facade de Profiles. | `940321f`, `4ab611e` | Done | 2 | 3 |
-| ST03-06 | Crear agregados y reglas de dominio de Monitoring. | `36048a1` | Done | 3 | 6 |
-| ST03-07 | Implementar servicios de aplicación y políticas de acceso. | `c9bb446` | Done | 3 | 5 |
-| ST03-08 | Configurar persistencia, repositorios y migración `AddMonitoring`. | `58d92a0`, `bea0979` | Done | 3 | 7 |
-| ST03-09 | Exponer controladores REST y recursos de Monitoring. | `ab5405c` | Done | 3 | 6 |
-| ST03-10 | Incorporar validaciones y errores localizados `application/problem+json`. | `81d52ce`, `ab5405c` | Done | 2 | 4 |
-| ST03-11 | Configurar OpenAPI, Swagger UI y esquema Bearer. | `5ab46f9`, `a36857e` | Done | 1 | 2 |
-| ST03-12 | Documentar ejemplos HTTP y scripts reproducibles. | `387a513`, `43e6c95` | Done | 1 | 2 |
-| ST03-13 | Implementar pruebas de dominio, servicios y políticas. | `c0c3c66`, `6654ca7`, `3f4df20` | Done | 3 | 4 |
-| ST03-14 | Ejecutar pruebas de integración y validación smoke local. | `Vitalita.API.IntegrationTests` | Done | 2 | 4 |
-| ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | Contratos REST y configuración del frontend | In progress | 1 | 3 |
-| **Total** |  |  |  | **34 SP** | **62 h** |
-
+| Work-Item ID | Task Description | Estimation (SP / Hours) | Assigned To | Status |
+|---|---|---|---|---|
+| ST03-01 | Configurar la fundación de la API, solución, entorno local y MySQL. | 2 SP / 3 h | Paul Espinoza | Done |
+| ST03-02 | Implementar sign-up, sign-in, hashing y emisión de JWT. | 3 SP / 5 h | Alicia Navarro | Done |
+| ST03-03 | Implementar usuario actual, refresh y búsqueda de usuarios. | 2 SP / 3 h | Jack Roque | Done |
+| ST03-04 | Implementar Profiles: cuidadores, familiares y adultos mayores. | 3 SP / 5 h | Jorge Videla | Done |
+| ST03-05 | Implementar Family Access y la facade de Profiles. | 2 SP / 3 h | Jorge Videla | Done |
+| ST03-06 | Crear agregados y reglas de dominio de Monitoring. | 3 SP / 6 h | Gabriel Yanac | Done |
+| ST03-07 | Implementar servicios de aplicación y políticas de acceso. | 3 SP / 5 h | Paul Espinoza | Done |
+| ST03-08 | Configurar persistencia, repositorios y migración `AddMonitoring`. | 3 SP / 7 h | Alicia Navarro | Done |
+| ST03-09 | Exponer controladores REST y recursos de Monitoring. | 3 SP / 6 h | Jack Roque | Done |
+| ST03-10 | Incorporar validaciones y errores localizados `application/problem+json`. | 2 SP / 4 h | Gabriel Yanac | Done |
+| ST03-11 | Configurar OpenAPI, Swagger UI y esquema Bearer. | 1 SP / 2 h | Paul Espinoza | Done |
+| ST03-12 | Documentar ejemplos HTTP y scripts reproducibles. | 1 SP / 2 h | Jack Roque | Done |
+| ST03-13 | Implementar pruebas de dominio, servicios y políticas. | 3 SP / 4 h | Gabriel Yanac | Done |
+| ST03-14 | Ejecutar pruebas de integración y validación smoke local. | 2 SP / 4 h | Alicia Navarro | Done |
+| ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | 1 SP / 3 h | Jorge Videla | In progress |
+| **Total** | | **34 SP / 62 h** | | |
 No existe evidencia de un tablero real del Sprint 3 en este repositorio; por ello se conserva esta reconstrucción documental y no se incorpora una captura de tablero.
 
 #### 5.2.3.4. Development Evidence for Sprint Review
