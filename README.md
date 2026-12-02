@@ -4084,7 +4084,6 @@ _Figura 83. Captura del Video About-the-Team de Mobvite._
 | Diagrama                      | Enlace al diagrama                                                                                                                                                                |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%E2%80%94-Vitalita-BC-Corregidos?node-id=0-1) |
-| **DesignLevel EventStorming** | [Pendiente de incorporar la URL del tablero](#461-design-level-eventstorming)                                                                                                                                                     |
 | **Class Diagram**             | [Class Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-class-diagram.png)                                                            |
 | **Database Diagram**          | [Database Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-database-diagram.png)                                                      |
 
