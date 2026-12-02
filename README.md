@@ -3561,7 +3561,7 @@ de estos elementos en los escenarios evaluados.
 | H06 | Reconocimiento antes que recuerdo                     | Se identificó una oportunidad de mejora en la presentación de la acción dirigida a familiares.                        |
 | H07 | Flexibilidad y eficiencia de uso                      | Se verificó la navegación mediante teclado y el funcionamiento del selector de idioma.                                |
 | H08 | Diseño estético y minimalista                         | Se identificó una oportunidad de mejora en la distribución del espacio del Hero.                                      |
-| H09 | Reconocimiento, diagnóstico y recuperación de errores | Pendiente de evaluación en la Web Application.                                                                        |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | El Landing Page no incluye formularios con validación; esta heurística se evalúa en la Web Application (ver HE-09).   |
 | H10 | Ayuda y documentación                                 | Se dispone de preguntas frecuentes, información legal y canales de contacto visibles.                                 |
 
 #### HE-01. Diferencia de jerarquía entre segmentos objetivo
