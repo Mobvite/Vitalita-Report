@@ -186,7 +186,7 @@ Producto: **Vitalita**
 | v3.0.0  | 2026-11-13 | Todos                         | Entrega AV2.                                                                                                                                                                                             |
 | v3.1.0  | 2026-11-26 | Navarro Chang, Alicia Avril   | Conclusiones, recomendaciones y bibliografía en APA; numeración de figuras, tabla de contenido y corrección de encabezados; adopción de GitFlow (develop y pull requests) en el repositorio del informe. |
 | v3.2.0  | 2026-11-30 | Todos                         | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management.                                                                         |
-| v4.0.0  | 2026-12-01 | Todos                         | Entrega TB2.                                                                                                                                                                                             |
+| v4.0.0  | 2026-12-02 | Todos                         | Entrega TB2.                                                                                                                                                                                             |
 
 ---
 
