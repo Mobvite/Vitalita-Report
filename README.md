@@ -38,10 +38,10 @@ Producto: **Vitalita**
 
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
-    - [AV1](#av1)
-    - [TB1](#tb1)
-    - [AV2](#av2)
-    - [TB2](#tb2)
+  - [AV1](#av1)
+  - [TB1](#tb1)
+  - [AV2](#av2)
+  - [TB2](#tb2)
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
   - [1.1. Startup Profile](#11-startup-profile)
@@ -62,7 +62,7 @@ Producto: **Vitalita**
   - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
   - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
 - [2.2. Entrevistas](#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+  - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
   - [Segmento 1°: Enfermeras y Cuidadoras de adultos mayores](#segmento-1-enfermeras-y-cuidadoras-de-adultos-mayores)
     - [Perfil y background](#perfil-y-background)
     - [Rutina y tareas](#rutina-y-tareas)
@@ -90,12 +90,12 @@ Producto: **Vitalita**
     - [Entrevista 3](#entrevista-3-1)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
 - [2.3. Needfinding](#23-needfinding)
-    - [2.3.1. User Personas](#231-user-personas)
-    - [2.3.2. User Task Matrix](#232-user-task-matrix)
-    - [2.3.3. User Journey Mapping.](#233-user-journey-mapping)
-    - [2.3.4. Empathy Mapping.](#234-empathy-mapping)
-    - [Primer segmento objetivo:](#primer-segmento-objetivo)
-    - [Segundo segmento objetivo:](#segundo-segmento-objetivo)
+  - [2.3.1. User Personas](#231-user-personas)
+  - [2.3.2. User Task Matrix](#232-user-task-matrix)
+  - [2.3.3. User Journey Mapping.](#233-user-journey-mapping)
+  - [2.3.4. Empathy Mapping.](#234-empathy-mapping)
+  - [Primer segmento objetivo:](#primer-segmento-objetivo)
+  - [Segundo segmento objetivo:](#segundo-segmento-objetivo)
 - [2.4. Big Picture EventStorming.](#24-big-picture-eventstorming)
 - [2.5. Ubiquitous Language.](#25-ubiquitous-language)
 - [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
@@ -159,7 +159,6 @@ Producto: **Vitalita**
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
     - [Conclusiones](#conclusiones-1)
     - [Recomendaciones](#recomendaciones)
-  - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
   - [Contexto del problema y marco normativo](#contexto-del-problema-y-marco-normativo)
   - [Experiencia de usuario y validación](#experiencia-de-usuario-y-validación)
@@ -171,22 +170,22 @@ Producto: **Vitalita**
 
 # Registro de Versiones del Informe
 
-| Versión | Fecha      | Autor                         | Descripción de modificación                                                                                               |
-| ------- | ---------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| v0.1.0  | 2026-09-01 | Espinoza Lopez, Paul          | Estructura inicial del documento.                                                                                         |
-| v0.2.0  | 2026-09-10 | Todos                         | Capítulos I a IV y Sprint 1 para AV1.                                                                                     |
-| v1.0.0  | 2026-09-18 | Todos                         | Entrega AV1.                                                                                                              |
-| v1.1.0  | 2026-09-28 | Navarro Chang, Alicia Avril   | Corrección de la carátula, potencial demográfico de los segmentos y precios del benchmark según retroalimentación de AV1. |
-| v1.2.0  | 2026-09-29 | Roque Tello, Jack Eddie       | Sprint 2, Separación de Technical Stories y nuevas User Stories.                                                          |
-| v1.3.0  | 2026-09-30 | Gabriel Stefano, Yanac Flores | Diagramas generales de clases y de base de datos; actualización de proveedores externos.                                  |
-| v1.4.0  | 2026-10-02 | Videla Ventura, Jorge Joseph  | división de historias de 8 SP, conclusiones, bibliografía y anexos.                                                       |
-| v1.5.0  | 2026-10-04 | Todos                         | Desarrollo frontend de Vitalita                                                                                           |
-| v2.0.0  | 2026-10-05 | Todos                         | Entrega TB1.                                                                                                              |
-| v2.1.0  | 2026-11-13 | Todos                         | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI.                  |
-| v3.0.0  | 2026-11-13 | Todos                         | Entrega AV2.                                                                                                              |
+| Versión | Fecha      | Autor                         | Descripción de modificación                                                                                                                                                                              |
+| ------- | ---------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| v0.1.0  | 2026-09-01 | Espinoza Lopez, Paul          | Estructura inicial del documento.                                                                                                                                                                        |
+| v0.2.0  | 2026-09-10 | Todos                         | Capítulos I a IV y Sprint 1 para AV1.                                                                                                                                                                    |
+| v1.0.0  | 2026-09-18 | Todos                         | Entrega AV1.                                                                                                                                                                                             |
+| v1.1.0  | 2026-09-28 | Navarro Chang, Alicia Avril   | Corrección de la carátula, potencial demográfico de los segmentos y precios del benchmark según retroalimentación de AV1.                                                                                |
+| v1.2.0  | 2026-09-29 | Roque Tello, Jack Eddie       | Sprint 2, Separación de Technical Stories y nuevas User Stories.                                                                                                                                         |
+| v1.3.0  | 2026-09-30 | Gabriel Stefano, Yanac Flores | Diagramas generales de clases y de base de datos; actualización de proveedores externos.                                                                                                                 |
+| v1.4.0  | 2026-10-02 | Videla Ventura, Jorge Joseph  | división de historias de 8 SP, conclusiones, bibliografía y anexos.                                                                                                                                      |
+| v1.5.0  | 2026-10-04 | Todos                         | Desarrollo frontend de Vitalita                                                                                                                                                                          |
+| v2.0.0  | 2026-10-05 | Todos                         | Entrega TB1.                                                                                                                                                                                             |
+| v2.1.0  | 2026-11-13 | Todos                         | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI.                                                                                                 |
+| v3.0.0  | 2026-11-13 | Todos                         | Entrega AV2.                                                                                                                                                                                             |
 | v3.1.0  | 2026-11-26 | Navarro Chang, Alicia Avril   | Conclusiones, recomendaciones y bibliografía en APA; numeración de figuras, tabla de contenido y corrección de encabezados; adopción de GitFlow (develop y pull requests) en el repositorio del informe. |
-| v3.2.0  | 2026-11-30 | Todos                         | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management. |
-| v4.0.0  | 2026-12-01 | Todos                         | Entrega TB2.                                                                                                              |
+| v3.2.0  | 2026-11-30 | Todos                         | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management.                                                                         |
+| v4.0.0  | 2026-12-01 | Todos                         | Entrega TB2.                                                                                                                                                                                             |
 
 ---
 
@@ -224,15 +223,6 @@ Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despli
 
 Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
 
-Como evidencia de la colaboración durante la entrega se revisaron los gráficos de **Contributors** y los **Pull Requests cerrados** de los cuatro repositorios del producto. Estas capturas permiten contrastar la participación registrada en Git con la integración de cambios mediante revisión de ramas.
-
-| Repositorio | Contributors — TB2 | Pull Requests cerrados — TB2 |
-| --- | --- | --- |
-| **Vitalita-Report** | ![Contributors TB2 del informe](assets/images/others/contributors-tb2.png) | ![Pull Requests cerrados TB2 del informe](assets/images/others/pull-requests-tb2.png) |
-| **vitalita-frontend** | ![Contributors TB2 del frontend](assets/images/others/contributors-vitalita-frontend-tb2.png) | ![Pull Requests cerrados TB2 del frontend](assets/images/others/pull-requests-vitalita-frontend-tb2.png) |
-| **vitalita-backend** | ![Contributors TB2 del backend](assets/images/others/contributors-vitalita-backend-tb2.png) | ![Pull Requests cerrados TB2 del backend](assets/images/others/pull-requests-vitalita-backend-tb2.png) |
-| **langing-page** | ![Contributors TB2 del Landing Page](assets/images/others/contributors-langing-page-tb2.png) | ![Pull Requests cerrados TB2 del Landing Page](assets/images/others/pull-requests-langing-page-tb2.png) |
-
 # Student Outcome
 
 El curso contribuye al cumplimiento del **Student Outcome ABET – EAC - Student Outcome 5**.
@@ -241,10 +231,11 @@ El curso contribuye al cumplimiento del **Student Outcome ABET – EAC - Student
 
 En el siguiente cuadro se describen las acciones realizadas y las conclusiones alcanzadas por el grupo, las cuales permiten sustentar el cumplimiento del ABET – EAC - Student Outcome 5.
 
-| Criterio específico | Acciones realizadas | Conclusiones |
-| --- | --- | --- |
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Preparó y condujo la reunión de Sprint Planning 1, en la que el equipo acordó el Sprint Goal y la velocidad del Sprint. Lideró las secciones de beneficios y segmentos del Landing Page y condujo entrevistas a ambos segmentos objetivo, compartiendo los resultados con el equipo para apoyar la construcción de los artefactos de análisis de usuarios.<br>**TB1:** Lideró el área **Monitoring & Clinical Records** durante el Sprint 2, coordinando la definición y validación de reportes diarios, signos vitales, medicación, citas, exámenes y actividades de cuidado. Participó además en revisiones cruzadas para validar la integración con los demás módulos.<br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Lideró la estructura base, navegación e integración del Landing Page, consolidando en una sola versión los aportes desarrollados por los demás integrantes. Condujo la entrevista a una enfermera con más de veinte años de experiencia, cuyo hallazgo sobre el Kardex aportó información relevante para orientar la propuesta del producto.<br>**TB1:** Lideró el área **IAM & Shared Experience**, coordinando el acceso por roles, registro de usuarios, internacionalización, navegación compartida y contenido legal. Supervisó que los elementos compartidos mantuvieran una experiencia coherente entre los diferentes módulos. Condujo además la revisión del Landing Page frente a la retroalimentación recibida, identificando contenido sin completar que había sido publicado en el sitio, y lideró la integración de las correcciones, validando cada publicación sobre el entorno desplegado antes de darla por concluida.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Lideró la sección About & Team del Landing Page. Propuso el modelado de bounded contexts y los diagramas C4, coordinándolos con los diagramas de clases para mantener consistencia entre el modelo de dominio y la arquitectura. También condujo una entrevista correspondiente al segundo segmento objetivo.<br>**TB1:** Lideró el área **Planning, Subscriptions & Integration**, coordinando calendario, recordatorios, notificaciones, suscripciones e integración transversal de la aplicación. Asumió además la mayor parte de la implementación de la Web Application, desarrollando los bounded contexts de autenticación, perfiles, monitoreo, recursos, dashboard, planificación y suscripciones, y condujo la integración entre ellos mediante revisiones cruzadas con los líderes de cada área. Lideró también el despliegue de la solución, publicando la Web Application y la API provisional en el entorno de operación. Participó en la reorganización del Product Backlog y en la separación de Technical Stories.<br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Participó en la elaboración e integración del Big Picture EventStorming, Ubiquitous Language y artefactos correspondientes al segundo segmento objetivo.<br>**TB1:** Lideró el área **Profiles & Family Access**, coordinando la definición de perfiles de adultos mayores y cuidadoras, invitaciones y control de acceso de familiares autorizados. Participó además en la revisión y división de User Stories de mayor tamaño.<br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Lideró la sección de planes y precios del Landing Page, incluyendo los métodos de pago y el carrusel de planes. Desarrolló y coordinó artefactos como User Stories, Impact Mapping, Product Backlog, Class Diagrams y Database Diagrams, manteniendo coherencia con la arquitectura definida por el equipo.<br>**TB1:** Lideró el área **Assets, Dashboard & Emergency**, coordinando evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia. Elaboró además los diagramas generales simplificados de clases y base de datos e incorporó las correcciones relacionadas con los proveedores externos de la arquitectura. | **AV1:** El liderazgo fue distribuido entre las diferentes áreas del Landing Page y los artefactos del informe, permitiendo que los integrantes asumieran responsabilidades principales de acuerdo con las necesidades del producto y colaboraran de manera cruzada en las demás actividades.<br><br>La integración de los aportes de desarrollo, análisis de usuarios y arquitectura en un único incremento evidenció la capacidad del equipo para combinar responsabilidades individuales en un resultado común.<br><br>**TB1:** Durante el Sprint 2 se estableció un líder para cada una de las cinco áreas funcionales principales, mientras que los demás integrantes participaron como colaboradores y revisores cruzados.<br><br>Esta distribución permitió integrar en una misma aplicación los módulos de autenticación, perfiles, seguimiento clínico, recursos, dashboard, planificación y suscripciones, manteniendo responsabilidades claras y un objetivo común. |
-| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Mantuvo el Registro de Versiones del informe, permitiendo al equipo contrastar los avances realizados con la planificación acordada. Participó en la organización del Sprint Planning 1 y en la definición del Sprint Goal, Story Points y tareas necesarias para completar el Landing Page.<br>**TB1:** Participó en la planificación y validación del Sprint 2 y colaboró con las demás áreas funcionales además de su responsabilidad principal en Monitoring & Clinical Records. Validó que los registros clínicos pudieran integrarse con perfiles, dashboard y planificación del cuidado.<br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Preparó la estructura compartida del Landing Page, incluyendo navegación, estilos base, comportamiento responsive y elementos interactivos, proporcionando una base común sobre la cual los demás integrantes incorporaron sus respectivas secciones. También colaboró en la integración final antes del despliegue.<br>**TB1:** Incorporó correcciones derivadas de la retroalimentación de AV1, incluyendo ajustes en la carátula, potencial demográfico de los segmentos y precios del benchmark. También colaboró con las demás áreas para mantener consistencia en navegación, acceso por roles, internacionalización y elementos compartidos. En el Landing Page integró los call-to-action con la Web Application desplegada, de modo que cada segmento objetivo accede a la vista que le corresponde; completó la cobertura de internacionalización y estableció el inglés como idioma por defecto; corrigió la navegación del footer y los accesos a contacto, redes sociales y documentos legales; alineó los planes publicados con los definidos en la aplicación; completó el contenido de la sección de preguntas frecuentes; e incorporó una galería con capturas reales del producto. Documentó además en el informe la evidencia de Sprint Backlog, desarrollo, ejecución y despliegue correspondiente al Landing Page.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Participó en la documentación del Sprint Planning, la matriz de Aspect Leaders and Collaborators y el Sprint Backlog, contribuyendo a hacer explícita la distribución de responsabilidades y el seguimiento de las tareas. Coordinó además sus artefactos de arquitectura con los modelos elaborados por otros integrantes.<br>**TB1:** Organizó la documentación correspondiente al Sprint 2 y participó en la separación de Technical Stories y en la incorporación de nuevas User Stories. Implementó la mayor parte de las User Stories comprometidas en el Sprint, integrando los aportes definidos por cada líder de área en una aplicación funcional. Configuró el despliegue de la Web Application y de la API provisional en Render, incluyendo las variables de entorno que permiten que la aplicación opere en producción sin depender de la ejecución local, con lo que el equipo dejó de requerir un entorno propio para demostrar la solución. Coordinó además la integración transversal entre planificación, notificaciones y suscripciones.<br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Integró artefactos de EventStorming, Ubiquitous Language y análisis del segundo segmento en el repositorio colaborativo. También realizó ajustes en imágenes y rutas de los artefactos.<br>**TB1:** Participó en la revisión y división de historias estimadas inicialmente con un tamaño elevado, contribuyendo a mantener tareas más manejables y trazables. También colaboró en la consolidación de conclusiones, bibliografía, anexos y evidencias del Sprint 2.<br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Mantuvo la trazabilidad entre User Stories, Impact Mapping y Product Backlog, y coordinó los diagramas de clases y base de datos con la arquitectura definida en los bounded contexts. Sus aportes fueron integrados progresivamente al repositorio compartido mediante commits independientes.<br>**TB1:** Incorporó las correcciones solicitadas mediante la elaboración de vistas generales simplificadas de clases y base de datos, manteniendo los diagramas detallados por bounded context. También colaboró en la actualización de proveedores externos y en la integración del área Assets, Dashboard & Emergency. | **AV1:** El equipo definió un Sprint Goal común, organizó las actividades mediante una matriz de responsables y un Sprint Backlog registrado en Trello, y completó las cuatro User Stories comprometidas, correspondientes a **10 de 10 Story Points**.<br><br>El uso de reuniones virtuales, repositorios compartidos y revisión cruzada permitió que los integrantes trabajaran sobre responsabilidades distintas manteniendo comunicación y trazabilidad sobre un mismo incremento del producto.<br><br>**TB1:** El Sprint 2 tuvo como objetivo implementar la primera versión integrada de la Web Application para cuidadoras y familiares. El equipo comprometió **32 User Stories equivalentes a 113 Story Points y completó los 113 Story Points planificados**.<br><br>La separación del trabajo por áreas funcionales y bounded contexts, acompañada de revisiones cruzadas, permitió integrar los aportes de los cinco integrantes y validar localmente los principales flujos de la aplicación utilizando el frontend junto con JSON Server.<br><br>Como oportunidad de mejora, se identificó la necesidad de registrar desde el inicio del Sprint las horas de trabajo y la trazabilidad individual para facilitar el seguimiento de futuras iteraciones. |
+| Criterio específico                                                                                | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta**                                | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Preparó y condujo la reunión de Sprint Planning 1, en la que el equipo acordó el Sprint Goal y la velocidad del Sprint. Lideró las secciones de beneficios y segmentos del Landing Page y condujo entrevistas a ambos segmentos objetivo, compartiendo los resultados con el equipo para apoyar la construcción de los artefactos de análisis de usuarios.<br>**TB1:** Lideró el área **Monitoring & Clinical Records** durante el Sprint 2, coordinando la definición y validación de reportes diarios, signos vitales, medicación, citas, exámenes y actividades de cuidado. Participó además en revisiones cruzadas para validar la integración con los demás módulos.<br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Lideró la estructura base, navegación e integración del Landing Page, consolidando en una sola versión los aportes desarrollados por los demás integrantes. Condujo la entrevista a una enfermera con más de veinte años de experiencia, cuyo hallazgo sobre el Kardex aportó información relevante para orientar la propuesta del producto.<br>**TB1:** Lideró el área **IAM & Shared Experience**, coordinando el acceso por roles, registro de usuarios, internacionalización, navegación compartida y contenido legal. Supervisó que los elementos compartidos mantuvieran una experiencia coherente entre los diferentes módulos. Condujo además la revisión del Landing Page frente a la retroalimentación recibida, identificando contenido sin completar que había sido publicado en el sitio, y lideró la integración de las correcciones, validando cada publicación sobre el entorno desplegado antes de darla por concluida.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Lideró la sección About & Team del Landing Page. Propuso el modelado de bounded contexts y los diagramas C4, coordinándolos con los diagramas de clases para mantener consistencia entre el modelo de dominio y la arquitectura. También condujo una entrevista correspondiente al segundo segmento objetivo.<br>**TB1:** Lideró el área **Planning, Subscriptions & Integration**, coordinando calendario, recordatorios, notificaciones, suscripciones e integración transversal de la aplicación. Asumió además la mayor parte de la implementación de la Web Application, desarrollando los bounded contexts de autenticación, perfiles, monitoreo, recursos, dashboard, planificación y suscripciones, y condujo la integración entre ellos mediante revisiones cruzadas con los líderes de cada área. Lideró también el despliegue de la solución, publicando la Web Application y la API provisional en el entorno de operación. Participó en la reorganización del Product Backlog y en la separación de Technical Stories.<br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Participó en la elaboración e integración del Big Picture EventStorming, Ubiquitous Language y artefactos correspondientes al segundo segmento objetivo.<br>**TB1:** Lideró el área **Profiles & Family Access**, coordinando la definición de perfiles de adultos mayores y cuidadoras, invitaciones y control de acceso de familiares autorizados. Participó además en la revisión y división de User Stories de mayor tamaño.<br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Lideró la sección de planes y precios del Landing Page, incluyendo los métodos de pago y el carrusel de planes. Desarrolló y coordinó artefactos como User Stories, Impact Mapping, Product Backlog, Class Diagrams y Database Diagrams, manteniendo coherencia con la arquitectura definida por el equipo.<br>**TB1:** Lideró el área **Assets, Dashboard & Emergency**, coordinando evidencias clínicas, dashboard familiar, historial consolidado y resumen de emergencia. Elaboró además los diagramas generales simplificados de clases y base de datos e incorporó las correcciones relacionadas con los proveedores externos de la arquitectura.<br>**AV2:** Colaboró en la preparación del proceso de validación de Vitalita mediante el diseño de entrevistas dirigidas a los dos segmentos objetivo, definiendo preguntas y actividades orientadas a evaluar la experiencia de usuario. También contribuyó a la documentación de los servicios del backend.<br>**TB2:** Asumió la revisión y actualización de los artefactos de investigación de usuarios, completando el registro de entrevistas y corrigiendo el análisis del segundo segmento objetivo a partir de las evidencias recopiladas.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | **AV1:** El liderazgo fue distribuido entre las diferentes áreas del Landing Page y los artefactos del informe, permitiendo que los integrantes asumieran responsabilidades principales de acuerdo con las necesidades del producto y colaboraran de manera cruzada en las demás actividades.<br><br>La integración de los aportes de desarrollo, análisis de usuarios y arquitectura en un único incremento evidenció la capacidad del equipo para combinar responsabilidades individuales en un resultado común.<br><br>**TB1:** Durante el Sprint 2 se estableció un líder para cada una de las cinco áreas funcionales principales, mientras que los demás integrantes participaron como colaboradores y revisores cruzados.<br><br>Esta distribución permitió integrar en una misma aplicación los módulos de autenticación, perfiles, seguimiento clínico, recursos, dashboard, planificación y suscripciones, manteniendo responsabilidades claras y un objetivo común.                                                                                                                                                                                                                                                                                        |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos** | **Espinoza Lopez, Paul Alexandro Angel**<br>**AV1:** Mantuvo el Registro de Versiones del informe, permitiendo al equipo contrastar los avances realizados con la planificación acordada. Participó en la organización del Sprint Planning 1 y en la definición del Sprint Goal, Story Points y tareas necesarias para completar el Landing Page.<br>**TB1:** Participó en la planificación y validación del Sprint 2 y colaboró con las demás áreas funcionales además de su responsabilidad principal en Monitoring & Clinical Records. Validó que los registros clínicos pudieran integrarse con perfiles, dashboard y planificación del cuidado.<br><br>**Navarro Chang, Alicia Avril**<br>**AV1:** Preparó la estructura compartida del Landing Page, incluyendo navegación, estilos base, comportamiento responsive y elementos interactivos, proporcionando una base común sobre la cual los demás integrantes incorporaron sus respectivas secciones. También colaboró en la integración final antes del despliegue.<br>**TB1:** Incorporó correcciones derivadas de la retroalimentación de AV1, incluyendo ajustes en la carátula, potencial demográfico de los segmentos y precios del benchmark. También colaboró con las demás áreas para mantener consistencia en navegación, acceso por roles, internacionalización y elementos compartidos. En el Landing Page integró los call-to-action con la Web Application desplegada, de modo que cada segmento objetivo accede a la vista que le corresponde; completó la cobertura de internacionalización y estableció el inglés como idioma por defecto; corrigió la navegación del footer y los accesos a contacto, redes sociales y documentos legales; alineó los planes publicados con los definidos en la aplicación; completó el contenido de la sección de preguntas frecuentes; e incorporó una galería con capturas reales del producto. Documentó además en el informe la evidencia de Sprint Backlog, desarrollo, ejecución y despliegue correspondiente al Landing Page.<br><br>**Roque Tello, Jack Eddie**<br>**AV1:** Participó en la documentación del Sprint Planning, la matriz de Aspect Leaders and Collaborators y el Sprint Backlog, contribuyendo a hacer explícita la distribución de responsabilidades y el seguimiento de las tareas. Coordinó además sus artefactos de arquitectura con los modelos elaborados por otros integrantes.<br>**TB1:** Organizó la documentación correspondiente al Sprint 2 y participó en la separación de Technical Stories y en la incorporación de nuevas User Stories. Implementó la mayor parte de las User Stories comprometidas en el Sprint, integrando los aportes definidos por cada líder de área en una aplicación funcional. Configuró el despliegue de la Web Application y de la API provisional en Render, incluyendo las variables de entorno que permiten que la aplicación opere en producción sin depender de la ejecución local, con lo que el equipo dejó de requerir un entorno propio para demostrar la solución. Coordinó además la integración transversal entre planificación, notificaciones y suscripciones.<br><br>**Videla Ventura, Jorge Joseph**<br>**AV1:** Integró artefactos de EventStorming, Ubiquitous Language y análisis del segundo segmento en el repositorio colaborativo. También realizó ajustes en imágenes y rutas de los artefactos.<br>**TB1:** Participó en la revisión y división de historias estimadas inicialmente con un tamaño elevado, contribuyendo a mantener tareas más manejables y trazables. También colaboró en la consolidación de conclusiones, bibliografía, anexos y evidencias del Sprint 2.<br><br>**Yanac Flores, Gabriel Stefano**<br>**AV1:** Mantuvo la trazabilidad entre User Stories, Impact Mapping y Product Backlog, y coordinó los diagramas de clases y base de datos con la arquitectura definida en los bounded contexts. Sus aportes fueron integrados progresivamente al repositorio compartido mediante commits independientes.<br>**TB1:** Incorporó las correcciones solicitadas mediante la elaboración de vistas generales simplificadas de clases y base de datos, manteniendo los diagramas detallados por bounded context. También colaboró en la actualización de proveedores externos y en la integración del área Assets, Dashboard & Emergency.<br>**AV2:** Colaboró en las actividades de validación del producto mediante la elaboración de preguntas y tareas para las entrevistas de cuidadores y familiares, contribuyendo a establecer criterios comunes para evaluar la experiencia de usuario. Asimismo, apoyó la documentación del incremento de software correspondiente al Sprint 3.<br>**TB2:** Participó en las actividades de cierre del proyecto, revisando las transcripciones de las entrevistas, actualizando los resultados del análisis de usuarios y corrigiendo inconsistencias identificadas por el equipo. Estas actividades contribuyeron a mejorar la precisión, coherencia y trazabilidad de los artefactos del informe final. | **AV1:** El equipo definió un Sprint Goal común, organizó las actividades mediante una matriz de responsables y un Sprint Backlog registrado en Trello, y completó las cuatro User Stories comprometidas, correspondientes a **10 de 10 Story Points**.<br><br>El uso de reuniones virtuales, repositorios compartidos y revisión cruzada permitió que los integrantes trabajaran sobre responsabilidades distintas manteniendo comunicación y trazabilidad sobre un mismo incremento del producto.<br><br>**TB1:** El Sprint 2 tuvo como objetivo implementar la primera versión integrada de la Web Application para cuidadoras y familiares. El equipo comprometió **32 User Stories equivalentes a 113 Story Points y completó los 113 Story Points planificados**.<br><br>La separación del trabajo por áreas funcionales y bounded contexts, acompañada de revisiones cruzadas, permitió integrar los aportes de los cinco integrantes y validar localmente los principales flujos de la aplicación utilizando el frontend junto con JSON Server.<br><br>Como oportunidad de mejora, se identificó la necesidad de registrar desde el inicio del Sprint las horas de trabajo y la trazabilidad individual para facilitar el seguimiento de futuras iteraciones. |
+
 # Capítulo I: Introducción
 
 ## 1.1. Startup Profile
@@ -752,23 +743,24 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 ### Entrevista 1
 
-| Campo               | Información                                                                                                                                                                                                                                                                                                                                 |
-| ------------------- |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot**      | ![Entrevista 1-2](assets/images/interviews/Entrevista1-2.png)                                                                                                                                                                                                                                                                               |
-| **Inicia**          | 46:43                                                                                                                                                                                                                                                                                                                                       |
-| **Duración**        | 14:24                                                                                                                                                                                                                                                                                                                                       |
-| **Nombre completo** | Mateo Monge Medina                                                                                                                                                                                                                                                                                                                          |
-| **Edad**            | 25 años                                                                                                                                                                                                                                                                                                                                     |
-| **Distrito**        | Surquillo                                                                                                                                                                                                                                                                                                                                   |
-| **Resumen**         | —                                                                                                                                                                                                                                                                                                                                           |
-| **URL**             | [Ver entrevista 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Campo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Información                                                                                                                                                                                                                                                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Screenshot**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | ![Entrevista 1-2](assets/images/interviews/Entrevista1-2.png)                                                                                                                                                                                                                                                                               |
+| **Inicia**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | 46:43                                                                                                                                                                                                                                                                                                                                       |
+| **Duración**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | 14:24                                                                                                                                                                                                                                                                                                                                       |
+| **Nombre completo**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Mateo Monge Medina                                                                                                                                                                                                                                                                                                                          |
+| **Edad**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | 25 años                                                                                                                                                                                                                                                                                                                                     |
+| **Distrito**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Surquillo                                                                                                                                                                                                                                                                                                                                   |
+| **Resumen**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Mateo Monge Medina, de 25 años, reside en el distrito de Surquillo y participa activamente en el cuidado de su abuela, distribuyendo las responsabilidades entre sus familiares, una tía enfermera y un fisioterapeuta. Entre sus principales necesidades se encuentra el seguimiento de la presión arterial, los horarios de administración de medicamentos, la alimentación y los resultados de los exámenes médicos. Señala que una de las mayores dificultades es identificar con precisión las alteraciones en el estado de salud de su abuela, debido a sus limitaciones para comunicar sus síntomas. Actualmente, la información se registra mediante WhatsApp, anotaciones en papel y documentos impresos, lo que dificulta su organización y posterior consulta. Considera que una plataforma digital que centralice las citas médicas, los exámenes, la medicación y los registros diarios facilitaría considerablemente el seguimiento del adulto mayor. Asimismo, destaca la importancia de contar con una interfaz sencilla, intuitiva y accesible para familiares de diferentes edades y niveles de familiaridad con la tecnología. |
+| **URL**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | [Ver entrevista 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
 
 ### Entrevista 2
 
 | Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ------------------- |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Screenshot**      | ![Entrevista 2-2](assets/images/interviews/Entrevista2-2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | **Inicia**          | 1:01:27                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Duración**        | 11:53                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
@@ -777,8 +769,8 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 | **Distrito**        | San Borja                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Resumen**         | Kendra, de 24 años, familiar de una adulta mayor bajo el cuidado de una cuidadora en San Borja, explicó que su participación en el cuidado es limitada debido a su jornada laboral, por lo que delega gran parte de la atención diaria en la cuidadora, quien permanece con su madre casi las 24 horas. Señaló que se mantiene informada principalmente a través de mensajes de WhatsApp que intercambia con la cuidadora por las mañanas o en las noches, y ocasionalmente mediante llamadas o videollamadas cuando su disponibilidad lo permite. Indicó que los aspectos que más le preocupan durante el día son si su madre comió, si tomó sus medicinas y si presentó algún síntoma o incidente, como una caída. En cuanto al seguimiento médico, comentó que cuando ocurre algún cambio en el estado de su madre, la cuidadora le avisa por mensaje, y opta por llamarla directamente solo si la situación es grave. Después de una cita médica, espera recibir información sobre lo que indicó el doctor, la evolución del tratamiento y si hay algún cambio de medicina, la cual generalmente le llega también por WhatsApp, junto con fotos de documentos o resultados. Uno de los principales problemas identificados es la dispersión de la información: los datos quedan repartidos entre mensajes, fotos y llamadas, sin un orden claro, lo que dificulta encontrarlos cuando se necesitan. Kendra relató un caso puntual en el que perdieron cerca de dos días buscando unos resultados de análisis de sangre que la cuidadora le había enviado por WhatsApp, sin poder ubicarlos entre la gran cantidad de conversaciones. Además, mencionó que si la cuidadora no estuviera disponible, necesitaría conocer datos como las medicinas que toma su madre, los horarios, los análisis realizados y dónde se guardan los documentos, información que hoy no tiene centralizada. Finalmente, indicó que la mayor dificultad actual es la falta de un solo lugar donde consultar toda la información sin depender de que la cuidadora se acuerde de comunicársela. Considera que contar con un sistema donde pueda ingresar directamente a revisar el estado, las citas y los exámenes de su madre le ahorraría tiempo, reduciría su estrés y le permitiría actuar con mayor rapidez ante cualquier eventualidad, sin tener que armar la información desde cero en cada emergencia. |
 
-| Campo   | Información                                      |
-| ------- | ------------------------------------------------ |
+| Campo   | Información                                                                                                                                                                                                                                                                                                                                 |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **URL** | [Ver entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d945_upc_edu_pe/IQAxld5K47ijTpHtYLdQFH6LAeUaY84X9IPrwjL9XLkTbqc?e=4QdsAO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ---
@@ -786,7 +778,7 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 ### Entrevista 3
 
 | Campo               | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------------- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Screenshot**      | ![Entrevista 3-2](assets/images/interviews/Entrevista3-2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | **Inicia**          | 1:13:03                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | **Duración**        | 7:58                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
@@ -816,16 +808,52 @@ Cada entrevista tiene una duración estimada de 20 a 30 minutos y se registra en
 
 #### Segundo segmento: Familiares del adulto mayor (n = 3)
 
-| Característica                                     | Resultado                                                |               Porcentaje |
-| -------------------------------------------------- | -------------------------------------------------------- | -----------------------: |
-| Rango de edad                                      | 24 a 43 años en los casos con datos                      |   [actualizar con Mateo] |
-| Distrito                                           | San Borja, Independencia, Surquillo                      | 100 % Lima Metropolitana |
-| Canal principal de información                     | WhatsApp                                                 |                     95 % |
-| Información dispersa entre mensajes, fotos y papel | Reportado como problema                                  |                     95 % |
-| Dificultad para acceder a documentos médicos       | Resultados de laboratorio, epicrisis, historias clínicas |                     88 % |
-| Interés en un lugar único de consulta              | Lo consideran útil                                       |                     92 % |
+| Característica                                     | Resultado                                                                                            |               Porcentaje |
+| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | -----------------------: |
+| Rango de edad                                      | 24 a 43 años                                                                                         |                        — |
+| Distrito                                           | San Borja, Independencia y Surquillo                                                                 | 100 % Lima Metropolitana |
+| Uso de WhatsApp como canal de comunicación         | Los tres entrevistados utilizan WhatsApp para mantenerse informados                                  |                    100 % |
+| Información dispersa entre mensajes, fotos y papel | Dos entrevistados reportan dificultades relacionadas con la dispersión de información                |                     67 % |
+| Dificultad para acceder a documentos médicos       | Problemas para localizar o conseguir resultados de exámenes, registros de citas e historias clínicas |                    100 % |
+| Interés en un lugar único de consulta              | Los tres entrevistados consideran útil una plataforma que centralice la información                  |                    100 % |
+| Frecuencia de seguimiento del adulto mayor         | Los tres entrevistados se mantienen informados diariamente                                           |                    100 % |
 
-**Hallazgos principales.** El familiar depende de lo que la cuidadora recuerde comunicar. El canal es WhatsApp, y la información útil queda enterrada entre conversaciones: el caso de los resultados de laboratorio que tomaron dos días en encontrarse resume el problema que Vitalita resuelve.
+**Hallazgos principales.** Los familiares necesitan mantenerse
+informados sobre el estado de salud del adulto mayor,
+especialmente en relación con la administración de medicamentos,
+los signos vitales, las citas médicas y los resultados de
+exámenes.
+
+WhatsApp constituye un canal habitual de comunicación entre
+los familiares y las cuidadoras. Sin embargo, la distribución
+de información entre conversaciones, fotografías, anotaciones
+y documentos físicos dificulta su organización y recuperación.
+Esta problemática se evidencia en el caso de una entrevistada
+que necesitó aproximadamente dos días para localizar un
+resultado de laboratorio y en el caso de Mateo, cuya familia
+presenta dificultades para encontrar documentos de citas
+anteriores.
+
+Asimismo, se identificaron dificultades para acceder a
+documentación médica emitida por establecimientos de salud,
+como historias clínicas e informes hospitalarios.
+
+Los tres entrevistados consideran beneficiosa una solución
+digital que permita centralizar y consultar la información
+del adulto mayor. También se identificó la necesidad de
+proporcionar una interfaz intuitiva, con accesos sencillos
+a los registros más relevantes, considerando los distintos
+niveles de familiaridad de los usuarios con la tecnología.
+
+Los resultados respaldan la propuesta de valor de Vitalita
+y orientan el desarrollo de funcionalidades relacionadas
+con el historial del adulto mayor, el seguimiento diario,
+la gestión de medicamentos y la consulta de información
+por parte de familiares autorizados.
+
+Los porcentajes presentados corresponden exclusivamente
+a la muestra de tres entrevistados y no representan una
+generalización estadística de la población objetivo.
 
 # 2.3. Needfinding
 
@@ -853,13 +881,13 @@ Cada tabla se acompaña de su diagrama. El puntaje del 1 al 5 que usa el diagram
 
 #### Enfermera o cuidadora
 
-| Etapa | Acción | Necesidad o dificultad | Emoción | Oportunidad para Vitalita |
-| --- | --- | --- | --- | --- |
-| Inicio del turno | Revisa cuadernos, mensajes y pendientes | La información está distribuida y puede quedar desactualizada | Preocupación | Resumen único por adulto mayor y recordatorios priorizados |
-| Registro diario | Anota signos vitales, medicación y observaciones | Repetición de datos y riesgo de omisiones | Tensión | Formularios guiados, validación y línea de tiempo |
-| Coordinación clínica | Registra citas, exámenes y evidencias | Resultados y fotografías quedan en canales distintos | Sobrecarga | Historial clínico centralizado con evidencias |
-| Comunicación | Informa novedades a familiares | Debe responder las mismas preguntas varias veces | Fatiga | Panel familiar de solo lectura y notificaciones |
-| Emergencia | Busca antecedentes relevantes | El acceso manual consume tiempo crítico | Urgencia | Resumen de emergencia exportable en PDF |
+| Etapa                | Acción                                           | Necesidad o dificultad                                        | Emoción      | Oportunidad para Vitalita                                  |
+| -------------------- | ------------------------------------------------ | ------------------------------------------------------------- | ------------ | ---------------------------------------------------------- |
+| Inicio del turno     | Revisa cuadernos, mensajes y pendientes          | La información está distribuida y puede quedar desactualizada | Preocupación | Resumen único por adulto mayor y recordatorios priorizados |
+| Registro diario      | Anota signos vitales, medicación y observaciones | Repetición de datos y riesgo de omisiones                     | Tensión      | Formularios guiados, validación y línea de tiempo          |
+| Coordinación clínica | Registra citas, exámenes y evidencias            | Resultados y fotografías quedan en canales distintos          | Sobrecarga   | Historial clínico centralizado con evidencias              |
+| Comunicación         | Informa novedades a familiares                   | Debe responder las mismas preguntas varias veces              | Fatiga       | Panel familiar de solo lectura y notificaciones            |
+| Emergencia           | Busca antecedentes relevantes                    | El acceso manual consume tiempo crítico                       | Urgencia     | Resumen de emergencia exportable en PDF                    |
 
 ![Journey de la cuidadora](assets/images/ux/journey-caregiver.png)
 
@@ -867,13 +895,13 @@ _Figura 4. Journey Map de la enfermera o cuidadora._
 
 #### Familiar del adulto mayor
 
-| Etapa | Acción | Necesidad o dificultad | Emoción | Oportunidad para Vitalita |
-| --- | --- | --- | --- | --- |
-| Invitación | Recibe acceso de la cuidadora | Necesita confiar en el origen y alcance del acceso | Cautela | Registro mediante código de invitación y permisos explícitos |
-| Consulta diaria | Pregunta por el estado del adulto mayor | Depende de llamadas o mensajes sin contexto completo | Ansiedad | Dashboard actualizado de solo lectura |
-| Seguimiento clínico | Revisa citas, exámenes y medicación | La información histórica es difícil de comparar | Incertidumbre | Historial filtrable por fecha y categoría |
-| Cambio relevante | Espera aviso de una novedad | Puede enterarse tarde de un evento importante | Preocupación | Notificaciones dentro de la aplicación |
-| Emergencia | Comparte antecedentes con personal médico | Debe reunir datos desde varias fuentes | Urgencia | Resumen clínico consolidado y exportable |
+| Etapa               | Acción                                    | Necesidad o dificultad                               | Emoción       | Oportunidad para Vitalita                                    |
+| ------------------- | ----------------------------------------- | ---------------------------------------------------- | ------------- | ------------------------------------------------------------ |
+| Invitación          | Recibe acceso de la cuidadora             | Necesita confiar en el origen y alcance del acceso   | Cautela       | Registro mediante código de invitación y permisos explícitos |
+| Consulta diaria     | Pregunta por el estado del adulto mayor   | Depende de llamadas o mensajes sin contexto completo | Ansiedad      | Dashboard actualizado de solo lectura                        |
+| Seguimiento clínico | Revisa citas, exámenes y medicación       | La información histórica es difícil de comparar      | Incertidumbre | Historial filtrable por fecha y categoría                    |
+| Cambio relevante    | Espera aviso de una novedad               | Puede enterarse tarde de un evento importante        | Preocupación  | Notificaciones dentro de la aplicación                       |
+| Emergencia          | Comparte antecedentes con personal médico | Debe reunir datos desde varias fuentes               | Urgencia      | Resumen clínico consolidado y exportable                     |
 
 ![Journey del familiar](assets/images/ux/journey-family.png)
 
@@ -1022,7 +1050,7 @@ El presente glosario reúne los términos del dominio del cuidado del adulto may
 | TS07               | Proveer endpoints del panel e historial familiar                   | Como Developer, deseo disponer de endpoints de consulta del panel y del historial para integrar la experiencia del familiar.                                                  | **Escenario 1: Consulta autorizada**<br>**Given** un familiar con acceso activo envía un GET a `/api/v1/older-adults/{id}/history?type=exam&from=2026-09-01`<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con los registros filtrados.<br><br>**Escenario 2: Acceso no autorizado**<br>**Given** un familiar sin acceso activo solicita el historial de un adulto mayor<br>**When** la API procesa la solicitud<br>**Then** responde `403 Forbidden` sin devolver información.                                                                   | EP06    |
 | TS08               | Proveer endpoints de recordatorios, notificaciones y calendario    | Como Developer, deseo disponer de endpoints de recordatorios, notificaciones y calendario para integrar la planificación del cuidado.                                         | **Escenario 1: Recordatorio revisado**<br>**Given** una cuidadora envía un PATCH a `/api/v1/reminders/{id}` con estado revisado<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con la fecha de revisión.<br><br>**Escenario 2: Fecha inválida**<br>**Given** un cliente envía un POST a `/api/v1/reminders` con una fecha pasada<br>**When** la API procesa la solicitud<br>**Then** responde `400 Bad Request` con el detalle de la validación.                                                                                                   | EP06    |
 | TS09               | Proveer endpoints de planes y suscripciones                        | Como Developer, deseo disponer de endpoints de planes y suscripciones para integrar el modelo de monetización.                                                                | **Escenario 1: Consulta de planes**<br>**Given** un cliente envía un GET a `/api/v1/plans`<br>**When** la API procesa la solicitud<br>**Then** responde `200 OK` con los planes activos, sus precios y límites.<br><br>**Escenario 2: Plan inexistente**<br>**Given** una cuidadora envía un POST a `/api/v1/subscriptions` con un plan inexistente<br>**When** la API procesa la solicitud<br>**Then** responde `404 Not Found` sin crear la suscripción.                                                                                                                | EP06    |
-| TS10               | Proveer endpoints de pagos con la pasarela                         | Como Developer, deseo disponer de endpoints de pago con la pasarela para activar suscripciones.                                                                               | **Escenario 1: Pago aprobado**<br>**Given** una cuidadora con una suscripción pendiente envía un POST a `/api/v1/payments` con el token generado por Culqi<br>**When** la API realiza el cobro en Culqi con el monto del plan<br>**Then** responde `201 Created` con el pago aprobado y activa la suscripción.<br><br>**Escenario 2: Pago rechazado**<br>**Given** la pasarela rechaza el cobro<br>**When** la API procesa la respuesta<br>**Then** responde `402 Payment Required` con el mensaje de la pasarela, registra el pago rechazado y mantiene el plan vigente.                                                                                                             | EP06    |
+| TS10               | Proveer endpoints de pagos con la pasarela                         | Como Developer, deseo disponer de endpoints de pago con la pasarela para activar suscripciones.                                                                               | **Escenario 1: Pago aprobado**<br>**Given** una cuidadora con una suscripción pendiente envía un POST a `/api/v1/payments` con el token generado por Culqi<br>**When** la API realiza el cobro en Culqi con el monto del plan<br>**Then** responde `201 Created` con el pago aprobado y activa la suscripción.<br><br>**Escenario 2: Pago rechazado**<br>**Given** la pasarela rechaza el cobro<br>**When** la API procesa la respuesta<br>**Then** responde `402 Payment Required` con el mensaje de la pasarela, registra el pago rechazado y mantiene el plan vigente. | EP06    |
 
 ## 3.2. Impact Mapping
 
@@ -2078,13 +2106,13 @@ Vitalita API se publica en **Render** como servicio web a partir del `Dockerfile
 
 La configuración se define solo con variables de entorno de Render, nunca en el repositorio:
 
-| Variable | Propósito |
-| --- | --- |
-| `ConnectionStrings__DefaultConnection` | Conexión a TiDB Cloud con SSL obligatorio |
+| Variable                                                                 | Propósito                                              |
+| ------------------------------------------------------------------------ | ------------------------------------------------------ |
+| `ConnectionStrings__DefaultConnection`                                   | Conexión a TiDB Cloud con SSL obligatorio              |
 | `Authentication__Jwt__Secret` y `Authentication__Jwt__ExpirationMinutes` | Firma y vigencia de los tokens JWT (máximo 15 minutos) |
-| `Authentication__Admin__Email` y `Authentication__Admin__Password` | Cuenta administradora inicial |
-| `Cors__AllowedOrigins__0..n` | Orígenes autorizados (Web Application y entorno local) |
-| `Culqi__SecretKey` | Llave secreta de Culqi para el cobro de suscripciones |
+| `Authentication__Admin__Email` y `Authentication__Admin__Password`       | Cuenta administradora inicial                          |
+| `Cors__AllowedOrigins__0..n`                                             | Orígenes autorizados (Web Application y entorno local) |
+| `Culqi__SecretKey`                                                       | Llave secreta de Culqi para el cobro de suscripciones  |
 
 **Repository:** [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)  
 **Base URL:** [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1)  
@@ -2460,24 +2488,24 @@ La tabla reúne commits representativos y verificables de los repositorios [vita
 | vitalita-frontend | feature/app-configuration              | [20d03ae](https://github.com/Mobvite/vitalita-frontend/commit/20d03ae20376a0de0f64531b25cfe9c03dcec3ff) | feat(i18n): add i18n setup with english and spanish locales                                                                                                                                                                                                                                              | UPC-Skylar | 29/09/2026 | US39                         |
 | vitalita-frontend | feature/shared-layout                  | [9d66df1](https://github.com/Mobvite/vitalita-frontend/commit/9d66df127c0c768a0a926c8284629786e8b5af0c) | feat(shared): add header and footer                                                                                                                                                                                                                                                                      | UPC-Skylar | 29/09/2026 | US40                         |
 | vitalita-frontend | fix/iam-session-inactivity-timeout     | [6430154](https://github.com/Mobvite/vitalita-frontend/commit/643015421b04110cfd7e6e5e70832cb574828563) | fix(iam): expire sessions after 30 minutes of inactivity                                                                                                                                                                                                                                                 | UPC-Skylar | 05/10/2026 | US06                         |
-| langing-page | feature/landing-course-requirements | [06d27f6](https://github.com/Mobvite/langing-page/commit/06d27f6f7fb2b8e176bad68a5eb5ee64a8f22ea5) | fix(i18n): add missing translation attributes to all sections | Alice-keys | 2026-10-05 | US39 |
-| langing-page | feature/landing-course-requirements | [5e1d990](https://github.com/Mobvite/langing-page/commit/5e1d990f8dde955f3230d9150b403949ec03a512) | fix(footer): give placeholder links a real target | Alice-keys | 2026-10-05 | US40 |
-| langing-page | feature/landing-course-requirements | [f4a4d1c](https://github.com/Mobvite/langing-page/commit/f4a4d1c7b306d5852a92294df6c73c097a13188b) | feat: add product overview and call-to-action sections | Alice-keys | 2026-10-05 | US01, US02 |
-| langing-page | feature/landing-course-requirements | [07f4e65](https://github.com/Mobvite/langing-page/commit/07f4e656764d832edc8fb8d07578839a80e01aec) | fix(responsive): fix navbar wrapping and hero overflow | Alice-keys | 2026-10-05 | US01 |
-| langing-page | feature/landing-course-requirements | [98787fa](https://github.com/Mobvite/langing-page/commit/98787fa242eaf9b88b528e9133ce187dbb3a5395) | feat(i18n): highlight active language and remember the choice | Alice-keys | 2026-10-05 | US39 |
-| langing-page | feature/landing-course-requirements | [d3ac3ce](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f) | feat(legal): add bilingual terms and privacy policy content | Alice-keys | 2026-10-05 | US40 |
-| langing-page | feature/landing-course-requirements | [4e2e02e](https://github.com/Mobvite/langing-page/commit/4e2e02e12a0314051ffe674384fd614c45d7f2b1) | feat(cta): connect segment call-to-action to web application | Alice-keys | 2026-10-07 | US04 |
-| langing-page | feature/landing-course-requirements | [39aaf79](https://github.com/Mobvite/langing-page/commit/39aaf797677130c0a07475b649f69e9210c3454a) | fix(footer): point social media links to real profiles | Alice-keys | 2026-10-07 | US40 |
-| langing-page | feature/landing-course-requirements | [41f871b](https://github.com/Mobvite/langing-page/commit/41f871b4ca94369cd86b12039029d341f6dab606) | fix(i18n): set english as default language | Alice-keys | 2026-10-07 | US39 |
-| langing-page | feature/landing-course-requirements | [e1b9b86](https://github.com/Mobvite/langing-page/commit/e1b9b8612db461d24c3e4862ed02b9a369ecfcd1) | feat(product): add application screenshots gallery | Alice-keys | 2026-10-07 | US02 |
-| langing-page | feature/visual-consistency | [0f39675](https://github.com/Mobvite/langing-page/commit/0f396754e025439e0f63392630be2eea5ce43b76) | style(theme): align landing palette with web application tokens | Alice-keys | 2026-10-07 | US01 |
-| langing-page | feature/visual-consistency | [b1ff4fd](https://github.com/Mobvite/langing-page/commit/b1ff4fd3620b6cdb110fc52e9326fd0156773898) | fix(hero): redesign floating badges for readability | Alice-keys | 2026-10-07 | US01 |
-| langing-page | feature/visual-consistency | [bc7ae33](https://github.com/Mobvite/langing-page/commit/bc7ae33eedc23310fa059c50bc7160b7295a5e07) | style(team): enlarge member photos and add full-bleed carousel | Alice-keys | 2026-10-07 | US01 |
-| langing-page | feature/visual-consistency | [06f30f4](https://github.com/Mobvite/langing-page/commit/06f30f449d1be445f8abee53d5bc7dcab59c30c4) | feat(product): replace gallery placeholders with real app screenshots | Alice-keys | 2026-10-07 | US02 |
-| langing-page | feature/light-theme-3d-hero | [42abf4d](https://github.com/Mobvite/langing-page/commit/42abf4d25d4e41fab2703e56275187a2c04ca77a) | style(theme): migrate landing to light theme aligned with web app | Alice-keys | 2026-10-07 | US01 |
-| langing-page | feature/light-theme-3d-hero | [bc23528](https://github.com/Mobvite/langing-page/commit/bc235283f9e769eae123cc734d9a0a7be61a78da) | feat(hero): add three.js animated 3d scene | Alice-keys | 2026-10-07 | US01 |
-| langing-page | feature/pricing-alignment | [709b1e2](https://github.com/Mobvite/langing-page/commit/709b1e20868484eac06a5673e0304c9bfccd9487) | fix(content): replace faq and pricing placeholders with real content | Alice-keys | 2026-10-07 | US01, US03 |
-| langing-page | feature/pricing-alignment | [b067825](https://github.com/Mobvite/langing-page/commit/b067825cb9673857793553d769cdb250a11730d5) | fix(pricing): align landing plans with web application | Alice-keys | 2026-10-07 | US03 |
+| langing-page      | feature/landing-course-requirements    | [06d27f6](https://github.com/Mobvite/langing-page/commit/06d27f6f7fb2b8e176bad68a5eb5ee64a8f22ea5)      | fix(i18n): add missing translation attributes to all sections                                                                                                                                                                                                                                            | Alice-keys | 2026-10-05 | US39                         |
+| langing-page      | feature/landing-course-requirements    | [5e1d990](https://github.com/Mobvite/langing-page/commit/5e1d990f8dde955f3230d9150b403949ec03a512)      | fix(footer): give placeholder links a real target                                                                                                                                                                                                                                                        | Alice-keys | 2026-10-05 | US40                         |
+| langing-page      | feature/landing-course-requirements    | [f4a4d1c](https://github.com/Mobvite/langing-page/commit/f4a4d1c7b306d5852a92294df6c73c097a13188b)      | feat: add product overview and call-to-action sections                                                                                                                                                                                                                                                   | Alice-keys | 2026-10-05 | US01, US02                   |
+| langing-page      | feature/landing-course-requirements    | [07f4e65](https://github.com/Mobvite/langing-page/commit/07f4e656764d832edc8fb8d07578839a80e01aec)      | fix(responsive): fix navbar wrapping and hero overflow                                                                                                                                                                                                                                                   | Alice-keys | 2026-10-05 | US01                         |
+| langing-page      | feature/landing-course-requirements    | [98787fa](https://github.com/Mobvite/langing-page/commit/98787fa242eaf9b88b528e9133ce187dbb3a5395)      | feat(i18n): highlight active language and remember the choice                                                                                                                                                                                                                                            | Alice-keys | 2026-10-05 | US39                         |
+| langing-page      | feature/landing-course-requirements    | [d3ac3ce](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f)      | feat(legal): add bilingual terms and privacy policy content                                                                                                                                                                                                                                              | Alice-keys | 2026-10-05 | US40                         |
+| langing-page      | feature/landing-course-requirements    | [4e2e02e](https://github.com/Mobvite/langing-page/commit/4e2e02e12a0314051ffe674384fd614c45d7f2b1)      | feat(cta): connect segment call-to-action to web application                                                                                                                                                                                                                                             | Alice-keys | 2026-10-07 | US04                         |
+| langing-page      | feature/landing-course-requirements    | [39aaf79](https://github.com/Mobvite/langing-page/commit/39aaf797677130c0a07475b649f69e9210c3454a)      | fix(footer): point social media links to real profiles                                                                                                                                                                                                                                                   | Alice-keys | 2026-10-07 | US40                         |
+| langing-page      | feature/landing-course-requirements    | [41f871b](https://github.com/Mobvite/langing-page/commit/41f871b4ca94369cd86b12039029d341f6dab606)      | fix(i18n): set english as default language                                                                                                                                                                                                                                                               | Alice-keys | 2026-10-07 | US39                         |
+| langing-page      | feature/landing-course-requirements    | [e1b9b86](https://github.com/Mobvite/langing-page/commit/e1b9b8612db461d24c3e4862ed02b9a369ecfcd1)      | feat(product): add application screenshots gallery                                                                                                                                                                                                                                                       | Alice-keys | 2026-10-07 | US02                         |
+| langing-page      | feature/visual-consistency             | [0f39675](https://github.com/Mobvite/langing-page/commit/0f396754e025439e0f63392630be2eea5ce43b76)      | style(theme): align landing palette with web application tokens                                                                                                                                                                                                                                          | Alice-keys | 2026-10-07 | US01                         |
+| langing-page      | feature/visual-consistency             | [b1ff4fd](https://github.com/Mobvite/langing-page/commit/b1ff4fd3620b6cdb110fc52e9326fd0156773898)      | fix(hero): redesign floating badges for readability                                                                                                                                                                                                                                                      | Alice-keys | 2026-10-07 | US01                         |
+| langing-page      | feature/visual-consistency             | [bc7ae33](https://github.com/Mobvite/langing-page/commit/bc7ae33eedc23310fa059c50bc7160b7295a5e07)      | style(team): enlarge member photos and add full-bleed carousel                                                                                                                                                                                                                                           | Alice-keys | 2026-10-07 | US01                         |
+| langing-page      | feature/visual-consistency             | [06f30f4](https://github.com/Mobvite/langing-page/commit/06f30f449d1be445f8abee53d5bc7dcab59c30c4)      | feat(product): replace gallery placeholders with real app screenshots                                                                                                                                                                                                                                    | Alice-keys | 2026-10-07 | US02                         |
+| langing-page      | feature/light-theme-3d-hero            | [42abf4d](https://github.com/Mobvite/langing-page/commit/42abf4d25d4e41fab2703e56275187a2c04ca77a)      | style(theme): migrate landing to light theme aligned with web app                                                                                                                                                                                                                                        | Alice-keys | 2026-10-07 | US01                         |
+| langing-page      | feature/light-theme-3d-hero            | [bc23528](https://github.com/Mobvite/langing-page/commit/bc235283f9e769eae123cc734d9a0a7be61a78da)      | feat(hero): add three.js animated 3d scene                                                                                                                                                                                                                                                               | Alice-keys | 2026-10-07 | US01                         |
+| langing-page      | feature/pricing-alignment              | [709b1e2](https://github.com/Mobvite/langing-page/commit/709b1e20868484eac06a5673e0304c9bfccd9487)      | fix(content): replace faq and pricing placeholders with real content                                                                                                                                                                                                                                     | Alice-keys | 2026-10-07 | US01, US03                   |
+| langing-page      | feature/pricing-alignment              | [b067825](https://github.com/Mobvite/langing-page/commit/b067825cb9673857793553d769cdb250a11730d5)      | fix(pricing): align landing plans with web application                                                                                                                                                                                                                                                   | Alice-keys | 2026-10-07 | US03                         |
 
 Nota: los commits registrados bajo las identidades `UPC-Skylar` y `Jack Tello` corresponden a Jack Eddie Roque Tello, y los registrados bajo `Alice-keys` corresponden a Alicia Avril Navarro Chang.
 
@@ -2550,6 +2578,7 @@ _Figura 36. Panel familiar de solo lectura; evidencia de US22._
 _Figura 37. Visualización familiar de la información profesional de la cuidadora._
 
 Las historias que no poseen una captura exclusiva se respaldan mediante la evidencia de desarrollo y la integración observada en estos recorridos.
+
 ##### Landing Page
 
 ![Landing Page hero](assets/images/sprint-02/landing1.jpeg)
@@ -2669,11 +2698,11 @@ _Figura 52. Publicación del Landing Page tras la integración de las correccion
 
 **Resumen de productos desplegados**
 
-| Producto | Plataforma | Repositorio | URL desplegada |
-| --- | --- | --- | --- |
-| Landing Page | GitHub Pages | langing-page | https://mobvite.github.io/langing-page/ |
-| Web Application | Render | vitalita-frontend | https://vitalita-frontend.onrender.com |
-| API provisional | Render | vitalita-frontend | https://vitalita-fake-api.onrender.com/api/v1 |
+| Producto        | Plataforma   | Repositorio       | URL desplegada                                |
+| --------------- | ------------ | ----------------- | --------------------------------------------- |
+| Landing Page    | GitHub Pages | langing-page      | https://mobvite.github.io/langing-page/       |
+| Web Application | Render       | vitalita-frontend | https://vitalita-frontend.onrender.com        |
+| API provisional | Render       | vitalita-frontend | https://vitalita-fake-api.onrender.com/api/v1 |
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
@@ -2691,13 +2720,13 @@ El equipo trabajó con una separación por bounded contexts y revisiones cruzada
 
 La matriz de responsabilidades expresa coordinación funcional; la tabla siguiente registra evidencia de autoría en Git. Ambas vistas son complementarias y no deben confundirse.
 
-| **Team Member** | **Responsabilidad principal** | **Evidencia verificable** |
-| --- | --- | --- |
-| Paul Espinoza | Monitoring & Clinical Records; consolidación del informe | [`9025611`](https://github.com/Mobvite/Vitalita-Report/commit/9025611), [`c1211c0`](https://github.com/Mobvite/Vitalita-Report/commit/c1211c0) y [`45c22d0`](https://github.com/Mobvite/Vitalita-Report/commit/45c22d0) actualizan evidencias de Trello. |
-| Alicia Navarro | IAM & Shared Experience; Landing Page | [`d3ac3ce`](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f) incorpora contenido legal bilingüe en la versión desplegada. |
-| Jack Roque | Planning, Subscriptions & Integration; integración técnica | [`878de7e`](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) integra monitoreo y [`3e149ab`](https://github.com/Mobvite/Vitalita-Report/commit/3e149ab) corrige trazabilidad arquitectónica. |
-| Jorge Videla | Profiles & Family Access; evidencia de Sprint | [`a2eb39f`](https://github.com/Mobvite/Vitalita-Report/commit/a2eb39f) documenta las evidencias del Sprint 2. |
-| Gabriel Yanac | Assets, Dashboard & Emergency; diagramas | [`c82128e`](https://github.com/Mobvite/Vitalita-Report/commit/c82128e) y [`cf476bc`](https://github.com/Mobvite/Vitalita-Report/commit/cf476bc) corrigen diagramas generales. |
+| **Team Member** | **Responsabilidad principal**                              | **Evidencia verificable**                                                                                                                                                                                                                                |
+| --------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Paul Espinoza   | Monitoring & Clinical Records; consolidación del informe   | [`9025611`](https://github.com/Mobvite/Vitalita-Report/commit/9025611), [`c1211c0`](https://github.com/Mobvite/Vitalita-Report/commit/c1211c0) y [`45c22d0`](https://github.com/Mobvite/Vitalita-Report/commit/45c22d0) actualizan evidencias de Trello. |
+| Alicia Navarro  | IAM & Shared Experience; Landing Page                      | [`d3ac3ce`](https://github.com/Mobvite/langing-page/commit/d3ac3ceee8190766d906ad60676146873c49130f) incorpora contenido legal bilingüe en la versión desplegada.                                                                                        |
+| Jack Roque      | Planning, Subscriptions & Integration; integración técnica | [`878de7e`](https://github.com/Mobvite/vitalita-frontend/commit/878de7e48c6477dea69d8760eee46b792e66a02d) integra monitoreo y [`3e149ab`](https://github.com/Mobvite/Vitalita-Report/commit/3e149ab) corrige trazabilidad arquitectónica.                |
+| Jorge Videla    | Profiles & Family Access; evidencia de Sprint              | [`a2eb39f`](https://github.com/Mobvite/Vitalita-Report/commit/a2eb39f) documenta las evidencias del Sprint 2.                                                                                                                                            |
+| Gabriel Yanac   | Assets, Dashboard & Emergency; diagramas                   | [`c82128e`](https://github.com/Mobvite/Vitalita-Report/commit/c82128e) y [`cf476bc`](https://github.com/Mobvite/Vitalita-Report/commit/cf476bc) corrigen diagramas generales.                                                                            |
 
 ### 5.2.3. Sprint 3
 
@@ -2705,21 +2734,21 @@ El Sprint 3 se enfocó en reemplazar progresivamente la API provisional por el b
 
 #### 5.2.3.1. Sprint Planning 3
 
-| Campo | Detalle |
-| --- | --- |
-| Sprint | Sprint 3 |
-| Fecha de inicio | 06/11/2026 |
-| Fecha de cierre | 12/11/2026 |
-| Hora | 08:00 PM |
-| Lugar | Reunión virtual vía Google Meet |
-| Prepared By | Equipo Vitalita |
-| Participantes | Paul Espinoza, Alicia Navarro, Jack Roque, Jorge Videla y Gabriel Yanac |
-| Sprint 2 Review Summary | Se dejó una primera versión funcional del frontend y una API provisional basada en JSON Server, con los flujos principales navegables. |
+| Campo                          | Detalle                                                                                                                                                                                                  |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sprint                         | Sprint 3                                                                                                                                                                                                 |
+| Fecha de inicio                | 06/11/2026                                                                                                                                                                                               |
+| Fecha de cierre                | 12/11/2026                                                                                                                                                                                               |
+| Hora                           | 08:00 PM                                                                                                                                                                                                 |
+| Lugar                          | Reunión virtual vía Google Meet                                                                                                                                                                          |
+| Prepared By                    | Equipo Vitalita                                                                                                                                                                                          |
+| Participantes                  | Paul Espinoza, Alicia Navarro, Jack Roque, Jorge Videla y Gabriel Yanac                                                                                                                                  |
+| Sprint 2 Review Summary        | Se dejó una primera versión funcional del frontend y una API provisional basada en JSON Server, con los flujos principales navegables.                                                                   |
 | Sprint 2 Retrospective Summary | El equipo identificó la necesidad de sustituir progresivamente la API provisional, centralizar reglas de negocio en un backend persistente y mejorar la trazabilidad entre historias, commits y pruebas. |
-| Sprint 3 Goal | Implementar los contextos IAM, Profiles, Family Access y Monitoring del backend real, con persistencia MySQL, autorización, pruebas automatizadas y documentación OpenAPI. |
-| Sprint 3 Velocity | **34 Story Points** |
-| Sum of Story Points | **34 Story Points** |
-| Resultado esperado | API REST local funcional, con migraciones, políticas de acceso, pruebas, scripts HTTP y Swagger disponible en `http://localhost:5240/swagger`. |
+| Sprint 3 Goal                  | Implementar los contextos IAM, Profiles, Family Access y Monitoring del backend real, con persistencia MySQL, autorización, pruebas automatizadas y documentación OpenAPI.                               |
+| Sprint 3 Velocity              | **34 Story Points**                                                                                                                                                                                      |
+| Sum of Story Points            | **34 Story Points**                                                                                                                                                                                      |
+| Resultado esperado             | API REST local funcional, con migraciones, políticas de acceso, pruebas, scripts HTTP y Swagger disponible en `http://localhost:5240/swagger`.                                                           |
 
 El objetivo se dividió en quince work items técnicos para mantener una granularidad suficiente de seguimiento. La integración con el frontend se mantuvo como actividad progresiva, porque la API provisional aún existe como compatibilidad durante la transición.
 
@@ -2727,71 +2756,71 @@ El objetivo se dividió en quince work items técnicos para mantener una granula
 
 La organización del Sprint 3 se realizó por bounded contexts y capacidades transversales. La matriz siguiente representa responsabilidades de planificación; la autoría efectiva se verifica por separado mediante Git.
 
-| Bounded context / aspecto | Líder de planificación | Colaboradores | Resultado esperado |
-| --- | --- | --- | --- |
-| IAM y autenticación | Alicia Navarro | Jack Roque, Paul Espinoza | Sign-up, sign-in, JWT, claims, usuario actual y refresh. |
-| Users | Jack Roque | Alicia Navarro, Gabriel Yanac | Consulta pública por correo y operaciones protegidas de usuarios. |
-| Profiles | Jorge Videla | Alicia Navarro, Gabriel Yanac | Perfiles de cuidador y familiar, adultos mayores y reglas de ownership. |
-| Family Access | Jorge Videla | Paul Espinoza, Jack Roque | Invitaciones, aceptación, revocación y acceso de lectura. |
-| Monitoring | Paul Espinoza | Jorge Videla, Jack Roque | Reportes diarios, signos vitales y medicamentos. |
-| Persistencia y migraciones | Jack Roque | Gabriel Yanac, Jorge Videla | Entity Framework Core, MySQL, repositorios y migraciones. |
-| Pruebas y calidad | Gabriel Yanac | Paul Espinoza, Alicia Navarro | Pruebas de dominio, servicios, políticas e integración. |
-| Documentación y Swagger | Jorge Videla | Paul Espinoza, Jack Roque | OpenAPI, ejemplos HTTP, scripts y localización. |
-| Integración frontend/backend | Equipo Vitalita | Todos los integrantes | Sustitución gradual del API provisional mediante contratos compatibles. |
+| Bounded context / aspecto    | Líder de planificación | Colaboradores                 | Resultado esperado                                                      |
+| ---------------------------- | ---------------------- | ----------------------------- | ----------------------------------------------------------------------- |
+| IAM y autenticación          | Alicia Navarro         | Jack Roque, Paul Espinoza     | Sign-up, sign-in, JWT, claims, usuario actual y refresh.                |
+| Users                        | Jack Roque             | Alicia Navarro, Gabriel Yanac | Consulta pública por correo y operaciones protegidas de usuarios.       |
+| Profiles                     | Jorge Videla           | Alicia Navarro, Gabriel Yanac | Perfiles de cuidador y familiar, adultos mayores y reglas de ownership. |
+| Family Access                | Jorge Videla           | Paul Espinoza, Jack Roque     | Invitaciones, aceptación, revocación y acceso de lectura.               |
+| Monitoring                   | Paul Espinoza          | Jorge Videla, Jack Roque      | Reportes diarios, signos vitales y medicamentos.                        |
+| Persistencia y migraciones   | Jack Roque             | Gabriel Yanac, Jorge Videla   | Entity Framework Core, MySQL, repositorios y migraciones.               |
+| Pruebas y calidad            | Gabriel Yanac          | Paul Espinoza, Alicia Navarro | Pruebas de dominio, servicios, políticas e integración.                 |
+| Documentación y Swagger      | Jorge Videla           | Paul Espinoza, Jack Roque     | OpenAPI, ejemplos HTTP, scripts y localización.                         |
+| Integración frontend/backend | Equipo Vitalita        | Todos los integrantes         | Sustitución gradual del API provisional mediante contratos compatibles. |
 
 La asignación anterior expresa liderazgo colaborativo para el Sprint. No se presenta como una lista de autores de código: en el historial disponible, la implementación del backend y las integraciones de ramas corresponden a Jack Roque, que figura en Git como `UPC-Skylar` y `Jack Tello`.
 
-| Integrante / autor Git | Evidencia verificable | Alcance observado |
-| --- | --- | --- |
+| Integrante / autor Git                   | Evidencia verificable                                                                                                                  | Alcance observado                                                                                                                             |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | Jack Roque (`UPC-Skylar` / `Jack Tello`) | Commits de IAM, Profiles, Monitoring, pruebas y documentación en `origin/develop`; merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Implementación principal de dominios, servicios, persistencia, controladores y pruebas, e integración de ramas de IAM, Profiles y Monitoring. |
-| Equipo Vitalita | Matriz de planificación, contratos y revisión del informe. | Coordinación de responsabilidades y preparación de la integración frontend. |
+| Equipo Vitalita                          | Matriz de planificación, contratos y revisión del informe.                                                                             | Coordinación de responsabilidades y preparación de la integración frontend.                                                                   |
 
 #### 5.2.3.3. Sprint Backlog 3
 
 El backlog se reconstruyó a partir de los módulos, commits, scripts y pruebas presentes en el backend. Las estimaciones de horas y Story Points corresponden a la planificación del Sprint y se mantienen consistentes con la velocidad comprometida.
 
-| Work-Item ID | Task Description | Estimation (SP / Hours) | Assigned To | Status |
-|---|---|---|---|---|
-| ST03-01 | Configurar la fundación de la API, solución, entorno local y MySQL. | 2 SP / 3 h | Paul Espinoza | Done |
-| ST03-02 | Implementar sign-up, sign-in, hashing y emisión de JWT. | 3 SP / 5 h | Alicia Navarro | Done |
-| ST03-03 | Implementar usuario actual, refresh y búsqueda de usuarios. | 2 SP / 3 h | Jack Roque | Done |
-| ST03-04 | Implementar Profiles: cuidadores, familiares y adultos mayores. | 3 SP / 5 h | Jorge Videla | Done |
-| ST03-05 | Implementar Family Access y la facade de Profiles. | 2 SP / 3 h | Jorge Videla | Done |
-| ST03-06 | Crear agregados y reglas de dominio de Monitoring. | 3 SP / 6 h | Gabriel Yanac | Done |
-| ST03-07 | Implementar servicios de aplicación y políticas de acceso. | 3 SP / 5 h | Paul Espinoza | Done |
-| ST03-08 | Configurar persistencia, repositorios y migración `AddMonitoring`. | 3 SP / 7 h | Alicia Navarro | Done |
-| ST03-09 | Exponer controladores REST y recursos de Monitoring. | 3 SP / 6 h | Jack Roque | Done |
-| ST03-10 | Incorporar validaciones y errores localizados `application/problem+json`. | 2 SP / 4 h | Gabriel Yanac | Done |
-| ST03-11 | Configurar OpenAPI, Swagger UI y esquema Bearer. | 1 SP / 2 h | Paul Espinoza | Done |
-| ST03-12 | Documentar ejemplos HTTP y scripts reproducibles. | 1 SP / 2 h | Jack Roque | Done |
-| ST03-13 | Implementar pruebas de dominio, servicios y políticas. | 3 SP / 4 h | Gabriel Yanac | Done |
-| ST03-14 | Ejecutar pruebas de integración y validación smoke local. | 2 SP / 4 h | Alicia Navarro | Done |
-| ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | 1 SP / 3 h | Jorge Videla | In progress |
-| **Total** | | **34 SP / 62 h** | | |
+| ID        | Technical story / work item                                               | Evidencia                                   | Estado      |        SP |    Horas |
+| --------- | ------------------------------------------------------------------------- | ------------------------------------------- | ----------- | --------: | -------: |
+| ST03-01   | Configurar la fundación de la API, solución, entorno local y MySQL.       | `README.md`, `Vitalita.sln`                 | Done        |         2 |        3 |
+| ST03-02   | Implementar sign-up, sign-in, hashing y emisión de JWT.                   | `5308019`, `29bde73`                        | Done        |         3 |        5 |
+| ST03-03   | Implementar usuario actual, refresh y búsqueda de usuarios.               | `7ccddcd`, `29bde73`, `a36857e`             | Done        |         2 |        3 |
+| ST03-04   | Implementar Profiles: cuidadores, familiares y adultos mayores.           | `0b1df83`, `5b54369`                        | Done        |         3 |        5 |
+| ST03-05   | Implementar Family Access y la facade de Profiles.                        | `940321f`, `4ab611e`                        | Done        |         2 |        3 |
+| ST03-06   | Crear agregados y reglas de dominio de Monitoring.                        | `36048a1`                                   | Done        |         3 |        6 |
+| ST03-07   | Implementar servicios de aplicación y políticas de acceso.                | `c9bb446`                                   | Done        |         3 |        5 |
+| ST03-08   | Configurar persistencia, repositorios y migración `AddMonitoring`.        | `58d92a0`, `bea0979`                        | Done        |         3 |        7 |
+| ST03-09   | Exponer controladores REST y recursos de Monitoring.                      | `ab5405c`                                   | Done        |         3 |        6 |
+| ST03-10   | Incorporar validaciones y errores localizados `application/problem+json`. | `81d52ce`, `ab5405c`                        | Done        |         2 |        4 |
+| ST03-11   | Configurar OpenAPI, Swagger UI y esquema Bearer.                          | `5ab46f9`, `a36857e`                        | Done        |         1 |        2 |
+| ST03-12   | Documentar ejemplos HTTP y scripts reproducibles.                         | `387a513`, `43e6c95`                        | Done        |         1 |        2 |
+| ST03-13   | Implementar pruebas de dominio, servicios y políticas.                    | `c0c3c66`, `6654ca7`, `3f4df20`             | Done        |         3 |        4 |
+| ST03-14   | Ejecutar pruebas de integración y validación smoke local.                 | `Vitalita.API.IntegrationTests`             | Done        |         2 |        4 |
+| ST03-15   | Preparar la sustitución progresiva del API provisional en frontend.       | Contratos REST y configuración del frontend | In progress |         1 |        3 |
+| **Total** |                                                                           |                                             |             | **34 SP** | **62 h** |
 
-![Sprint 3 trello board](assets/images/sprint-03/trello-board-sprint-3.png)
+No existe evidencia de un tablero real del Sprint 3 en este repositorio; por ello se conserva esta reconstrucción documental y no se incorpora una captura de tablero.
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
 La tabla contiene commits verificables en `Mobvite/vitalita-backend`, rama `develop`, consultados desde `origin/develop`.
 
-| Repositorio | Rama | Commit | Mensaje | Autor | Fecha | Alcance |
-| --- | --- | --- | --- | --- | --- | --- |
-| vitalita-backend | develop | [0b1df83](https://github.com/Mobvite/vitalita-backend/commit/0b1df83) | `feat(profiles): add domain model` | UPC-Skylar | 11/11/2026 | Modelo de dominio de Profiles. |
-| vitalita-backend | develop | [5b54369](https://github.com/Mobvite/vitalita-backend/commit/5b54369) | `feat(profiles): add rest controllers, resources and localization` | UPC-Skylar | 11/11/2026 | Controladores y recursos de Profiles. |
-| vitalita-backend | develop | [387a513](https://github.com/Mobvite/vitalita-backend/commit/387a513) | `docs(profiles): add http samples, flow script and profiles rules` | UPC-Skylar | 11/11/2026 | Ejemplos HTTP y flujo de Profiles. |
-| vitalita-backend | develop | [6654ca7](https://github.com/Mobvite/vitalita-backend/commit/6654ca7) | `test(profiles): add domain, policy, service and facade tests` | UPC-Skylar | 11/11/2026 | Pruebas del bounded context Profiles. |
-| vitalita-backend | develop | [29bde73](https://github.com/Mobvite/vitalita-backend/commit/29bde73) | `feat(iam): add me and refresh authentication endpoints` | UPC-Skylar | 11/11/2026 | Endpoints de autenticación complementarios. |
-| vitalita-backend | develop | [ac96e5f](https://github.com/Mobvite/vitalita-backend/commit/ac96e5f) | `test(iam): add current user and token refresh tests` | UPC-Skylar | 11/11/2026 | Pruebas de `me` y refresh. |
-| vitalita-backend | develop | [a36857e](https://github.com/Mobvite/vitalita-backend/commit/a36857e) | `docs(iam): document me and refresh endpoints` | UPC-Skylar | 11/11/2026 | Documentación de autenticación. |
-| vitalita-backend | develop | [36048a1](https://github.com/Mobvite/vitalita-backend/commit/36048a1) | `feat(monitoring): add domain model` | UPC-Skylar | 11/11/2026 | Agregados `DailyReport`, `VitalSign` y `Medication`. |
-| vitalita-backend | develop | [c9bb446](https://github.com/Mobvite/vitalita-backend/commit/c9bb446) | `feat(monitoring): add application services and access policy` | UPC-Skylar | 11/11/2026 | Servicios y autorización. |
-| vitalita-backend | develop | [58d92a0](https://github.com/Mobvite/vitalita-backend/commit/58d92a0) | `feat(monitoring): add persistence configuration and repositories` | UPC-Skylar | 11/11/2026 | Persistencia y repositorios. |
-| vitalita-backend | develop | [ab5405c](https://github.com/Mobvite/vitalita-backend/commit/ab5405c) | `feat(monitoring): add rest controllers, resources and localization` | UPC-Skylar | 11/11/2026 | Controladores y respuestas localizadas. |
-| vitalita-backend | develop | [bea0979](https://github.com/Mobvite/vitalita-backend/commit/bea0979) | `feat(monitoring): add AddMonitoring migration` | UPC-Skylar | 11/11/2026 | Migración de Monitoring. |
-| vitalita-backend | develop | [3f4df20](https://github.com/Mobvite/vitalita-backend/commit/3f4df20) | `test(monitoring): add domain, policy and service tests` | UPC-Skylar | 11/11/2026 | Pruebas de Monitoring. |
-| vitalita-backend | develop | [43e6c95](https://github.com/Mobvite/vitalita-backend/commit/43e6c95) | `docs(monitoring): add http samples, flow script and monitoring rules` | UPC-Skylar | 11/11/2026 | Scripts y reglas de Monitoring. |
-| vitalita-backend | develop | [dcfe6f0](https://github.com/Mobvite/vitalita-backend/commit/dcfe6f0) | Merge pull request `feature/monitoring` | Jack Tello | 11/11/2026 | Integración del incremento en `develop`. |
+| Repositorio      | Rama    | Commit                                                                | Mensaje                                                                | Autor      | Fecha      | Alcance                                              |
+| ---------------- | ------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------- | ---------- | ---------------------------------------------------- |
+| vitalita-backend | develop | [0b1df83](https://github.com/Mobvite/vitalita-backend/commit/0b1df83) | `feat(profiles): add domain model`                                     | UPC-Skylar | 11/11/2026 | Modelo de dominio de Profiles.                       |
+| vitalita-backend | develop | [5b54369](https://github.com/Mobvite/vitalita-backend/commit/5b54369) | `feat(profiles): add rest controllers, resources and localization`     | UPC-Skylar | 11/11/2026 | Controladores y recursos de Profiles.                |
+| vitalita-backend | develop | [387a513](https://github.com/Mobvite/vitalita-backend/commit/387a513) | `docs(profiles): add http samples, flow script and profiles rules`     | UPC-Skylar | 11/11/2026 | Ejemplos HTTP y flujo de Profiles.                   |
+| vitalita-backend | develop | [6654ca7](https://github.com/Mobvite/vitalita-backend/commit/6654ca7) | `test(profiles): add domain, policy, service and facade tests`         | UPC-Skylar | 11/11/2026 | Pruebas del bounded context Profiles.                |
+| vitalita-backend | develop | [29bde73](https://github.com/Mobvite/vitalita-backend/commit/29bde73) | `feat(iam): add me and refresh authentication endpoints`               | UPC-Skylar | 11/11/2026 | Endpoints de autenticación complementarios.          |
+| vitalita-backend | develop | [ac96e5f](https://github.com/Mobvite/vitalita-backend/commit/ac96e5f) | `test(iam): add current user and token refresh tests`                  | UPC-Skylar | 11/11/2026 | Pruebas de `me` y refresh.                           |
+| vitalita-backend | develop | [a36857e](https://github.com/Mobvite/vitalita-backend/commit/a36857e) | `docs(iam): document me and refresh endpoints`                         | UPC-Skylar | 11/11/2026 | Documentación de autenticación.                      |
+| vitalita-backend | develop | [36048a1](https://github.com/Mobvite/vitalita-backend/commit/36048a1) | `feat(monitoring): add domain model`                                   | UPC-Skylar | 11/11/2026 | Agregados `DailyReport`, `VitalSign` y `Medication`. |
+| vitalita-backend | develop | [c9bb446](https://github.com/Mobvite/vitalita-backend/commit/c9bb446) | `feat(monitoring): add application services and access policy`         | UPC-Skylar | 11/11/2026 | Servicios y autorización.                            |
+| vitalita-backend | develop | [58d92a0](https://github.com/Mobvite/vitalita-backend/commit/58d92a0) | `feat(monitoring): add persistence configuration and repositories`     | UPC-Skylar | 11/11/2026 | Persistencia y repositorios.                         |
+| vitalita-backend | develop | [ab5405c](https://github.com/Mobvite/vitalita-backend/commit/ab5405c) | `feat(monitoring): add rest controllers, resources and localization`   | UPC-Skylar | 11/11/2026 | Controladores y respuestas localizadas.              |
+| vitalita-backend | develop | [bea0979](https://github.com/Mobvite/vitalita-backend/commit/bea0979) | `feat(monitoring): add AddMonitoring migration`                        | UPC-Skylar | 11/11/2026 | Migración de Monitoring.                             |
+| vitalita-backend | develop | [3f4df20](https://github.com/Mobvite/vitalita-backend/commit/3f4df20) | `test(monitoring): add domain, policy and service tests`               | UPC-Skylar | 11/11/2026 | Pruebas de Monitoring.                               |
+| vitalita-backend | develop | [43e6c95](https://github.com/Mobvite/vitalita-backend/commit/43e6c95) | `docs(monitoring): add http samples, flow script and monitoring rules` | UPC-Skylar | 11/11/2026 | Scripts y reglas de Monitoring.                      |
+| vitalita-backend | develop | [dcfe6f0](https://github.com/Mobvite/vitalita-backend/commit/dcfe6f0) | Merge pull request `feature/monitoring`                                | Jack Tello | 11/11/2026 | Integración del incremento en `develop`.             |
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
@@ -2799,23 +2828,23 @@ Al término del Sprint 3, el backend local se validó con una instancia MySQL ai
 
 **Arquitectura implementada:**
 
-| Capa / bounded context | Responsabilidad | Evidencia |
-| --- | --- | --- |
-| Shared Kernel | Configuración, claims, localización, `ProblemDetails` y utilidades comunes. | `Vitalita.Shared`, pruebas compartidas y respuestas `application/problem+json`. |
-| IAM | Usuarios, roles, estados, sign-up, sign-in, usuario actual y refresh. | Endpoints de Authentication y Users, JWT Bearer. |
-| Profiles | Cuidadores, familiares, adultos mayores y acceso familiar. | `IProfilesContextFacade`, reglas de ownership y migración de Profiles. |
-| Monitoring | Reportes diarios, signos vitales y medicamentos. | Agregados, servicios, repositorios, controladores y migración `AddMonitoring`. |
-| API | Adaptadores HTTP, recursos, validaciones y documentación OpenAPI. | `Vitalita.API`, Swagger UI y `Vitalita.API.http`. |
+| Capa / bounded context | Responsabilidad                                                             | Evidencia                                                                       |
+| ---------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Shared Kernel          | Configuración, claims, localización, `ProblemDetails` y utilidades comunes. | `Vitalita.Shared`, pruebas compartidas y respuestas `application/problem+json`. |
+| IAM                    | Usuarios, roles, estados, sign-up, sign-in, usuario actual y refresh.       | Endpoints de Authentication y Users, JWT Bearer.                                |
+| Profiles               | Cuidadores, familiares, adultos mayores y acceso familiar.                  | `IProfilesContextFacade`, reglas de ownership y migración de Profiles.          |
+| Monitoring             | Reportes diarios, signos vitales y medicamentos.                            | Agregados, servicios, repositorios, controladores y migración `AddMonitoring`.  |
+| API                    | Adaptadores HTTP, recursos, validaciones y documentación OpenAPI.           | `Vitalita.API`, Swagger UI y `Vitalita.API.http`.                               |
 
 **Mapa de recursos documentados:**
 
-| Bounded context | Recursos | Operaciones principales |
-| --- | --- | --- |
-| Authentication | `authentication` | Sign-up, sign-in, `me` y refresh. |
-| Users | `users` | Consulta pública por correo, lista protegida, creación, actualización y desactivación lógica. |
-| Profiles | `caregiver-profiles`, `family-member-profiles`, `older-adults` | GET, GET por id, POST y PUT. |
-| Family Access | `family-access` | Consulta pública por código, invitación, aceptación, actualización y revocación. |
-| Monitoring | `daily-reports`, `vital-signs`, `medications` | Listado, consulta individual, creación y actualización/desactivación. |
+| Bounded context | Recursos                                                       | Operaciones principales                                                                       |
+| --------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Authentication  | `authentication`                                               | Sign-up, sign-in, `me` y refresh.                                                             |
+| Users           | `users`                                                        | Consulta pública por correo, lista protegida, creación, actualización y desactivación lógica. |
+| Profiles        | `caregiver-profiles`, `family-member-profiles`, `older-adults` | GET, GET por id, POST y PUT.                                                                  |
+| Family Access   | `family-access`                                                | Consulta pública por código, invitación, aceptación, actualización y revocación.              |
+| Monitoring      | `daily-reports`, `vital-signs`, `medications`                  | Listado, consulta individual, creación y actualización/desactivación.                         |
 
 **Evidencia visual disponible:**
 
@@ -2859,45 +2888,45 @@ _Evidencia visual adicional 3. Respuesta `401 Unauthorized` al consultar adultos
 
 La API utiliza rutas `api/v1/<kebab-case-plural>`, JSON en `camelCase`, enums como strings y respuestas de error compatibles con RFC 7807 mediante `application/problem+json`.
 
-| Bounded context | Endpoint | Método(s) | Descripción |
-| --- | --- | --- | --- |
-| Authentication | `/api/v1/authentication/sign-up` | POST | Registrar una cuenta Caregiver o FamilyMember. |
-| Authentication | `/api/v1/authentication/sign-in` | POST | Autenticar y devolver un JWT. |
-| Authentication | `/api/v1/authentication/me` | GET | Obtener el usuario asociado al token. |
-| Authentication | `/api/v1/authentication/refresh` | POST | Renovar un token válido. |
-| Users | `/api/v1/users` | GET, POST | Buscar usuarios por correo o administrar usuarios autenticados. |
-| Users | `/api/v1/users/{id}` | GET, PUT, DELETE | Consultar, actualizar o desactivar lógicamente un usuario. |
-| Profiles | `/api/v1/caregiver-profiles` | GET, POST | Listar o crear perfiles de cuidador. |
-| Profiles | `/api/v1/caregiver-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de cuidador. |
-| Profiles | `/api/v1/family-member-profiles` | GET, POST | Listar o crear perfiles de familiar. |
-| Profiles | `/api/v1/family-member-profiles/{id}` | GET, PUT | Consultar o actualizar un perfil de familiar. |
-| Profiles | `/api/v1/older-adults` | GET, POST | Listar o registrar adultos mayores. |
-| Profiles | `/api/v1/older-adults/{id}` | GET, PUT | Consultar o actualizar un adulto mayor. |
-| Family Access | `/api/v1/family-access` | GET, POST | Buscar invitaciones o invitar a un familiar. |
-| Family Access | `/api/v1/family-access/{id}` | GET, PUT | Consultar, aceptar, actualizar o revocar un acceso. |
-| Monitoring | `/api/v1/daily-reports` | GET, POST | Listar o registrar reportes diarios. |
-| Monitoring | `/api/v1/daily-reports/{id}` | GET, PUT | Consultar o actualizar un reporte. |
-| Monitoring | `/api/v1/vital-signs` | GET, POST | Listar o registrar signos vitales. |
-| Monitoring | `/api/v1/vital-signs/{id}` | GET, PUT | Consultar o corregir un signo vital. |
-| Monitoring | `/api/v1/medications` | GET, POST | Listar o registrar medicamentos. |
-| Monitoring | `/api/v1/medications/{id}` | GET, PUT | Consultar, actualizar o desactivar un medicamento. |
+| Bounded context | Endpoint                              | Método(s)        | Descripción                                                     |
+| --------------- | ------------------------------------- | ---------------- | --------------------------------------------------------------- |
+| Authentication  | `/api/v1/authentication/sign-up`      | POST             | Registrar una cuenta Caregiver o FamilyMember.                  |
+| Authentication  | `/api/v1/authentication/sign-in`      | POST             | Autenticar y devolver un JWT.                                   |
+| Authentication  | `/api/v1/authentication/me`           | GET              | Obtener el usuario asociado al token.                           |
+| Authentication  | `/api/v1/authentication/refresh`      | POST             | Renovar un token válido.                                        |
+| Users           | `/api/v1/users`                       | GET, POST        | Buscar usuarios por correo o administrar usuarios autenticados. |
+| Users           | `/api/v1/users/{id}`                  | GET, PUT, DELETE | Consultar, actualizar o desactivar lógicamente un usuario.      |
+| Profiles        | `/api/v1/caregiver-profiles`          | GET, POST        | Listar o crear perfiles de cuidador.                            |
+| Profiles        | `/api/v1/caregiver-profiles/{id}`     | GET, PUT         | Consultar o actualizar un perfil de cuidador.                   |
+| Profiles        | `/api/v1/family-member-profiles`      | GET, POST        | Listar o crear perfiles de familiar.                            |
+| Profiles        | `/api/v1/family-member-profiles/{id}` | GET, PUT         | Consultar o actualizar un perfil de familiar.                   |
+| Profiles        | `/api/v1/older-adults`                | GET, POST        | Listar o registrar adultos mayores.                             |
+| Profiles        | `/api/v1/older-adults/{id}`           | GET, PUT         | Consultar o actualizar un adulto mayor.                         |
+| Family Access   | `/api/v1/family-access`               | GET, POST        | Buscar invitaciones o invitar a un familiar.                    |
+| Family Access   | `/api/v1/family-access/{id}`          | GET, PUT         | Consultar, aceptar, actualizar o revocar un acceso.             |
+| Monitoring      | `/api/v1/daily-reports`               | GET, POST        | Listar o registrar reportes diarios.                            |
+| Monitoring      | `/api/v1/daily-reports/{id}`          | GET, PUT         | Consultar o actualizar un reporte.                              |
+| Monitoring      | `/api/v1/vital-signs`                 | GET, POST        | Listar o registrar signos vitales.                              |
+| Monitoring      | `/api/v1/vital-signs/{id}`            | GET, PUT         | Consultar o corregir un signo vital.                            |
+| Monitoring      | `/api/v1/medications`                 | GET, POST        | Listar o registrar medicamentos.                                |
+| Monitoring      | `/api/v1/medications/{id}`            | GET, PUT         | Consultar, actualizar o desactivar un medicamento.              |
 
-| Elemento técnico | Referencia |
-| --- | --- |
-| API pública | [https://vitalita-api.onrender.com](https://vitalita-api.onrender.com) |
-| Health check público | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) |
-| Scalar público | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| Elemento técnico     | Referencia                                                                                             |
+| -------------------- | ------------------------------------------------------------------------------------------------------ |
+| API pública          | [https://vitalita-api.onrender.com](https://vitalita-api.onrender.com)                                 |
+| Health check público | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health)                   |
+| Scalar público       | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)                   |
 | OpenAPI JSON público | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
-| API REST pública | `https://vitalita-api.onrender.com/api/v1` |
-| Swagger UI | [http://localhost:5240/swagger](http://localhost:5240/swagger) |
-| OpenAPI JSON | [http://localhost:5240/swagger/v1/swagger.json](http://localhost:5240/swagger/v1/swagger.json) |
-| API base local | `http://localhost:5240/api/v1` |
-| Ejemplos HTTP | `Vitalita.API/Vitalita.API.http` |
-| Flujo de Profiles | `scripts/profiles-flow.sh` |
-| Flujo de Monitoring | `scripts/monitoring-flow.sh` |
-| Autenticación | `Authorization: Bearer <token>` |
-| Localización | `Accept-Language: es` o `en` |
-| Errores | `application/problem+json` con extensión `message` |
+| API REST pública     | `https://vitalita-api.onrender.com/api/v1`                                                             |
+| Swagger UI           | [http://localhost:5240/swagger](http://localhost:5240/swagger)                                         |
+| OpenAPI JSON         | [http://localhost:5240/swagger/v1/swagger.json](http://localhost:5240/swagger/v1/swagger.json)         |
+| API base local       | `http://localhost:5240/api/v1`                                                                         |
+| Ejemplos HTTP        | `Vitalita.API/Vitalita.API.http`                                                                       |
+| Flujo de Profiles    | `scripts/profiles-flow.sh`                                                                             |
+| Flujo de Monitoring  | `scripts/monitoring-flow.sh`                                                                           |
+| Autenticación        | `Authorization: Bearer <token>`                                                                        |
+| Localización         | `Accept-Language: es` o `en`                                                                           |
+| Errores              | `application/problem+json` con extensión `message`                                                     |
 
 _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
 
@@ -2905,17 +2934,17 @@ El backend usa `IProfilesContextFacade` como ACL para que Monitoring consulte ow
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-| Producto | Plataforma | URL | Estado |
-| --- | --- | --- | --- |
-| Backend ASP.NET Core | Render | [vitalita-api.onrender.com](https://vitalita-api.onrender.com) | Publicado desde `origin/main` |
-| Health check | Render | [vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) | Verificado con HTTP `200` |
-| Scalar | Render | [vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) | Publicado |
-| OpenAPI JSON | Render | [vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado |
-| Persistencia | TiDB Cloud Starter | Instancia `vitalita`, AWS Oregon (`us-west-2`) | Activa y compatible con MySQL |
-| Backend ASP.NET Core (desarrollo) | Entorno local | `http://localhost:5240` | Verificado localmente |
-| Frontend Web Application | Render | [vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) | Publicado |
-| API provisional del frontend | Render | [vitalita-fake-api.onrender.com/api/v1/older-adults](https://vitalita-fake-api.onrender.com/api/v1/older-adults) | Publicada; se conserva durante la integración progresiva |
-| Landing Page | GitHub Pages | [mobvite.github.io/langing-page](https://mobvite.github.io/langing-page/) | Publicado |
+| Producto                          | Plataforma         | URL                                                                                                              | Estado                                                   |
+| --------------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| Backend ASP.NET Core              | Render             | [vitalita-api.onrender.com](https://vitalita-api.onrender.com)                                                   | Publicado desde `origin/main`                            |
+| Health check                      | Render             | [vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health)                                     | Verificado con HTTP `200`                                |
+| Scalar                            | Render             | [vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)                                     | Publicado                                                |
+| OpenAPI JSON                      | Render             | [vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json)                   | Publicado                                                |
+| Persistencia                      | TiDB Cloud Starter | Instancia `vitalita`, AWS Oregon (`us-west-2`)                                                                   | Activa y compatible con MySQL                            |
+| Backend ASP.NET Core (desarrollo) | Entorno local      | `http://localhost:5240`                                                                                          | Verificado localmente                                    |
+| Frontend Web Application          | Render             | [vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in)                 | Publicado                                                |
+| API provisional del frontend      | Render             | [vitalita-fake-api.onrender.com/api/v1/older-adults](https://vitalita-fake-api.onrender.com/api/v1/older-adults) | Publicada; se conserva durante la integración progresiva |
+| Landing Page                      | GitHub Pages       | [mobvite.github.io/langing-page](https://mobvite.github.io/langing-page/)                                        | Publicado                                                |
 
 _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
 
@@ -2939,15 +2968,15 @@ _Figura 59. Instancia `vitalita` activa en TiDB Cloud Starter, compatible con My
 
 El Sprint 3 combinó liderazgo planificado por bounded context con integración técnica mediante ramas y merges del repositorio backend.
 
-| Actividad | Evidencia | Insight de colaboración |
-| --- | --- | --- |
-| Development | Commits de IAM, Profiles y Monitoring en `origin/develop`. | Se trabajó por incrementos funcionales y bounded contexts antes de integrar el backend. |
-| Testing | Pruebas de dominio, servicios, políticas, IAM, Profiles y Monitoring. | La validación se incorporó junto con la implementación y no como una actividad aislada. |
-| Documentation | README del backend, `Vitalita.API.http`, `profiles-flow.sh`, `monitoring-flow.sh` y OpenAPI. | Los contratos y flujos reproducibles facilitan la revisión cruzada y la futura integración frontend. |
-| Integration | Merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`. | Las ramas de IAM, Profiles y Monitoring se consolidaron en `develop`. |
-| Frontend coordination | Contratos REST y API provisional todavía disponibles. | La migración se plantea de forma gradual para evitar romper los flujos actuales del frontend. |
+| Actividad             | Evidencia                                                                                    | Insight de colaboración                                                                              |
+| --------------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Development           | Commits de IAM, Profiles y Monitoring en `origin/develop`.                                   | Se trabajó por incrementos funcionales y bounded contexts antes de integrar el backend.              |
+| Testing               | Pruebas de dominio, servicios, políticas, IAM, Profiles y Monitoring.                        | La validación se incorporó junto con la implementación y no como una actividad aislada.              |
+| Documentation         | README del backend, `Vitalita.API.http`, `profiles-flow.sh`, `monitoring-flow.sh` y OpenAPI. | Los contratos y flujos reproducibles facilitan la revisión cruzada y la futura integración frontend. |
+| Integration           | Merges `850e175`, `4ab611e`, `88bd8fb` y `dcfe6f0`.                                          | Las ramas de IAM, Profiles y Monitoring se consolidaron en `develop`.                                |
+| Frontend coordination | Contratos REST y API provisional todavía disponibles.                                        | La migración se plantea de forma gradual para evitar romper los flujos actuales del frontend.        |
 
-Evidencia de contribuidores: 
+Evidencia de contribuidores:
 
 ![InterviewValidation1](assets/images/others/contributors3.png)
 
@@ -2957,19 +2986,19 @@ El Sprint 4 cierra la versión final de Vitalita para TB2. Integra la Web Applic
 
 #### 5.2.4.1. Sprint Planning 4
 
-| Campo | Detalle |
-| --- | --- |
-| Sprint | Sprint 4 |
-| Fecha de inicio | [Pendiente: fecha] |
-| Fecha de cierre | 30/11/2026 |
-| Lugar | [Pendiente: lugar] |
-| Prepared By | Navarro Chang, Alicia Avril |
-| Participantes | Alicia Navarro y Jack Roque (desarrollo); Paul Espinoza, Jorge Videla y Gabriel Yanac (revisión y exposición) |
-| Sprint 3 Review Summary | Se implementaron en el backend real los contextos IAM, Profiles, Family Access y Monitoring (reportes diarios, signos vitales y medicamentos), con persistencia, JWT, pruebas y documentación OpenAPI, y se desplegó la API en Render con TiDB Cloud. La Web Application seguía consumiendo la API provisional. |
-| Sprint 3 Retrospective Summary | El equipo identificó que faltaba integrar la Web Application con la API real, completar los contextos pendientes y aplicar GitFlow también en el repositorio del informe, en línea con la retroalimentación de AV2. |
-| Sprint 4 Goal | Our focus is on delivering the final, integrated version of Vitalita. We believe it gives caregivers and family members a single, reliable record of daily care backed by a persistent API, with paid plans charged through a real payment gateway. This will be confirmed when a caregiver can register, manage an older adult's care, invite a family member and upgrade to a paid plan with Culqi on the deployed application. |
-| Sprint 4 Velocity | **23 Story Points** |
-| Sum of Story Points | **23 Story Points** |
+| Campo                          | Detalle                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sprint                         | Sprint 4                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Fecha de inicio                | [Pendiente: fecha]                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Fecha de cierre                | 30/11/2026                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Lugar                          | [Pendiente: lugar]                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Prepared By                    | Navarro Chang, Alicia Avril                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Participantes                  | Alicia Navarro y Jack Roque (desarrollo); Paul Espinoza, Jorge Videla y Gabriel Yanac (revisión y exposición)                                                                                                                                                                                                                                                                                                                     |
+| Sprint 3 Review Summary        | Se implementaron en el backend real los contextos IAM, Profiles, Family Access y Monitoring (reportes diarios, signos vitales y medicamentos), con persistencia, JWT, pruebas y documentación OpenAPI, y se desplegó la API en Render con TiDB Cloud. La Web Application seguía consumiendo la API provisional.                                                                                                                   |
+| Sprint 3 Retrospective Summary | El equipo identificó que faltaba integrar la Web Application con la API real, completar los contextos pendientes y aplicar GitFlow también en el repositorio del informe, en línea con la retroalimentación de AV2.                                                                                                                                                                                                               |
+| Sprint 4 Goal                  | Our focus is on delivering the final, integrated version of Vitalita. We believe it gives caregivers and family members a single, reliable record of daily care backed by a persistent API, with paid plans charged through a real payment gateway. This will be confirmed when a caregiver can register, manage an older adult's care, invite a family member and upgrade to a paid plan with Culqi on the deployed application. |
+| Sprint 4 Velocity              | **23 Story Points**                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Sum of Story Points            | **23 Story Points**                                                                                                                                                                                                                                                                                                                                                                                                               |
 
 _En el Sprint 4 se comprometen las Technical Stories TS05, TS06, TS08, TS09 y TS10 (23 Story Points). Las User Stories ya se contabilizaron en el Sprint 2, contra la API provisional, y aquí solo se citan por trazabilidad._
 
@@ -2977,16 +3006,16 @@ _En el Sprint 4 se comprometen las Technical Stories TS05, TS06, TS08, TS09 y TS
 
 La organización del Sprint 4 se realizó por bounded contexts y capacidades transversales. La matriz siguiente representa responsabilidades de planificación; la autoría efectiva se verifica por separado mediante Git.
 
-| Bounded context / aspecto | Líder | Colaboradores | Resultado esperado |
-| --- | --- | --- | --- |
-| Integración frontend/backend (IAM, Profiles, Monitoring) | Alicia Navarro | Jack Roque | Web Application conectada a Vitalita API con JWT y renovación de sesión. |
-| Subscriptions y pagos (Culqi) | Alicia Navarro | Jack Roque | Planes, suscripciones y cobro real con Culqi. |
-| Documentación de la API (Scalar) | Alicia Navarro | Jack Roque | OpenAPI nativo y Scalar en reemplazo de Swagger UI. |
-| Monitoring restante | Jack Roque | Alicia Navarro | Dosis, citas médicas, exámenes y actividades de cuidado. |
-| Planning | Jack Roque | Alicia Navarro | Recordatorios y notificaciones. |
-| Asset Management | Jack Roque | Alicia Navarro | Evidencias de exámenes, activos clínicos y reporte de emergencia. |
-| Despliegue final | Jack Roque | Alicia Navarro | Backend y frontend finales en Render, variables de entorno y datos de demostración. |
-| Informe y exposición | Alicia Navarro | Todos los integrantes | Informe, keynote y video de exposición de TB2. |
+| Bounded context / aspecto                                | Líder          | Colaboradores         | Resultado esperado                                                                  |
+| -------------------------------------------------------- | -------------- | --------------------- | ----------------------------------------------------------------------------------- |
+| Integración frontend/backend (IAM, Profiles, Monitoring) | Alicia Navarro | Jack Roque            | Web Application conectada a Vitalita API con JWT y renovación de sesión.            |
+| Subscriptions y pagos (Culqi)                            | Alicia Navarro | Jack Roque            | Planes, suscripciones y cobro real con Culqi.                                       |
+| Documentación de la API (Scalar)                         | Alicia Navarro | Jack Roque            | OpenAPI nativo y Scalar en reemplazo de Swagger UI.                                 |
+| Monitoring restante                                      | Jack Roque     | Alicia Navarro        | Dosis, citas médicas, exámenes y actividades de cuidado.                            |
+| Planning                                                 | Jack Roque     | Alicia Navarro        | Recordatorios y notificaciones.                                                     |
+| Asset Management                                         | Jack Roque     | Alicia Navarro        | Evidencias de exámenes, activos clínicos y reporte de emergencia.                   |
+| Despliegue final                                         | Jack Roque     | Alicia Navarro        | Backend y frontend finales en Render, variables de entorno y datos de demostración. |
+| Informe y exposición                                     | Alicia Navarro | Todos los integrantes | Informe, keynote y video de exposición de TB2.                                      |
 
 #### 5.2.4.3. Sprint Backlog 4
 
@@ -2994,29 +3023,28 @@ El Sprint Backlog 4 descompone las Technical Stories TS05, TS06, TS08, TS09 y TS
 
 **Trello Board:** [https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026](https://trello.com/invite/b/6af7782cc1fd65606098d031/ATTId2f30c5ae3fca690ebf5786331a9ae9a253D9E81/vitalita-product-backlog-y-sprints-2026)
 
-| User Story / TS | Work-Item ID | Title | Description | Estimation (Hours) | Assigned To | Status |
-| --- | --- | --- | --- | ---: | --- | --- |
-| US05, US06 | WI04-01 | Conexión base con la API | Cliente HTTP con token Bearer, idioma, renovación de sesión y errores ProblemDetails; sign-in contra la API. | 4 | Alicia Navarro | Done |
-| US05, US31 | WI04-02 | Registro de cuidadora y familiar | Registro de cuidadora y de familiar por código de invitación contra la API. | 3 | Alicia Navarro | Done |
-| US07, US08, US09, US35 | WI04-03 | Perfiles y adultos mayores | Carga y edición de perfiles; registro, edición y archivo de adultos mayores. | 4 | Alicia Navarro | Done |
-| US11, US32 | WI04-04 | Acceso familiar | Invitaciones generadas por la API, listado y revocación de accesos. | 3 | Alicia Navarro | Done |
-| US13, US14 | WI04-05 | Monitoreo en la Web Application | Reportes diarios, signos vitales (presión sistólica/diastólica) y medicamentos contra la API. | 4 | Alicia Navarro | Done |
-| TS09 | WI04-06 | Bounded context Subscriptions | Dominio, persistencia, migración y endpoints de planes y suscripciones con los cinco planes precargados. | 6 | Alicia Navarro | Done |
-| TS10 | WI04-07 | Cobro con Culqi | Adaptador de Culqi (anticorrupción), pasarela simulada y endpoint de pagos con monto calculado desde el plan. | 5 | Alicia Navarro | Done |
-| US28, US29 | WI04-08 | Pantallas de planes y pago | Catálogo de planes, checkout con Culqi e historial de pagos contra la API. | 4 | Alicia Navarro | In-Process |
-| — | WI04-09 | Documentación con Scalar | Reemplazo de Swagger UI por OpenAPI nativo y Scalar; limpieza de configuraciones heredadas. | 2 | Alicia Navarro | To-Review |
-| TS05, US15 | WI04-10 | Administración de medicamentos | Endpoints y pantalla de registro de dosis. | 4 | Jack Roque | In-Process |
-| TS05, US16, US17, US18 | WI04-11 | Citas y exámenes | Endpoints y pantallas de citas médicas, resultados y exámenes. | 6 | Jack Roque | In-Process |
-| TS05, US20 | WI04-12 | Actividades de cuidado | Endpoints y pantalla de terapias y actividades. | 3 | Jack Roque | To-do |
-| TS06, US19, US26 | WI04-13 | Asset Management | Evidencias de exámenes, activos clínicos y reporte de emergencia. | 6 | Jack Roque | To-do |
-| TS08, US24, US25, US34 | WI04-14 | Planning | Recordatorios y notificaciones. | 5 | Jack Roque | To-do |
-| — | WI04-15 | Despliegue final y datos de demostración | Integración develop→main, despliegue en Render, variables de entorno y datos demo. | 3 | Jack Roque, Alicia Navarro | To-do |
-| **Total** |  |  |  | **62** |  |  |
-
+| User Story / TS        | Work-Item ID | Title                                    | Description                                                                                                   | Estimation (Hours) | Assigned To                | Status     |
+| ---------------------- | ------------ | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -----------------: | -------------------------- | ---------- |
+| US05, US06             | WI04-01      | Conexión base con la API                 | Cliente HTTP con token Bearer, idioma, renovación de sesión y errores ProblemDetails; sign-in contra la API.  |                  4 | Alicia Navarro             | Done       |
+| US05, US31             | WI04-02      | Registro de cuidadora y familiar         | Registro de cuidadora y de familiar por código de invitación contra la API.                                   |                  3 | Alicia Navarro             | Done       |
+| US07, US08, US09, US35 | WI04-03      | Perfiles y adultos mayores               | Carga y edición de perfiles; registro, edición y archivo de adultos mayores.                                  |                  4 | Alicia Navarro             | Done       |
+| US11, US32             | WI04-04      | Acceso familiar                          | Invitaciones generadas por la API, listado y revocación de accesos.                                           |                  3 | Alicia Navarro             | Done       |
+| US13, US14             | WI04-05      | Monitoreo en la Web Application          | Reportes diarios, signos vitales (presión sistólica/diastólica) y medicamentos contra la API.                 |                  4 | Alicia Navarro             | Done       |
+| TS09                   | WI04-06      | Bounded context Subscriptions            | Dominio, persistencia, migración y endpoints de planes y suscripciones con los cinco planes precargados.      |                  6 | Alicia Navarro             | Done       |
+| TS10                   | WI04-07      | Cobro con Culqi                          | Adaptador de Culqi (anticorrupción), pasarela simulada y endpoint de pagos con monto calculado desde el plan. |                  5 | Alicia Navarro             | Done       |
+| US28, US29             | WI04-08      | Pantallas de planes y pago               | Catálogo de planes, checkout con Culqi e historial de pagos contra la API.                                    |                  4 | Alicia Navarro             | In-Process |
+| —                      | WI04-09      | Documentación con Scalar                 | Reemplazo de Swagger UI por OpenAPI nativo y Scalar; limpieza de configuraciones heredadas.                   |                  2 | Alicia Navarro             | To-Review  |
+| TS05, US15             | WI04-10      | Administración de medicamentos           | Endpoints y pantalla de registro de dosis.                                                                    |                  4 | Jack Roque                 | In-Process |
+| TS05, US16, US17, US18 | WI04-11      | Citas y exámenes                         | Endpoints y pantallas de citas médicas, resultados y exámenes.                                                |                  6 | Jack Roque                 | In-Process |
+| TS05, US20             | WI04-12      | Actividades de cuidado                   | Endpoints y pantalla de terapias y actividades.                                                               |                  3 | Jack Roque                 | To-do      |
+| TS06, US19, US26       | WI04-13      | Asset Management                         | Evidencias de exámenes, activos clínicos y reporte de emergencia.                                             |                  6 | Jack Roque                 | To-do      |
+| TS08, US24, US25, US34 | WI04-14      | Planning                                 | Recordatorios y notificaciones.                                                                               |                  5 | Jack Roque                 | To-do      |
+| —                      | WI04-15      | Despliegue final y datos de demostración | Integración develop→main, despliegue en Render, variables de entorno y datos demo.                            |                  3 | Jack Roque, Alicia Navarro | To-do      |
+| **Total**              |              |                                          |                                                                                                               |             **62** |                            |            |
 
 _Los estados reflejan el tablero al 28/11/2026 y se actualizan al cierre del Sprint._
 
-![Sprint 4 trello board](assets/images/sprint-04/trello-board-sprint-4.png)
+<!-- Pendiente: captura del tablero de Trello del Sprint 4 (assets/images/sprint-04/trello-board-sprint-4.png) -->
 
 ---
 
@@ -3119,112 +3147,512 @@ Estas preguntas se realizarán a ambos segmentos después de completar las activ
 ---
 
 **Protocolo:** entrevista semiestructurada de 20–30 minutos, modalidad remota o presencial, con consentimiento para registrar observaciones. No se deben almacenar nombres, datos clínicos reales ni información personal innecesaria.
+
 ### 5.3.2. Registro de Entrevistas
 
 ### Entrevista N.º1
 
-| Campo | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![InterviewValidation1](assets/images/interviews/InterviewValidation1.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Inicia** | 08:50                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Duración** | 13:42                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Nombre completo** | Alvaro Salazar                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Edad** | 27 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Distrito** | Pueblo Libre                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Campo                 | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Screenshot**        | ![InterviewValidation1](assets/images/interviews/InterviewValidation1.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Inicia**            | 08:50                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| **Duración**          | 13:42                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| **Nombre completo**   | Alvaro Salazar                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Edad**              | 27 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| **Distrito**          | Pueblo Libre                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Segmento objetivo** | Enfermera o cuidadora                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **Resumen** | El entrevistado cuenta con aproximadamente cinco años de experiencia en el cuidado de adultos mayores. Actualmente organiza la información de sus pacientes mediante cuadernos y WhatsApp, lo que provoca que los registros estén dispersos. Considera que Vitalita es una herramienta útil para centralizar la información, registrar reportes diarios, gestionar citas médicas y consultar historiales. Como principales mejoras, recomienda hacer más visibles algunos botones, simplificar la navegación y mejorar los mensajes de confirmación. |
-| **URL** | [Ver entrevista N.º1](https://youtu.be/kEA6nsTNg8k)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **Resumen**           | El entrevistado cuenta con aproximadamente cinco años de experiencia en el cuidado de adultos mayores. Actualmente organiza la información de sus pacientes mediante cuadernos y WhatsApp, lo que provoca que los registros estén dispersos. Considera que Vitalita es una herramienta útil para centralizar la información, registrar reportes diarios, gestionar citas médicas y consultar historiales. Como principales mejoras, recomienda hacer más visibles algunos botones, simplificar la navegación y mejorar los mensajes de confirmación. |
+| **URL**               | [Ver entrevista N.º1](https://youtu.be/kEA6nsTNg8k)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
 ### Entrevista N.º2
 
-| Campo | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º2](assets/images/interviews/InterviewValidation2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Inicia** | 10:04                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Duración** | 18:40                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Nombre completo** | Jennifer Riveros                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Edad** | 26 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Distrito** | Chorrillos                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Campo                 | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Screenshot**        | ![Entrevista N.º2](assets/images/interviews/InterviewValidation2.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Inicia**            | 10:04                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Duración**          | 18:40                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Nombre completo**   | Jennifer Riveros                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Edad**              | 26 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **Distrito**          | Chorrillos                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Segmento objetivo** | Enfermera o cuidadora                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Resumen** | La entrevistada cuenta con ocho años de experiencia trabajando con adultos mayores y realiza actividades como el control de signos vitales y la administración de medicamentos. Actualmente utiliza hojas de control y alarmas en su celular, lo que dificulta consultar registros anteriores. Considera que Vitalita facilitaría el seguimiento de los pacientes y la organización de medicamentos. Recomienda incorporar indicaciones en los formularios, diferenciar visualmente los medicamentos pendientes y administrados, y mejorar los accesos rápidos desde dispositivos móviles. |
-| **URL** | [Ver entrevista N.º2](https://www.youtube.com/watch?v=q-U1TOLrZms)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Resumen**           | La entrevistada cuenta con ocho años de experiencia trabajando con adultos mayores y realiza actividades como el control de signos vitales y la administración de medicamentos. Actualmente utiliza hojas de control y alarmas en su celular, lo que dificulta consultar registros anteriores. Considera que Vitalita facilitaría el seguimiento de los pacientes y la organización de medicamentos. Recomienda incorporar indicaciones en los formularios, diferenciar visualmente los medicamentos pendientes y administrados, y mejorar los accesos rápidos desde dispositivos móviles. |
+| **URL**               | [Ver entrevista N.º2](https://www.youtube.com/watch?v=q-U1TOLrZms)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 ### Entrevista N.º3
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º3](assets/images/interviews/InterviewValidation3.png)                                                   |
-| **Inicia** | 13:47                                                                                                                   |
-| **Duración** | 22:12                                                                                                                   |
-| **Nombre completo** | Winnie Merino                                                                                                           |
-| **Edad** | 27 años                                                                                                                 |
-| **Distrito** | Breña                                                                                                                   |
-| **Segmento objetivo** | Enfermera o cuidadora                                                                                                   |
-| **Resumen** | La entrevistada tiene nueve años de experiencia como cuidadora domiciliaria y actualmente atiende a dos adultos mayores en diferentes horarios. Utiliza cuadernos y su celular para organizar la información, pero encuentra dificultades para mantener separados los registros y recordar las actividades pendientes. Valora positivamente la gestión de múltiples pacientes y los reportes diarios de Vitalita. Recomienda incorporar opciones rápidas para registrar observaciones frecuentes, organizar las actividades por horarios y mejorar la visualización de pacientes y tareas pendientes. |
-| **URL** | [Ver entrevista N.º3](https://www.youtube.com/watch?v=vI2cMLiW3LA)                                                      |
+| Campo                 | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Screenshot**        | ![Entrevista N.º3](assets/images/interviews/InterviewValidation3.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Inicia**            | 13:47                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Duración**          | 22:12                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Nombre completo**   | Winnie Merino                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Edad**              | 27 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Distrito**          | Breña                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Segmento objetivo** | Enfermera o cuidadora                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Resumen**           | La entrevistada tiene nueve años de experiencia como cuidadora domiciliaria y actualmente atiende a dos adultos mayores en diferentes horarios. Utiliza cuadernos y su celular para organizar la información, pero encuentra dificultades para mantener separados los registros y recordar las actividades pendientes. Valora positivamente la gestión de múltiples pacientes y los reportes diarios de Vitalita. Recomienda incorporar opciones rápidas para registrar observaciones frecuentes, organizar las actividades por horarios y mejorar la visualización de pacientes y tareas pendientes. |
+| **URL**               | [Ver entrevista N.º3](https://www.youtube.com/watch?v=vI2cMLiW3LA)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 ### Entrevista N.º4
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º4](assets/images/interviews/InterviewValidation4.png)                                                   |
-| **Inicia** | 09:00                                                                                                                   |
-| **Duración** | 17:23                                                                                                                   |
-| **Nombre completo** | Kiara Poma                                                                                                              |
-| **Edad** | 24 años                                                                                                                 |
-| **Distrito** | Chorrillos                                                                                                              |
-| **Segmento objetivo** | Familiar de adulto mayor                                                                                                |
-| **Resumen** | La entrevistada tiene un padre de 78 años que cuenta con el apoyo de una cuidadora durante el día. Actualmente recibe información mediante WhatsApp y llamadas, pero no siempre puede revisar los mensajes debido a sus responsabilidades laborales. Considera que Vitalita facilitaría el seguimiento del estado de salud de su padre mediante el panel familiar, el historial y las notificaciones. Recomienda utilizar explicaciones sencillas para los datos médicos, destacar las novedades recientes y facilitar el acceso al resumen de emergencia desde el celular. |
-| **URL** | [Ver entrevista N.º4](https://www.youtube.com/watch?v=NNcSk5A3WqI)                                                      |
+| Campo                 | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Screenshot**        | ![Entrevista N.º4](assets/images/interviews/InterviewValidation4.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Inicia**            | 09:00                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Duración**          | 17:23                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Nombre completo**   | Kiara Poma                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **Edad**              | 24 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Distrito**          | Chorrillos                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **Segmento objetivo** | Familiar de adulto mayor                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **Resumen**           | La entrevistada tiene un padre de 78 años que cuenta con el apoyo de una cuidadora durante el día. Actualmente recibe información mediante WhatsApp y llamadas, pero no siempre puede revisar los mensajes debido a sus responsabilidades laborales. Considera que Vitalita facilitaría el seguimiento del estado de salud de su padre mediante el panel familiar, el historial y las notificaciones. Recomienda utilizar explicaciones sencillas para los datos médicos, destacar las novedades recientes y facilitar el acceso al resumen de emergencia desde el celular. |
+| **URL**               | [Ver entrevista N.º4](https://www.youtube.com/watch?v=NNcSk5A3WqI)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
 ### Entrevista N.º5
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º5](assets/images/interviews/InterviewValidation5.png)                                                   |
-| **Inicia** | 07:23                                                                                                                   |
-| **Duración** | 13:36                                                                                                                   |
-| **Nombre completo** | Luis Cisneros                                                                                                           |
-| **Edad** | 27 años                                                                                                                 |
-| **Distrito** | La Molina                                                                                                               |
-| **Segmento objetivo** | Familiar de adulto mayor                                                                                                |
-| **Resumen** | El entrevistado tiene una madre de 81 años y comparte las responsabilidades de su cuidado con sus hermanos. Identifica dificultades para compartir información familiar, debido a que las indicaciones médicas y novedades suelen quedar dispersas en diferentes conversaciones de WhatsApp. Valora la centralización de información y el acceso mediante invitaciones para familiares autorizados. Recomienda mejorar los filtros del historial, diferenciar los registros por categorías y mostrar claramente la fecha y hora de la última actualización. |
-| **URL** | [Ver entrevista N.º5](https://youtu.be/rXvJUCXHsxk)                                                                     |
+| Campo                 | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Screenshot**        | ![Entrevista N.º5](assets/images/interviews/InterviewValidation5.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Inicia**            | 07:23                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Duración**          | 13:36                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Nombre completo**   | Luis Cisneros                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Edad**              | 27 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Distrito**          | La Molina                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| **Segmento objetivo** | Familiar de adulto mayor                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **Resumen**           | El entrevistado tiene una madre de 81 años y comparte las responsabilidades de su cuidado con sus hermanos. Identifica dificultades para compartir información familiar, debido a que las indicaciones médicas y novedades suelen quedar dispersas en diferentes conversaciones de WhatsApp. Valora la centralización de información y el acceso mediante invitaciones para familiares autorizados. Recomienda mejorar los filtros del historial, diferenciar los registros por categorías y mostrar claramente la fecha y hora de la última actualización. |
+| **URL**               | [Ver entrevista N.º5](https://youtu.be/rXvJUCXHsxk)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 ### Entrevista N.º6
 
-| Campo | Información                                                                                                             |
-|---|-------------------------------------------------------------------------------------------------------------------------|
-| **Screenshot** | ![Entrevista N.º6](assets/images/interviews/InterviewValidation6.png)                                                   |
-| **Inicia** | 08:50                                                                                                                   |
-| **Duración** | 17:15                                                                                                                   |
-| **Nombre completo** | Matthew Okuhama                                                                                                         |
-| **Edad** | 22 años                                                                                                                 |
-| **Distrito** | Jesus Maria                                                                                                             |
-| **Segmento objetivo** | Familiar de adulto mayor                                                                                                |
-| **Resumen** | El entrevistado tiene 23 años y participa en el cuidado de su abuela de 79 años, aunque sus estudios y trabajo limitan el tiempo que puede dedicarle. Actualmente utiliza WhatsApp para mantenerse informado junto con su familia, pero considera complicado encontrar información específica entre tantos mensajes. Destaca la utilidad del panel familiar, el historial, las citas médicas y las notificaciones de Vitalita. Recomienda agregar una sección de novedades recientes, mejorar los accesos directos y permitir personalizar las notificaciones para facilitar el seguimiento desde el celular. |
-| **URL** | [Ver entrevista N.º6](https://www.youtube.com/watch?v=Hlw0I6FHhkU)                                                      |
-
+| Campo                 | Información                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Screenshot**        | ![Entrevista N.º6](assets/images/interviews/InterviewValidation6.png)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Inicia**            | 08:50                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Duración**          | 17:15                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Nombre completo**   | Matthew Okuhama                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Edad**              | 22 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Distrito**          | Jesus Maria                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| **Segmento objetivo** | Familiar de adulto mayor                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Resumen**           | El entrevistado tiene 23 años y participa en el cuidado de su abuela de 79 años, aunque sus estudios y trabajo limitan el tiempo que puede dedicarle. Actualmente utiliza WhatsApp para mantenerse informado junto con su familia, pero considera complicado encontrar información específica entre tantos mensajes. Destaca la utilidad del panel familiar, el historial, las citas médicas y las notificaciones de Vitalita. Recomienda agregar una sección de novedades recientes, mejorar los accesos directos y permitir personalizar las notificaciones para facilitar el seguimiento desde el celular. |
+| **URL**               | [Ver entrevista N.º6](https://www.youtube.com/watch?v=Hlw0I6FHhkU)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-La matriz heurística queda preparada para completarse después de realizar las entrevistas y observar las tareas con participantes reales.
+Con el objetivo de identificar problemas de usabilidad y
+oportunidades de mejora en Vitalita, se realizó una evaluación
+heurística basada en los diez principios de usabilidad
+propuestos por Jakob Nielsen.
 
-| Heurística de Nielsen | Pantalla objetivo | Evidencia requerida | Estado |
-| --- | --- | --- | --- |
-| Visibilidad del estado del sistema | Login, reportes, signos vitales | Mensajes de carga, éxito y error | Pendiente |
-| Correspondencia con el mundo real | Resumen de salud, historial | Terminología comprensible para cuidadora y familiar | Pendiente |
-| Control y libertad | Formularios y navegación | Cancelar, volver y corregir registros | Pendiente |
-| Consistencia y estándares | Todas las vistas | Botones, etiquetas, iconos y colores coherentes | Pendiente |
-| Prevención de errores | Signos vitales y medicamentos | Validaciones antes de guardar | Pendiente |
-| Reconocimiento antes que recuerdo | Dashboard e historial | Acciones visibles y datos contextualizados | Pendiente |
-| Flexibilidad y eficiencia | Historial y calendario | Filtros, selección de paciente y accesos rápidos | Pendiente |
-| Diseño estético y minimalista | Landing Page y dashboard | Jerarquía visual y densidad de información | Pendiente |
-| Recuperación ante errores | Login y formularios | Mensajes accionables y conservación de datos | Pendiente |
-| Ayuda y documentación | Suscripciones y resumen de emergencia | Textos de apoyo y estados explicativos | Pendiente |
+La evaluación comprende el Landing Page y la Web Application,
+considerando aspectos de navegación, consistencia visual,
+accesibilidad, comprensión de la información, prevención de
+errores y facilidad de interacción.
 
+Para clasificar los problemas identificados se emplea la
+siguiente escala de severidad:
 
----
+| Severidad | Clasificación | Descripción                                                    |
+| --------- | ------------- | -------------------------------------------------------------- |
+| 1         | Cosmético     | Problema de presentación que no impide completar una tarea.    |
+| 2         | Menor         | Problema que genera dificultades leves durante la interacción. |
+| 3         | Mayor         | Problema que dificulta considerablemente una tarea importante. |
+| 4         | Crítico       | Problema grave que requiere una corrección prioritaria.        |
+
+#### Evaluación heurística del Landing Page
+
+Se evaluó la versión desplegada del Landing Page de Vitalita,
+considerando su presentación en escritorio y una vista móvil.
+
+Durante la evaluación se revisó la navegación entre secciones,
+el selector de idioma, el carrusel de planes, los botones de
+registro e inicio de sesión, las preguntas frecuentes, la
+navegación mediante teclado y los enlaces del footer.
+
+Las pruebas realizadas permitieron comprobar el funcionamiento
+de estos elementos en los escenarios evaluados.
+
+#### Resultados de la evaluación
+
+| ID  | Heurística                                            | Resultado                                                                                                             |
+| --- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| H01 | Visibilidad del estado del sistema                    | La navegación identifica la sección activa y el selector de idioma indica la opción seleccionada.                     |
+| H02 | Correspondencia con el mundo real                     | Se identificó una oportunidad de mejora en la descripción del monitoreo en tiempo real.                               |
+| H03 | Control y libertad del usuario                        | El usuario puede desplazarse entre las diferentes secciones mediante el menú de navegación.                           |
+| H04 | Consistencia y estándares                             | Se identificó una inconsistencia en la denominación del plan gratuito.                                                |
+| H05 | Prevención de errores                                 | Los botones redirigen correctamente a la aplicación. La evaluación de formularios se realizará en la Web Application. |
+| H06 | Reconocimiento antes que recuerdo                     | Se identificó una oportunidad de mejora en la presentación de la acción dirigida a familiares.                        |
+| H07 | Flexibilidad y eficiencia de uso                      | Se verificó la navegación mediante teclado y el funcionamiento del selector de idioma.                                |
+| H08 | Diseño estético y minimalista                         | Se identificó una oportunidad de mejora en la distribución del espacio del Hero.                                      |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | Pendiente de evaluación en la Web Application.                                                                        |
+| H10 | Ayuda y documentación                                 | Se dispone de preguntas frecuentes, información legal y canales de contacto visibles.                                 |
+
+#### HE-01. Diferencia de jerarquía entre segmentos objetivo
+
+- **Heurística:** H06. Reconocimiento antes que recuerdo.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Hero principal del Landing Page.
+- **Problema:** La opción dirigida a cuidadores se presenta
+  como un botón sólido, mientras que la opción dirigida a
+  familiares aparece únicamente como texto. Esta diferencia
+  puede dificultar el reconocimiento de la segunda opción
+  como elemento interactivo.
+- **Recomendación:** Incorporar un estilo de botón secundario
+  con borde visible para la opción dirigida a familiares.
+
+![HE-01](assets/images/new_landing/hero_principal.png)
+
+_Evidencia HE-01. Presentación de las acciones principales._
+
+#### HE-02. Interpretación ambigua del monitoreo en tiempo real
+
+- **Heurística:** H02. Correspondencia entre el sistema y el mundo real.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Sección For Families and Emergencies.
+- **Problema:** La expresión Real-Time Monitoring y la imagen
+  de monitoreo 24/7 podrían generar expectativas de un
+  seguimiento automatizado y continuo del estado del adulto
+  mayor, cuando la plataforma permite consultar los registros
+  introducidos en el sistema.
+- **Recomendación:** Emplear una descripción más precisa del
+  seguimiento e incorporar una captura representativa del
+  dashboard familiar.
+
+![HE-02](assets/images/new_landing/for_families.png)
+
+_Evidencia HE-02. Descripción del seguimiento familiar._
+
+#### HE-03. Inconsistencia en la nomenclatura de los planes
+
+- **Heurística:** H04. Consistencia y estándares.
+- **Severidad:** 1 - Cosmético.
+- **Ubicación:** Secciones Plans y FAQ.
+- **Problema:** El plan gratuito se denomina Freemium en la
+  sección de planes y Free Plan en las preguntas frecuentes,
+  lo que puede generar confusión.
+- **Recomendación:** Unificar la denominación del plan gratuito
+  en todas las secciones del producto.
+
+![HE-03A](assets/images/new_landing/for_families.png)
+
+_Evidencia HE-03A. Denominación Freemium en la sección de planes._
+
+![HE-03B](assets/images/new_landing/faq.png)
+
+_Evidencia HE-03B. Denominación Free Plan en las preguntas frecuentes._
+
+#### HE-04. Aprovechamiento del espacio en pantallas amplias
+
+- **Heurística:** H08. Diseño estético y minimalista.
+- **Severidad:** 1 - Cosmético.
+- **Ubicación:** Hero principal del Landing Page.
+- **Problema:** En resoluciones amplias existe una separación
+  considerable entre el contenido textual y el elemento
+  gráfico, generando un espacio central poco aprovechado.
+- **Recomendación:** Establecer un ancho máximo para el
+  contenedor principal y ajustar la distribución de columnas
+  para mejorar el equilibrio visual.
+
+![HE-04](assets/images/new_landing/hero_principal.png)
+
+_Evidencia HE-04. Distribución del contenido en escritorio._
+
+#### Conclusiones de la evaluación del Landing Page
+
+La evaluación permitió identificar cuatro oportunidades de
+mejora, correspondientes a dos problemas cosméticos y dos
+problemas de severidad menor.
+
+En los escenarios revisados no se identificaron problemas
+de severidad mayor o crítica. Los elementos de navegación,
+internacionalización y acceso a las funcionalidades principales
+respondieron correctamente durante las pruebas realizadas.
+
+Las recomendaciones se orientan principalmente a mejorar
+la consistencia de la información, la identificación de las
+acciones interactivas y el equilibrio visual del contenido.
+
+La evaluación se complementará con la revisión de los flujos
+funcionales de la Web Application.
+
+#### Evaluación heurística de la Web Application
+
+Se realizó la evaluación heurística de la versión desplegada de
+Vitalita utilizando cuentas de prueba correspondientes a los
+roles de cuidador y familiar de adulto mayor.
+
+Durante la evaluación se revisaron los módulos de autenticación,
+gestión de adultos mayores, resumen de salud, reportes diarios,
+historial, acceso familiar, resumen de emergencia, suscripciones
+y actualización de perfiles.
+
+Asimismo, se realizaron pruebas de validación de campos
+obligatorios, registro de información, cancelación de formularios,
+filtrado de registros, cambio de idioma y navegación mediante
+teclado.
+
+##### Resultados de la evaluación
+
+| ID  | Heurística                                            | Resultado                                                                                                                                                                              |
+| --- | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| H01 | Visibilidad del estado del sistema                    | Se presentan notificaciones de éxito y estados de suscripción. Sin embargo, se identificó una oportunidad de mejora en la comunicación de la antigüedad de los registros clínicos.     |
+| H02 | Correspondencia entre el sistema y el mundo real      | La terminología utilizada resulta comprensible en general, aunque algunos datos clínicos faltantes se representan mediante símbolos ambiguos.                                          |
+| H03 | Control y libertad del usuario                        | Se verificó la cancelación de formularios y el retorno entre pantallas. No se identificó una opción visible de recuperación de contraseña.                                             |
+| H04 | Consistencia y estándares                             | La aplicación mantiene una identidad visual uniforme. Se identificó una inconsistencia en la presentación del perfil del cuidador desde la cuenta familiar.                            |
+| H05 | Prevención de errores                                 | Los formularios identifican campos obligatorios y presentan validaciones. La confirmación de operaciones destructivas y los límites de valores clínicos requieren pruebas adicionales. |
+| H06 | Reconocimiento antes que recuerdo                     | La navegación lateral utiliza iconos acompañados de texto. Algunas acciones secundarias se representan únicamente mediante iconos.                                                     |
+| H07 | Flexibilidad y eficiencia de uso                      | Se verificó el funcionamiento de los filtros del historial, el selector de idioma y la navegación mediante teclado.                                                                    |
+| H08 | Diseño estético y minimalista                         | La información se organiza mediante tarjetas, formularios y tablas con una jerarquía visual clara.                                                                                     |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | El inicio de sesión presenta mensajes específicos de validación. En la actualización del perfil se identificó un mensaje de error genérico.                                            |
+| H10 | Ayuda y documentación                                 | Se presentan instrucciones en formularios, explicaciones sobre permisos de acceso y textos informativos en el resumen de emergencia.                                                   |
+
+#### HE-05. Información antigua presentada como estado actual
+
+- **Heurística:** H01. Visibilidad del estado del sistema.
+- **Severidad:** 3 - Mayor.
+- **Ubicación:** Dashboard del cuidador y del familiar.
+- **Problema:** El dashboard presenta el estado del adulto
+  mayor como información correspondiente al día actual.
+  Sin embargo, los registros mostrados corresponden al
+  26 de noviembre de 2026, mientras que la fecha indicada
+  en el dashboard del cuidador es el 2 de diciembre de 2026.
+  Aunque se muestra la fecha de actualización del reporte,
+  no existe una advertencia destacada sobre la antigüedad
+  de la información. Esto podría ocasionar que el usuario
+  interprete registros anteriores como indicadores actuales
+  del estado del adulto mayor.
+- **Recomendación:** Incorporar indicadores de antigüedad
+  de los registros, mostrar la fecha y hora completa de
+  cada medición y presentar una advertencia cuando los
+  datos no correspondan al día actual. Diferenciar el
+  último estado registrado del estado actual del paciente.
+
+![HE-05A](assets/images/heuristic-evaluation/web-aplication/caregiver/caregiver_dashboard.png)
+
+_Evidencia HE-05A. Resumen de salud del cuidador con registros anteriores._
+
+![HE-05B](assets/images/heuristic-evaluation/web-aplication/family/family_dashboard.png)
+
+_Evidencia HE-05B. Dashboard familiar con fecha de actualización anterior._
+
+#### HE-06. Representación ambigua de datos clínicos faltantes
+
+- **Heurística:** H02. Correspondencia entre el sistema y el mundo real.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Dashboard y resumen de emergencia.
+- **Problema:** Los valores de signos vitales que no cuentan
+  con información registrada se representan mediante guiones.
+  Esta representación no permite identificar claramente si
+  el dato no ha sido registrado, no está disponible o existe
+  algún problema durante su recuperación.
+- **Recomendación:** Sustituir los guiones por mensajes
+  descriptivos como "Sin medición registrada" o
+  "Información no disponible". En el perfil del cuidador,
+  proporcionar un acceso directo al registro correspondiente
+  cuando sea aplicable.
+
+![HE-06](assets/images/heuristic-evaluation/web-aplication/family/family_dashboard.png)
+
+_Evidencia HE-06. Saturación de oxígeno sin información registrada._
+
+#### HE-07. Ausencia de etiquetas visibles en acciones secundarias
+
+- **Heurística:** H06. Reconocimiento antes que recuerdo.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Dashboard del cuidador, sección Today's medication.
+- **Problema:** Las acciones ubicadas en la tarjeta de
+  medicamentos se representan mediante iconos de lista
+  y adición sin etiquetas textuales visibles. Los usuarios
+  con menor experiencia tecnológica podrían tener
+  dificultades para identificar la finalidad de cada acción.
+- **Recomendación:** Incorporar etiquetas visibles como
+  "Ver medicamentos" y "Registrar medicamento", o
+  complementar los iconos con textos de ayuda accesibles
+  mediante el foco del teclado y el puntero.
+
+![HE-07](assets/images/heuristic-evaluation/web-aplication/caregiver/caregiver_dashboard.png)
+
+_Evidencia HE-07. Acciones secundarias del módulo de medicamentos._
+
+#### HE-08. Confusión entre el perfil del cuidador y los datos del familiar
+
+- **Heurística:** H04. Consistencia y estándares.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Sección Caregiver profile de la cuenta familiar.
+- **Problema:** Al acceder desde el rol de familiar, la opción
+  Caregiver profile presenta una tarjeta con información
+  del profesional responsable del cuidado. En la misma
+  pantalla aparece un formulario denominado My data que
+  permite actualizar información personal. La combinación
+  de ambos elementos bajo el encabezado Professional profile
+  dificulta reconocer a qué usuario pertenecen los datos
+  editables.
+- **Recomendación:** Separar la consulta de información del
+  cuidador de la edición de los datos personales del familiar.
+  Incorporar una sección My profile para el familiar y
+  mantener Caregiver profile como una vista claramente
+  identificada de consulta.
+
+![HE-08](assets/images/heuristic-evaluation/web-aplication/family/success_data_updated.png)
+
+_Evidencia HE-08. Información del cuidador y formulario de datos personales en una misma pantalla._
+
+#### HE-09. Mensaje de validación poco específico
+
+- **Heurística:** H09. Reconocimiento, diagnóstico y recuperación de errores.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Formulario de actualización de datos personales.
+- **Problema:** Al intentar actualizar el perfil sin completar
+  uno de los campos obligatorios, la aplicación presenta
+  el mensaje general "Complete the required fields".
+  Sin embargo, no resalta visualmente el campo que necesita
+  ser corregido ni incorpora un mensaje específico junto
+  a este, a diferencia de las validaciones del inicio
+  de sesión.
+- **Recomendación:** Identificar individualmente los campos
+  inválidos mediante bordes, mensajes descriptivos y un
+  desplazamiento del foco hacia el primer campo que
+  requiere corrección.
+
+![HE-09A](assets/images/heuristic-evaluation/web-aplication/family/caregiver_profile.png)
+
+_Evidencia HE-09A. Mensaje general de validación en el perfil._
+
+![HE-09B](assets/images/heuristic-evaluation/web-aplication/login_error.png)
+
+_Evidencia HE-09B. Validación específica de campos en el inicio de sesión, utilizada como referencia de mejora._
+
+#### HE-10. Ausencia de una opción visible de recuperación de contraseña
+
+- **Heurística:** H03. Control y libertad del usuario.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Pantalla de inicio de sesión.
+- **Problema:** En la pantalla de autenticación se presentan
+  los campos de correo electrónico y contraseña, además
+  de una opción para crear una cuenta de cuidador.
+  No obstante, no se identifica un enlace visible para
+  recuperar la contraseña en caso de olvido.
+- **Recomendación:** Incorporar una opción de recuperación
+  de contraseña que permita iniciar un procedimiento
+  seguro de restablecimiento mediante el correo electrónico
+  registrado por el usuario.
+
+![HE-10](assets/images/heuristic-evaluation/web-aplication/main_screen_login.png)
+
+_Evidencia HE-10. Pantalla de autenticación sin opción visible de recuperación de contraseña._
+
+#### Evidencias de cumplimiento de heurísticas
+
+Además de los problemas identificados, se encontraron
+elementos que contribuyen positivamente a la usabilidad
+de la Web Application.
+
+**Validación de campos obligatorios**
+
+La aplicación identifica los campos obligatorios y presenta
+mensajes de validación al introducir información incorrecta
+o incompleta.
+
+![Validación de campos](assets/images/heuristic-evaluation/web-aplication/register_validation.png)
+
+_Evidencia de validación de campos en el inicio de sesión._
+
+**Control y libertad del usuario**
+
+Los formularios cuentan con acciones de guardado y cancelación,
+permitiendo que el usuario abandone una operación antes
+de completarla.
+
+![Formulario de adulto mayor](assets/images/heuristic-evaluation/web-aplication/caregiver/older_adults_form.png)
+
+_Evidencia de identificación de campos obligatorios y opción de cancelación._
+
+**Visibilidad del estado del sistema**
+
+La aplicación presenta notificaciones de confirmación
+cuando los datos personales se actualizan correctamente.
+Asimismo, el módulo de suscripciones permite identificar
+el plan activo, su vigencia y los estados de las
+operaciones de pago registradas.
+
+![Confirmación de actualización](assets/images/heuristic-evaluation/web-aplication/family/success_data_updated.png)
+
+_Evidencia de notificación de éxito al actualizar información._
+
+![Estado de suscripción](assets/images/heuristic-evaluation/web-aplication/caregiver/subscriptions.png)
+
+_Evidencia de visualización de estados de suscripción y pagos._
+
+**Flexibilidad y eficiencia de uso**
+
+El historial del adulto mayor dispone de filtros por
+palabras clave, rangos de fechas y tipos de registros.
+También permite restablecer los filtros seleccionados.
+
+![Filtros del historial](assets/images/heuristic-evaluation/web-aplication/family/family_history.png)
+
+_Evidencia de las opciones de filtrado del historial._
+
+**Ayuda y documentación**
+
+El formulario de invitación familiar explica que los
+familiares tendrán acceso de solo lectura al seguimiento
+del adulto mayor. Esta información permite comprender
+el alcance de la autorización antes de realizar la acción.
+
+![Invitación familiar](assets/images/heuristic-evaluation/web-aplication/caregiver/family_invitation.png)
+
+_Evidencia de información contextual durante la creación de invitaciones._
+
+#### Conclusiones de la evaluación de la Web Application
+
+La evaluación heurística de la Web Application permitió
+identificar seis oportunidades de mejora, correspondientes
+a cinco problemas de severidad menor y un problema de
+severidad mayor.
+
+Los principales hallazgos se relacionan con la comunicación
+de la antigüedad de la información clínica, la representación
+de datos faltantes, la identificación de acciones y la
+claridad de los formularios.
+
+Las pruebas realizadas también evidenciaron aspectos
+favorables en la validación de campos, la navegación,
+la cancelación de operaciones, la confirmación de
+actualizaciones y el filtrado de información.
+
+Se recomienda priorizar la mejora de los indicadores
+de actualización de registros clínicos, debido a la
+importancia de distinguir información histórica de
+información correspondiente al día actual.
+
+#### Resumen general de la evaluación heurística
+
+| Severidad     | Landing Page | Web Application |  Total |
+| ------------- | -----------: | --------------: | -----: |
+| 1 - Cosmético |            2 |               0 |      2 |
+| 2 - Menor     |            2 |               5 |      7 |
+| 3 - Mayor     |            0 |               1 |      1 |
+| 4 - Crítico   |            0 |               0 |      0 |
+| **Total**     |        **4** |           **6** | **10** |
+
+La evaluación conjunta del Landing Page y la Web Application
+permitió identificar diez oportunidades de mejora orientadas
+a incrementar la claridad, consistencia y facilidad de
+uso de Vitalita.
+
+En los escenarios evaluados no se identificaron problemas
+de severidad crítica. Sin embargo, esto no implica la
+ausencia de problemas en funcionalidades o escenarios
+que no formaron parte de la evaluación.
+
+La evaluación se realizó mediante inspección de las
+interfaces y pruebas de interacción con cuentas de prueba.
+Las severidades corresponden al criterio del evaluador.
+No se realizaron pagos reales ni una auditoría exhaustiva
+de seguridad, accesibilidad o validación clínica.
+
+Los hallazgos constituyen una referencia para la mejora
+continua del producto, considerando especialmente las
+necesidades de cuidadores y familiares con diferentes
+niveles de familiaridad con la tecnología.
 
 ## 5.4. Video About-the-Product
 
@@ -3240,14 +3668,14 @@ El video de presentación del producto queda **pendiente de grabación y publica
 6. Mostrar la arquitectura y la evidencia local de Swagger del backend.
 7. Cerrar con el estado actual, limitaciones y próximos pasos.
 
-| Campo | Estado                                                  |
-| --- |---------------------------------------------------------|
-| Plataforma | YouTube                                                 |
-| URL | [Video About the product](https://youtu.be/hL29tWQcrhQ) |
-| Plataforma | Clipcharm                                               |
-| URL | [Video About the product](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) |
-| Duración | 2:02 min                                                |
-| Participantes | Equipo Vitalita                                         |
+| Campo         | Estado                                                                                                                                                                                                                                                                                                                                                                                        |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Plataforma    | YouTube                                                                                                                                                                                                                                                                                                                                                                                       |
+| URL           | [Video About the product](https://youtu.be/hL29tWQcrhQ)                                                                                                                                                                                                                                                                                                                                       |
+| Plataforma    | Clipcharm                                                                                                                                                                                                                                                                                                                                                                                     |
+| URL           | [Video About the product](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) |
+| Duración      | 2:02 min                                                                                                                                                                                                                                                                                                                                                                                      |
+| Participantes | Equipo Vitalita                                                                                                                                                                                                                                                                                                                                                                               |
 
 # Conclusiones
 
@@ -3263,15 +3691,15 @@ En esta sección se contrastan los Problem Statements, Assumptions y Hypothesis 
 
 **3. Sobre los Hypothesis Statements.** La siguiente tabla resume el estado de cada hipótesis frente a su criterio de éxito:
 
-| Hipótesis | Criterio de éxito | Evidencia de la validación | Estado |
-| --- | --- | --- | --- |
-| H1. Registro de citas médicas | 80 % de las citas registradas dentro de las 24 horas | Alvaro Salazar y Matthew Okuhama destacaron la gestión de citas médicas | Evidencia cualitativa favorable; criterio cuantitativo no medido |
-| H2. Exámenes con evidencia | 70 % de exámenes con resultado o evidencia, localizables después | Ningún participante se refirió directamente a esta funcionalidad | Sin evidencia suficiente |
-| H3. Seguimiento diario | 60 % de cuidadoras registrando cinco de cada siete días | Alvaro Salazar, Jennifer Riveros y Winnie Merino valoraron los reportes diarios y el seguimiento de pacientes | Evidencia cualitativa favorable; criterio cuantitativo no medido |
-| H4. Recordatorios | 75 % de recordatorios revisados antes de su fecha | Jennifer Riveros usa alarmas y Winnie Merino tiene dificultades para recordar actividades pendientes | Necesidad confirmada; criterio cuantitativo no medido |
-| H5. Panel para familiares | 60 % de familiares invitados activos al menos una vez por semana | Kiara Poma, Luis Cisneros y Matthew Okuhama destacaron el panel familiar, el historial y el acceso por invitación | Evidencia cualitativa favorable; criterio cuantitativo no medido |
-| H6. Reporte consolidado | 80 % de participantes generan el reporte y encuentran la información | Kiara Poma pidió facilitar el acceso al resumen de emergencia desde el celular | Evidencia parcial |
-| H7. Suscripción y pagos | Usuarios completan el flujo de suscripción y se observa conversión | No se evaluó durante las entrevistas | No validada |
+| Hipótesis                     | Criterio de éxito                                                    | Evidencia de la validación                                                                                        | Estado                                                           |
+| ----------------------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| H1. Registro de citas médicas | 80 % de las citas registradas dentro de las 24 horas                 | Alvaro Salazar y Matthew Okuhama destacaron la gestión de citas médicas                                           | Evidencia cualitativa favorable; criterio cuantitativo no medido |
+| H2. Exámenes con evidencia    | 70 % de exámenes con resultado o evidencia, localizables después     | Ningún participante se refirió directamente a esta funcionalidad                                                  | Sin evidencia suficiente                                         |
+| H3. Seguimiento diario        | 60 % de cuidadoras registrando cinco de cada siete días              | Alvaro Salazar, Jennifer Riveros y Winnie Merino valoraron los reportes diarios y el seguimiento de pacientes     | Evidencia cualitativa favorable; criterio cuantitativo no medido |
+| H4. Recordatorios             | 75 % de recordatorios revisados antes de su fecha                    | Jennifer Riveros usa alarmas y Winnie Merino tiene dificultades para recordar actividades pendientes              | Necesidad confirmada; criterio cuantitativo no medido            |
+| H5. Panel para familiares     | 60 % de familiares invitados activos al menos una vez por semana     | Kiara Poma, Luis Cisneros y Matthew Okuhama destacaron el panel familiar, el historial y el acceso por invitación | Evidencia cualitativa favorable; criterio cuantitativo no medido |
+| H6. Reporte consolidado       | 80 % de participantes generan el reporte y encuentran la información | Kiara Poma pidió facilitar el acceso al resumen de emergencia desde el celular                                    | Evidencia parcial                                                |
+| H7. Suscripción y pagos       | Usuarios completan el flujo de suscripción y se observa conversión   | No se evaluó durante las entrevistas                                                                              | No validada                                                      |
 
 En conjunto, las hipótesis relacionadas con el seguimiento diario, las citas y el panel familiar cuentan con evidencia cualitativa favorable. Ninguna puede darse por validada según sus criterios cuantitativos, porque estos requieren medir el uso real durante un periodo determinado.
 
@@ -3283,43 +3711,19 @@ En conjunto, las hipótesis relacionadas con el seguimiento diario, las citas y 
 
 Las recomendaciones para el Roadmap de los productos digitales de Vitalita se organizan por horizonte:
 
-| Horizonte | Recomendación | Origen |
-| --- | --- | --- |
-| Corto plazo | Realizar un piloto de cuatro semanas con cuidadoras y familiares reales para medir los criterios de éxito de H1 a H7 con datos de uso | Conclusión 3 |
-| Corto plazo | Validar con usuarios el flujo completo de suscripción y pago (H7), y el reporte consolidado (H6) | Conclusión 3 |
-| Corto plazo | Ampliar la validación a cuidadoras mayores de 50 años, que son parte importante del segmento | Conclusión 2 |
-| Corto plazo | Aplicar las mejoras de usabilidad pedidas en la validación: botones más visibles, mensajes de confirmación más claros, indicaciones en los formularios y diferencia visual entre medicamentos pendientes y administrados | Entrevistas 1 y 2 |
-| Mediano plazo | Priorizar la experiencia móvil, con accesos rápidos y acceso directo al resumen de emergencia, evaluando una Progressive Web App | Entrevistas 2, 4 y 6 |
-| Mediano plazo | Agregar una sección de novedades recientes, filtros y categorías en el historial, la fecha de la última actualización y notificaciones personalizables para los familiares | Entrevistas 4, 5 y 6 |
-| Mediano plazo | Incorporar plantillas de observaciones frecuentes y organizar las actividades por horario, para cuidadoras que atienden a varios adultos mayores | Entrevista 3 |
-| Largo plazo | Explorar a las agencias de cuidado como canal de adquisición, a través del plan Agencia | Business Assumption 6 |
-| Largo plazo | Revisar con asesoría legal el tratamiento de datos de salud conforme a la Ley N.° 29733, antes de una operación comercial | Marco normativo |
+| Horizonte     | Recomendación                                                                                                                                                                                                            | Origen                |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
+| Corto plazo   | Realizar un piloto de cuatro semanas con cuidadoras y familiares reales para medir los criterios de éxito de H1 a H7 con datos de uso                                                                                    | Conclusión 3          |
+| Corto plazo   | Validar con usuarios el flujo completo de suscripción y pago (H7), y el reporte consolidado (H6)                                                                                                                         | Conclusión 3          |
+| Corto plazo   | Ampliar la validación a cuidadoras mayores de 50 años, que son parte importante del segmento                                                                                                                             | Conclusión 2          |
+| Corto plazo   | Aplicar las mejoras de usabilidad pedidas en la validación: botones más visibles, mensajes de confirmación más claros, indicaciones en los formularios y diferencia visual entre medicamentos pendientes y administrados | Entrevistas 1 y 2     |
+| Mediano plazo | Priorizar la experiencia móvil, con accesos rápidos y acceso directo al resumen de emergencia, evaluando una Progressive Web App                                                                                         | Entrevistas 2, 4 y 6  |
+| Mediano plazo | Agregar una sección de novedades recientes, filtros y categorías en el historial, la fecha de la última actualización y notificaciones personalizables para los familiares                                               | Entrevistas 4, 5 y 6  |
+| Mediano plazo | Incorporar plantillas de observaciones frecuentes y organizar las actividades por horario, para cuidadoras que atienden a varios adultos mayores                                                                         | Entrevista 3          |
+| Largo plazo   | Explorar a las agencias de cuidado como canal de adquisición, a través del plan Agencia                                                                                                                                  | Business Assumption 6 |
+| Largo plazo   | Revisar con asesoría legal el tratamiento de datos de salud conforme a la Ley N.° 29733, antes de una operación comercial                                                                                                | Marco normativo       |
 
 Para el equipo, se recomienda distribuir la autoría técnica mediante programación en pares y revisiones cruzadas de Pull Requests, y actualizar el tablero de gestión durante el Sprint y no solo al cerrarlo.
-
-## Video About-the-Team
-
-El video **About the team** presenta a los cinco integrantes de Mobvite y resume sus responsabilidades, aportes técnicos y aprendizajes durante el desarrollo de Vitalita. Cada participación relaciona el trabajo individual con el resultado colaborativo: planificación y coordinación, investigación con usuarios, implementación del frontend, integración de servicios, documentación y organización de los artefactos del proyecto.
-
-| Sección | Responsable | Contenido principal | Inicio | Fin |
-| --- | --- | --- | --- | --- |
-| Presentación y coordinación del trabajo | Paul Alexandro Espinoza Lopez | Organización del equipo, distribución de tareas, comunicación y seguimiento de los entregables | `00:00:00` | `00:03:13` |
-| Investigación, experiencia de usuario y Landing Page | Alicia Avril Navarro Chang | Entrevistas, análisis de usuarios, decisiones de diseño y aportes al Landing Page | `00:03:14` | `00:04:51` |
-| Implementación e integración de la Web Application | Jack Eddie Roque Tello | Desarrollo del frontend con Vue, integración de bounded contexts y servicios externos | `00:04:52` | `00:05:58` |
-| Apoyo en artefactos y consolidación del informe | Jorge Joseph Videla Ventura | Participación en la organización de artefactos y documentación del proyecto | `00:05:59` | `00:06:05` |
-| Arquitectura, documentación y cierre | Gabriel Stefano Yanac Flores | Planificación, diseño, documentación técnica y relación entre autenticación, perfiles y monitoreo | `00:06:06` | `00:07:14` |
-
-![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
-
-_Figura 60. Captura del Video About-the-Team de Mobvite._
-
-| Campo | Detalle |
-| --- | --- |
-| Título | About the team |
-| Plataforma | YouTube |
-| URL | [https://www.youtube.com/watch?v=bSnPePx1Fz0](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
-| Duración | `00:07:14` |
-| Público objetivo | Docentes, evaluadores, usuarios y visitantes interesados en conocer al equipo responsable de Vitalita |
 
 # Bibliografía
 
@@ -3338,8 +3742,8 @@ _Figura 60. Captura del Video About-the-Team de Mobvite._
 
 ## Arquitectura de software
 
-- Evans, E. (2003). *Domain-Driven Design: Tackling complexity in the heart of software*. Addison-Wesley.
-- Vernon, V. (2013). *Implementing Domain-Driven Design*. Addison-Wesley.
+- Evans, E. (2003). _Domain-Driven Design: Tackling complexity in the heart of software_. Addison-Wesley.
+- Vernon, V. (2013). _Implementing Domain-Driven Design_. Addison-Wesley.
 - Brown, S. (2026). [C4 model: Diagrams](https://c4model.com/diagrams).
 - Mermaid. (2026). [Flowcharts](https://mermaid.js.org/syntax/flowchart.html).
 - Mermaid. (2026). [Class diagrams](https://mermaid.js.org/syntax/classDiagram.html).
@@ -3365,8 +3769,8 @@ _Figura 60. Captura del Video About-the-Team de Mobvite._
 - Microsoft. (2026). [Entity Framework Core](https://learn.microsoft.com/ef/core/).
 - Oracle. (2026). [MySQL Connector/NET Developer Guide](https://dev.mysql.com/doc/connector-net/en/).
 - PingCAP. (2026). [TiDB Cloud documentation](https://docs.pingcap.com/tidbcloud/).
-- Jones, M., Bradley, J., & Sakimura, N. (2015). [*JSON Web Token (JWT)* (RFC 7519)](https://www.rfc-editor.org/rfc/rfc7519). Internet Engineering Task Force.
-- Nottingham, M., & Wilde, E. (2016). [*Problem Details for HTTP APIs* (RFC 7807)](https://www.rfc-editor.org/rfc/rfc7807). Internet Engineering Task Force.
+- Jones, M., Bradley, J., & Sakimura, N. (2015). [_JSON Web Token (JWT)_ (RFC 7519)](https://www.rfc-editor.org/rfc/rfc7519). Internet Engineering Task Force.
+- Nottingham, M., & Wilde, E. (2016). [_Problem Details for HTTP APIs_ (RFC 7807)](https://www.rfc-editor.org/rfc/rfc7807). Internet Engineering Task Force.
 - OpenAPI Initiative. (2026). [OpenAPI Specification](https://spec.openapis.org/oas/latest.html).
 - Scalar. (2026). [Scalar API Reference](https://github.com/scalar/scalar).
 
@@ -3387,29 +3791,22 @@ _Figura 60. Captura del Video About-the-Team de Mobvite._
 | Diagrama                      | Enlace al diagrama                                                                                                                                                                |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%25E2%2580%2594-Vitalita-BC-Corregidos?node-id=0-1&t=V7E9hCmnzgNpmGT9-0) |
-| **DesignLevel EventStorming** | [Pendiente de incorporar la URL del tablero](#461-design-level-eventstorming)                                                                                                     |
+| **DesignLevel EventStorming** | [DesignLevel EventStorming]()                                                                                                                                                     |
 | **Class Diagram**             | [Class Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-class-diagram.png)                                                            |
 | **Database Diagram**          | [Database Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-database-diagram.png)                                                      |
 
 **Anexo B. Enlaces relevantes**
 
-| Título                                     | Enlace                                                                                                   |
-| ------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
-| Organización de GitHub                     | [https://github.com/orgs/Mobvite/repositories](https://github.com/orgs/Mobvite/repositories)             |
-| Repositorio de documentación               | [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)                 |
-| Repositorio de la Landing Page             | [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)                       |
-| Landing Page Desplegada                    | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/)                       |
-| Repositorio del Frontend                   | [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend) |
-| Frontend Desplegado                        | [https://vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) |
-| Repositorio del Backend                    | [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)                                                                                                     |
-| Backend Desplegado (Scalar Documentation) | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
-| Documento OpenAPI | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
+| Título                                    | Enlace                                                                                                   |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Organización de GitHub                    | [https://github.com/orgs/Mobvite/repositories](https://github.com/orgs/Mobvite/repositories)             |
+| Repositorio de documentación              | [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)                 |
+| Repositorio de la Landing Page            | [https://github.com/Mobvite/langing-page](https://github.com/Mobvite/langing-page)                       |
+| Landing Page Desplegada                   | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/)                       |
+| Repositorio del Frontend                  | [https://github.com/Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend)             |
+| Frontend Desplegado                       | [https://vitalita-frontend.onrender.com/iam/sign-in](https://vitalita-frontend.onrender.com/iam/sign-in) |
+| Repositorio del Backend                   | [https://github.com/Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend)               |
+| Backend Desplegado (Scalar Documentation) | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar)                     |
+| Documento OpenAPI                         | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json)   |
 
 _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se conservan como evidencia del Sprint 3._
-
-**Anexo C. Videos de Exposiciones**
-
-| Video | Contenido | Duración | Microsoft Stream | YouTube |
-| --- | --- | --- | --- | --- |
-| **Video About-the-Product** | Problema, segmentos objetivo, propuesta de valor y recorrido por las funciones principales de Vitalita | `00:02:02` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/hL29tWQcrhQ) |
-| **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Pendiente de publicación | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
