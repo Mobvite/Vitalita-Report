@@ -3947,6 +3947,10 @@ El video **About-the-Product** presenta la versión final de Vitalita en 5:00 mi
 | `04:37`           | Planes                                   |
 | `04:52`           | Cierre                                   |
 
+![Captura del Video About-the-Product](assets/images/others/about-the-product-tb2.jpg)
+
+_Figura 83. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
+
 | Campo         | Estado                                                                                                                                                                                                                                                                                                                                                                                        |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Plataforma    | YouTube                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -4018,7 +4022,7 @@ El video **About the team** presenta a los cinco integrantes de Mobvite y resume
 
 ![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
 
-_Figura 83. Captura del Video About-the-Team de Mobvite._
+_Figura 84. Captura del Video About-the-Team de Mobvite._
 
 | Campo | Detalle |
 | --- | --- |
