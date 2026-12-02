@@ -3236,22 +3236,141 @@ Estas preguntas se realizarán a ambos segmentos después de completar las activ
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-La matriz heurística queda preparada para completarse después de realizar las entrevistas y observar las tareas con participantes reales.
+Con el objetivo de identificar problemas de usabilidad y
+oportunidades de mejora en Vitalita, se realizó una evaluación
+heurística basada en los diez principios de usabilidad
+propuestos por Jakob Nielsen.
 
-| Heurística de Nielsen              | Pantalla objetivo                     | Evidencia requerida                                 | Estado    |
-| ---------------------------------- | ------------------------------------- | --------------------------------------------------- | --------- |
-| Visibilidad del estado del sistema | Login, reportes, signos vitales       | Mensajes de carga, éxito y error                    | Pendiente |
-| Correspondencia con el mundo real  | Resumen de salud, historial           | Terminología comprensible para cuidadora y familiar | Pendiente |
-| Control y libertad                 | Formularios y navegación              | Cancelar, volver y corregir registros               | Pendiente |
-| Consistencia y estándares          | Todas las vistas                      | Botones, etiquetas, iconos y colores coherentes     | Pendiente |
-| Prevención de errores              | Signos vitales y medicamentos         | Validaciones antes de guardar                       | Pendiente |
-| Reconocimiento antes que recuerdo  | Dashboard e historial                 | Acciones visibles y datos contextualizados          | Pendiente |
-| Flexibilidad y eficiencia          | Historial y calendario                | Filtros, selección de paciente y accesos rápidos    | Pendiente |
-| Diseño estético y minimalista      | Landing Page y dashboard              | Jerarquía visual y densidad de información          | Pendiente |
-| Recuperación ante errores          | Login y formularios                   | Mensajes accionables y conservación de datos        | Pendiente |
-| Ayuda y documentación              | Suscripciones y resumen de emergencia | Textos de apoyo y estados explicativos              | Pendiente |
+La evaluación comprende el Landing Page y la Web Application,
+considerando aspectos de navegación, consistencia visual,
+accesibilidad, comprensión de la información, prevención de
+errores y facilidad de interacción.
 
----
+Para clasificar los problemas identificados se emplea la
+siguiente escala de severidad:
+
+| Severidad | Clasificación | Descripción                                                    |
+| --------- | ------------- | -------------------------------------------------------------- |
+| 1         | Cosmético     | Problema de presentación que no impide completar una tarea.    |
+| 2         | Menor         | Problema que genera dificultades leves durante la interacción. |
+| 3         | Mayor         | Problema que dificulta considerablemente una tarea importante. |
+| 4         | Crítico       | Problema grave que requiere una corrección prioritaria.        |
+
+#### Evaluación heurística del Landing Page
+
+Se evaluó la versión desplegada del Landing Page de Vitalita,
+considerando su presentación en escritorio y una vista móvil.
+
+Durante la evaluación se revisó la navegación entre secciones,
+el selector de idioma, el carrusel de planes, los botones de
+registro e inicio de sesión, las preguntas frecuentes, la
+navegación mediante teclado y los enlaces del footer.
+
+Las pruebas realizadas permitieron comprobar el funcionamiento
+de estos elementos en los escenarios evaluados.
+
+#### Resultados de la evaluación
+
+| ID  | Heurística                                            | Resultado                                                                                                             |
+| --- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| H01 | Visibilidad del estado del sistema                    | La navegación identifica la sección activa y el selector de idioma indica la opción seleccionada.                     |
+| H02 | Correspondencia con el mundo real                     | Se identificó una oportunidad de mejora en la descripción del monitoreo en tiempo real.                               |
+| H03 | Control y libertad del usuario                        | El usuario puede desplazarse entre las diferentes secciones mediante el menú de navegación.                           |
+| H04 | Consistencia y estándares                             | Se identificó una inconsistencia en la denominación del plan gratuito.                                                |
+| H05 | Prevención de errores                                 | Los botones redirigen correctamente a la aplicación. La evaluación de formularios se realizará en la Web Application. |
+| H06 | Reconocimiento antes que recuerdo                     | Se identificó una oportunidad de mejora en la presentación de la acción dirigida a familiares.                        |
+| H07 | Flexibilidad y eficiencia de uso                      | Se verificó la navegación mediante teclado y el funcionamiento del selector de idioma.                                |
+| H08 | Diseño estético y minimalista                         | Se identificó una oportunidad de mejora en la distribución del espacio del Hero.                                      |
+| H09 | Reconocimiento, diagnóstico y recuperación de errores | Pendiente de evaluación en la Web Application.                                                                        |
+| H10 | Ayuda y documentación                                 | Se dispone de preguntas frecuentes, información legal y canales de contacto visibles.                                 |
+
+#### HE-01. Diferencia de jerarquía entre segmentos objetivo
+
+- **Heurística:** H06. Reconocimiento antes que recuerdo.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Hero principal del Landing Page.
+- **Problema:** La opción dirigida a cuidadores se presenta
+  como un botón sólido, mientras que la opción dirigida a
+  familiares aparece únicamente como texto. Esta diferencia
+  puede dificultar el reconocimiento de la segunda opción
+  como elemento interactivo.
+- **Recomendación:** Incorporar un estilo de botón secundario
+  con borde visible para la opción dirigida a familiares.
+
+![HE-01](assets/images/new_landing/hero_principal.png)
+
+_Evidencia HE-01. Presentación de las acciones principales._
+
+#### HE-02. Interpretación ambigua del monitoreo en tiempo real
+
+- **Heurística:** H02. Correspondencia entre el sistema y el mundo real.
+- **Severidad:** 2 - Menor.
+- **Ubicación:** Sección For Families and Emergencies.
+- **Problema:** La expresión Real-Time Monitoring y la imagen
+  de monitoreo 24/7 podrían generar expectativas de un
+  seguimiento automatizado y continuo del estado del adulto
+  mayor, cuando la plataforma permite consultar los registros
+  introducidos en el sistema.
+- **Recomendación:** Emplear una descripción más precisa del
+  seguimiento e incorporar una captura representativa del
+  dashboard familiar.
+
+![HE-02](assets/images/new_landing/for_families.png)
+
+_Evidencia HE-02. Descripción del seguimiento familiar._
+
+#### HE-03. Inconsistencia en la nomenclatura de los planes
+
+- **Heurística:** H04. Consistencia y estándares.
+- **Severidad:** 1 - Cosmético.
+- **Ubicación:** Secciones Plans y FAQ.
+- **Problema:** El plan gratuito se denomina Freemium en la
+  sección de planes y Free Plan en las preguntas frecuentes,
+  lo que puede generar confusión.
+- **Recomendación:** Unificar la denominación del plan gratuito
+  en todas las secciones del producto.
+
+![HE-03A](assets/images/new_landing/for_families.png)
+
+_Evidencia HE-03A. Denominación Freemium en la sección de planes._
+
+![HE-03B](assets/images/new_landing/faq.png)
+
+_Evidencia HE-03B. Denominación Free Plan en las preguntas frecuentes._
+
+#### HE-04. Aprovechamiento del espacio en pantallas amplias
+
+- **Heurística:** H08. Diseño estético y minimalista.
+- **Severidad:** 1 - Cosmético.
+- **Ubicación:** Hero principal del Landing Page.
+- **Problema:** En resoluciones amplias existe una separación
+  considerable entre el contenido textual y el elemento
+  gráfico, generando un espacio central poco aprovechado.
+- **Recomendación:** Establecer un ancho máximo para el
+  contenedor principal y ajustar la distribución de columnas
+  para mejorar el equilibrio visual.
+
+![HE-04](assets/images/new_landing/hero_principal.png)
+
+_Evidencia HE-04. Distribución del contenido en escritorio._
+
+#### Conclusiones de la evaluación del Landing Page
+
+La evaluación permitió identificar cuatro oportunidades de
+mejora, correspondientes a dos problemas cosméticos y dos
+problemas de severidad menor.
+
+En los escenarios revisados no se identificaron problemas
+de severidad mayor o crítica. Los elementos de navegación,
+internacionalización y acceso a las funcionalidades principales
+respondieron correctamente durante las pruebas realizadas.
+
+Las recomendaciones se orientan principalmente a mejorar
+la consistencia de la información, la identificación de las
+acciones interactivas y el equilibrio visual del contenido.
+
+La evaluación se complementará con la revisión de los flujos
+funcionales de la Web Application.
 
 ## 5.4. Video About-the-Product
 
