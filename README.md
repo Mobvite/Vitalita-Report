@@ -3936,17 +3936,7 @@ niveles de familiaridad con la tecnología.
 
 ## 5.4. Video About-the-Product
 
-El video de presentación del producto queda **pendiente de grabación y publicación**. No se incorpora una URL ficticia.
-
-**Guion recomendado:**
-
-1. Presentar el problema de información dispersa en el cuidado de adultos mayores.
-2. Presentar a Mobvite y los segmentos objetivo.
-3. Explicar la propuesta de valor de Vitalita.
-4. Mostrar el recorrido de la cuidadora: login, resumen, monitoreo, medicación e historial.
-5. Mostrar el recorrido del familiar: invitación, dashboard, historial y resumen de emergencia.
-6. Mostrar la arquitectura y la evidencia local de Swagger del backend.
-7. Cerrar con el estado actual, limitaciones y próximos pasos.
+El video **About-the-Product** presenta Vitalita en 2:02 minutos. Inicia con el problema de la información dispersa en el cuidado de adultos mayores y expone la propuesta de valor de Vitalita: un registro único del cuidado diario compartido entre la cuidadora y la familia. Luego muestra el recorrido de la cuidadora en la Web Application y el recorrido del familiar que accede por invitación al seguimiento, y termina con un cierre que resume la propuesta.
 
 | Campo         | Estado                                                                                                                                                                                                                                                                                                                                                                                        |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
