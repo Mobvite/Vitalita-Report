@@ -3637,9 +3637,9 @@ En el Sprint 4 se incorporaron los recursos de Subscriptions (Plans, Subscriptio
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-Los tres productos se publican desde la rama `main` de su repositorio. El trabajo se integra primero en `develop` mediante pull requests y el despliegue se dispara cuando se fusiona un pull request de release de `develop` hacia `main`: Render reconstruye la Web Application y Vitalita API, y GitHub Pages vuelve a publicar el Landing Page. Las capturas se tomaron el 02/12/2026 sobre las URL públicas.
+Los tres productos se publican desde la rama `main` de sus respectivos repositorios. El trabajo se integra primero en `develop` mediante pull requests y posteriormente se consolida mediante pull requests de release hacia `main`. Render permite reconstruir y publicar la Web Application y Vitalita API, mientras que GitHub Pages vuelve a publicar el Landing Page mediante su workflow de despliegue. Las evidencias recopiladas el 02/12/2026 incluyen las URL públicas y la configuración de los servicios desplegados.
 
-| Producto        | Plataforma                                   | Rama   | Disparo del despliegue                                       | URL final                                                                            |
+| Producto        | Plataforma                                   | Rama   | Merge `develop` → `main` y despliegue manual desde Render    | URL final                                                                            |
 | --------------- | -------------------------------------------- | ------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
 | Landing Page    | GitHub Pages                                 | `main` | Merge `develop` → `main` (workflow `pages-build-deployment`) | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/)   |
 | Web Application | Render (sitio estático)                      | `main` | Merge `develop` → `main` (despliegue automático de Render)   | [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com)     |
@@ -3660,7 +3660,7 @@ _Figura 95. Landing Page publicado en GitHub Pages, en la sección del video Abo
 
 ##### Web Application
 
-La Web Application (Vue 3 con Vite) se publica en Render como sitio estático desde la rama `main` de [Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend): Render ejecuta `npm install` y `npm run build` y sirve el contenido generado por Vite. La configuración de producción está en `.env.production`, sin secretos:
+La Web Application (Vue 3 con Vite) se publica en Render como sitio estático desde la rama `main` de [Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend): Render ejecuta `npm ci --include=dev && npm run build` y publica el contenido generado por Vite en el directorio `dist`. La configuración de producción está en `.env.production`, sin secretos:
 
 - `VITE_VITALITA_API_URL`: URL base de Vitalita API (`https://vitalita-api.onrender.com/api/v1`), junto con la ruta de cada recurso (`VITE_*_ENDPOINT_PATH`).
 - Feature flags `VITE_FEATURE_MONITORING_EXTENDED`, `VITE_FEATURE_PLANNING` y `VITE_FEATURE_ASSET_MANAGEMENT`, activados en el Sprint 4 al publicarse esos recursos en la API.
@@ -3710,7 +3710,81 @@ _Figura 100. Pull request de release #25 de `develop` hacia `main` en `vitalita-
 
 ##### Configuración en Render y TiDB Cloud
 
-<!-- Aquí van las capturas de Jack Roque de la configuración en Render (servicios, variables de entorno sin valores visibles y auto-deploy desde main) y de TiDB Cloud (instancia vitalita). -->
+Durante el Sprint 4 se consolidó la infraestructura de
+despliegue de Vitalita mediante Render para la publicación
+de la Web Application y Vitalita API, y TiDB Cloud para
+la persistencia de información.
+
+**Panel de servicios de Render**
+
+El panel principal de Render permite visualizar los dos
+servicios correspondientes a Vitalita, ambos con estado
+Deployed:
+
+- `vitalita-frontend`: sitio estático que aloja la Web Application.
+- `vitalita-api`: servicio web desplegado mediante Docker.
+
+![Render Dashboard](assets/images/sprint-04/render-dashboard.jpg)
+
+_Evidencia adicional de despliegue 1. Panel de Render con los servicios del frontend y backend desplegados correctamente._
+
+**Historial de despliegues de Vitalita API**
+
+El historial de eventos de Render registra los despliegues
+realizados sobre la rama `main` del repositorio
+`Mobvite/vitalita-backend`.
+
+El último despliegue mostrado corresponde al commit
+`39e50d3`, asociado al pull request #25, publicado
+correctamente el 2 de diciembre de 2026 y disponible
+en estado Live.
+
+![Render API Events](assets/images/sprint-04/render-api-events.jpg)
+
+_Evidencia adicional de despliegue 2. Historial de eventos de Vitalita API con el último despliegue en estado Live._
+
+**Configuración de variables de entorno**
+
+Vitalita API utiliza variables de entorno configuradas
+directamente en Render para gestionar los parámetros de
+autenticación, la firma de tokens JWT, la conexión con
+TiDB Cloud, los orígenes permitidos mediante CORS y la
+integración con la pasarela de pagos Culqi.
+
+Por motivos de seguridad, los valores de las variables
+de entorno se mantienen ocultos en las evidencias
+presentadas.
+
+![Render API Environment](assets/images/sprint-04/render-api-environment.jpg)
+
+_Evidencia adicional de despliegue 3. Configuración de variables de entorno del backend con sus valores ocultos._
+
+**Configuración de la Web Application**
+
+La Web Application se encuentra configurada en Render
+como un sitio estático vinculado al repositorio
+`Mobvite/vitalita-frontend`, utilizando la rama `main`
+como fuente de construcción y publicación.
+
+| Parámetro           | Configuración                           |
+| ------------------- | --------------------------------------- |
+| Nombre del servicio | vitalita-frontend                       |
+| Tipo de servicio    | Static Site                             |
+| Repositorio         | Mobvite/vitalita-frontend               |
+| Rama                | main                                    |
+| Build Command       | `npm ci --include=dev && npm run build` |
+| Publish Directory   | `dist`                                  |
+
+El comando de construcción instala las dependencias
+definidas en el proyecto y genera los archivos de
+distribución mediante Vite. Render publica posteriormente
+el contenido del directorio `dist`.
+
+![Render Frontend Settings](assets/images/sprint-04/render-frontend-settings.jpg)
+
+_Evidencia adicional de despliegue 4. Configuración del repositorio, rama, comando de construcción y directorio de publicación del frontend._
+
+<!-- Pendiente: incorporar evidencia del cluster y la base de datos vitalita en TiDB Cloud. -->
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
