@@ -87,7 +87,15 @@ Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despli
 
 ### TB2
 
-Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
+Para TB2 el equipo adoptó GitFlow en el repositorio del informe y documentó el Sprint 4. Los aportes de cada integrante, según el `git log` de los cuatro repositorios desde el 26/11/2026, fueron los siguientes:
+
+| Integrante | Aportes en TB2 | Commits desde el 26/11/2026 |
+| --- | --- | --- |
+| Jack Roque | Implementó en Vitalita API los recursos restantes de Monitoring (Medication Administrations, Medical Appointments, Medical Exams y Care Activities), Planning (Reminders y Notifications) y Asset Management (Clinical Assets, Exam Evidences y Emergency Reports), y en la Web Application los formularios de esos módulos, la activación de sus feature flags y las fotos de perfil. Fusionó los releases de `develop` hacia `main` que desplegaron ambos productos en Render. | `vitalita-backend`: 6; `vitalita-frontend`: 19 |
+| Alicia Navarro | Integró la Web Application con Vitalita API (IAM, Profiles y configuración de entornos), implementó Subscriptions con pagos mediante Culqi, reemplazó Swagger UI por Scalar y actualizó el Landing Page (video About-the-Product y textos legales). En el informe aplicó GitFlow, redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y documentó las evidencias del Sprint 4. | `vitalita-frontend`: 25; `vitalita-backend`: 14; `langing-page`: 10; `Vitalita-Report`: 49 |
+| Gabriel Yanac | Realizó la evaluación heurística del Landing Page y de la Web Application con sus evidencias, registró y analizó las entrevistas de validación y actualizó su Student Outcome. | `Vitalita-Report`: 6 |
+| Jorge Videla | Incorporó las evidencias de colaboración de TB2 y el video About-the-Team. | `Vitalita-Report`: 2 |
+| Paul Espinoza | Actualizó el Sprint Backlog del Sprint 3, agregó los tableros de Trello de los Sprints 3 y 4 y coordinó los testimonios del video About-the-Product. | `Vitalita-Report`: 4 |
 
 Como evidencia de la colaboración durante la entrega se revisaron los gráficos de **Contributors** y los **Pull Requests cerrados** de los cuatro repositorios del producto. Estas capturas permiten contrastar la participación registrada en Git con la integración de cambios mediante revisión de ramas.
 
@@ -4406,7 +4414,7 @@ En esta sección se contrastan los Problem Statements, Assumptions y Hypothesis 
 
 En conjunto, las hipótesis relacionadas con el seguimiento diario, las citas y el panel familiar cuentan con evidencia cualitativa favorable. Ninguna puede darse por validada según sus criterios cuantitativos, porque estos requieren medir el uso real durante un periodo determinado.
 
-**4. Sobre la solución desarrollada.** Al cierre del proyecto, Vitalita cuenta con un Landing Page desplegado en GitHub Pages, con soporte en inglés y español y llamadas a la acción hacia la Web Application para cada segmento; una Web Application desplegada en Render; y un RESTful API propio desarrollado con ASP.NET Core, organizado por bounded contexts siguiendo Domain-Driven Design, con autenticación mediante JWT, persistencia en TiDB Cloud y documentación con OpenAPI. [Confirmar al cierre del Sprint 4: la Web Application consume el RESTful API desplegado en todos sus módulos.]
+**4. Sobre la solución desarrollada.** Al cierre del proyecto, Vitalita cuenta con un Landing Page desplegado en GitHub Pages, con soporte en inglés y español y llamadas a la acción hacia la Web Application para cada segmento; una Web Application desplegada en Render; y un RESTful API propio desarrollado con ASP.NET Core, organizado por bounded contexts siguiendo Domain-Driven Design, con autenticación mediante JWT, persistencia en TiDB Cloud y documentación con OpenAPI. Al cierre del Sprint 4, la Web Application consume Vitalita API en todos sus módulos. El documento OpenAPI publicado ([https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json)) registra 21 recursos de negocio, además del health check, en 45 rutas y 83 operaciones, y se consulta con Scalar. El pago de las suscripciones se integra con Culqi como servicio de terceros, en modo prueba.
 
 **5. Sobre el trabajo en equipo.** El uso de GitFlow, Conventional Commits y Pull Requests permitió mantener la trazabilidad entre las User Stories, los commits y las evidencias de cada Sprint. Como aprendizaje, la autoría técnica quedó concentrada en pocos integrantes y el tablero de gestión no siempre se actualizó al ritmo del desarrollo, lo que dificultó reflejar el avance real en algunos Sprints.
 
