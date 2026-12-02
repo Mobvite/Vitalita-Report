@@ -3052,7 +3052,9 @@ El Sprint Backlog 4 descompone las Technical Stories TS05, TS06, TS08, TS09 y TS
 | —                      | WI04-15      | Despliegue final y datos de demostración | Integración develop→main, despliegue en Render, variables de entorno y datos demo.                            |                  3 | Jack Roque, Alicia Navarro | Done       |
 | **Total**              |              |                                          |                                                                                                               |             **62** |                            |            |
 
-<!-- Pendiente: captura del tablero de Trello del Sprint 4 (assets/images/sprint-04/trello-board-sprint-4.png) -->
+![Sprint 4 Trello board](assets/images/sprint-04/trello-board-sprint-4.png)
+
+_Figura 60. Tablero de Trello del Sprint 4 de Vitalita con las listas To Do, In progress y Done del Sprint Backlog 4._
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -3141,97 +3143,97 @@ Al cierre del Sprint 4, la Web Application desplegada en Render consume Vitalita
 
 ![Caregiver sign-in](assets/images/sprint-04/caregiver-sign-in.png)
 
-_Figura 60. Inicio de sesión con selección de perfil (cuidadora o familiar), autenticado contra Vitalita API con JWT._
+_Figura 61. Inicio de sesión con selección de perfil (cuidadora o familiar), autenticado contra Vitalita API con JWT._
 
 ![Caregiver dashboard](assets/images/sprint-04/caregiver-dashboard.png)
 
-_Figura 61. Panel de la cuidadora con el estado del adulto mayor seleccionado, últimos signos vitales, medicación del día y recordatorios._
+_Figura 62. Panel de la cuidadora con el estado del adulto mayor seleccionado, últimos signos vitales, medicación del día y recordatorios._
 
 ![Older adults](assets/images/sprint-04/caregiver-older-adults.png)
 
-_Figura 62. Listado de adultos mayores con el límite del plan, contacto de emergencia y acciones de edición y archivo._
+_Figura 63. Listado de adultos mayores con el límite del plan, contacto de emergencia y acciones de edición y archivo._
 
 ![Older adult detail](assets/images/sprint-04/caregiver-older-adult-detail.png)
 
-_Figura 63. Detalle del adulto mayor con foto, datos de salud, contacto de emergencia y accesos a medicación, exámenes y familiares._
+_Figura 64. Detalle del adulto mayor con foto, datos de salud, contacto de emergencia y accesos a medicación, exámenes y familiares._
 
 ![Register vital signs](assets/images/sprint-04/caregiver-health-summary-vital-signs.png)
 
-_Figura 64. Registro de signos vitales con presión sistólica y diastólica agrupadas y rangos normales de referencia._
+_Figura 65. Registro de signos vitales con presión sistólica y diastólica agrupadas y rangos normales de referencia._
 
 ![Daily report](assets/images/sprint-04/caregiver-daily-report.png)
 
-_Figura 65. Registro del reporte diario con estado de ánimo, condición general y observaciones de cuidado._
+_Figura 66. Registro del reporte diario con estado de ánimo, condición general y observaciones de cuidado._
 
 ![Daily notes and care activities](assets/images/sprint-04/caregiver-care-activities.png)
 
-_Figura 66. Notas diarias por categoría (observación, medicación, alimentación, síntomas y terapia) con el resumen del día._
+_Figura 67. Notas diarias por categoría (observación, medicación, alimentación, síntomas y terapia) con el resumen del día._
 
 ![Manage medications](assets/images/sprint-04/caregiver-medications.png)
 
-_Figura 67. Gestión de medicamentos activos con sus horarios de administración._
+_Figura 68. Gestión de medicamentos activos con sus horarios de administración._
 
 ![Dose registration](assets/images/sprint-04/caregiver-dose-registration.png)
 
-_Figura 68. Medicación del día con la dosis de las 08:00 marcada como administrada y la acción para registrar la de las 20:00._
+_Figura 69. Medicación del día con la dosis de las 08:00 marcada como administrada y la acción para registrar la de las 20:00._
 
 ![Medical appointments](assets/images/sprint-04/caregiver-medical-appointments.png)
 
-_Figura 69. Citas médicas programadas con especialidad, profesional, lugar, fecha y estado._
+_Figura 70. Citas médicas programadas con especialidad, profesional, lugar, fecha y estado._
 
 ![Medical exams](assets/images/sprint-04/caregiver-medical-exams.png)
 
-_Figura 70. Exámenes médicos con indicadores, búsqueda, resultado registrado y evidencia adjunta._
+_Figura 71. Exámenes médicos con indicadores, búsqueda, resultado registrado y evidencia adjunta._
 
 ![Exam evidences](assets/images/sprint-04/caregiver-exam-evidences.png)
 
-_Figura 71. Evidencias de un examen con el archivo cargado y la zona para adjuntar nuevos documentos._
+_Figura 72. Evidencias de un examen con el archivo cargado y la zona para adjuntar nuevos documentos._
 
 ![Calendar and reminders](assets/images/sprint-04/caregiver-reminders.png)
 
-_Figura 72. Calendario mensual con próximos eventos y recordatorios de medicación y citas._
+_Figura 73. Calendario mensual con próximos eventos y recordatorios de medicación y citas._
 
 ![Emergency summary](assets/images/sprint-04/caregiver-emergency-summary.png)
 
-_Figura 73. Resumen de emergencia con alergias, condiciones crónicas, medicación actual, últimos signos vitales y exámenes recientes, exportable a PDF._
+_Figura 74. Resumen de emergencia con alergias, condiciones crónicas, medicación actual, últimos signos vitales y exámenes recientes, exportable a PDF._
 
 ![Invite family member](assets/images/sprint-04/caregiver-invite-family-member.png)
 
-_Figura 74. Invitación de un familiar con acceso de solo lectura, indicando su correo y parentesco._
+_Figura 75. Invitación de un familiar con acceso de solo lectura, indicando su correo y parentesco._
 
 ##### Recorrido del familiar
 
 ![Family dashboard](assets/images/sprint-04/family-dashboard.png)
 
-_Figura 75. Panel del familiar con el estado del día, signos vitales, resumen de dosis y citas y últimos registros._
+_Figura 76. Panel del familiar con el estado del día, signos vitales, resumen de dosis y citas y últimos registros._
 
 ![Family notifications](assets/images/sprint-04/family-notifications.png)
 
-_Figura 76. Notificaciones del familiar con el aviso de un nuevo resultado de examen._
+_Figura 77. Notificaciones del familiar con el aviso de un nuevo resultado de examen._
 
 ![Older adult history](assets/images/sprint-04/family-older-adult-history.png)
 
-_Figura 77. Historial consolidado del adulto mayor con filtros por palabra clave, fecha y tipo de registro._
+_Figura 78. Historial consolidado del adulto mayor con filtros por palabra clave, fecha y tipo de registro._
 
 ##### Suscripción y pago
 
 ![Plan catalog](assets/images/sprint-04/caregiver-plan-catalog.png)
 
-_Figura 78. Catálogo de planes Freemium, Pro y Agencia con el plan vigente destacado._
+_Figura 79. Catálogo de planes Freemium, Pro y Agencia con el plan vigente destacado._
 
 ![Culqi checkout](assets/images/sprint-04/caregiver-culqi-checkout.png)
 
-_Figura 79. Checkout de Culqi en modo prueba para el plan Agencia, con pago por tarjeta o Yape._
+_Figura 80. Checkout de Culqi en modo prueba para el plan Agencia, con pago por tarjeta o Yape._
 
 ![My subscription](assets/images/sprint-04/caregiver-my-subscription.png)
 
-_Figura 80. Suscripción activa con vigencia, uso del plan e historial de pagos aprobados y rechazados._
+_Figura 81. Suscripción activa con vigencia, uso del plan e historial de pagos aprobados y rechazados._
 
 ##### Versión móvil
 
 ![Mobile sign-in](assets/images/sprint-04/mobile-sign-in.png)
 
-_Figura 81. Inicio de sesión en la versión móvil, con el selector de idioma en la cabecera._
+_Figura 82. Inicio de sesión en la versión móvil, con el selector de idioma en la cabecera._
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -4017,7 +4019,7 @@ El video **About the team** presenta a los cinco integrantes de Mobvite y resume
 
 ![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
 
-_Figura 82. Captura del Video About-the-Team de Mobvite._
+_Figura 83. Captura del Video About-the-Team de Mobvite._
 
 | Campo | Detalle |
 | --- | --- |
