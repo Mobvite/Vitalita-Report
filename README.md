@@ -34,6 +34,70 @@ Producto: **Vitalita**
 
 </div>
 
+# Registro de Versiones del Informe
+
+| Versión | Fecha | Autor | Descripción de modificación |
+| --- | --- | --- | --- |
+| v0.1.0 | 2026-09-01 | Espinoza Lopez, Paul | Estructura inicial del documento. |
+| v0.2.0 | 2026-09-10 | Todos | Capítulos I a IV y Sprint 1 para AV1. |
+| v1.0.0 | 2026-09-18 | Todos | Entrega AV1. |
+| v1.1.0 | 2026-09-28 | Navarro Chang, Alicia Avril | Corrección de la carátula, potencial demográfico de los segmentos y precios del benchmark según retroalimentación de AV1. |
+| v1.2.0 | 2026-09-29 | Roque Tello, Jack Eddie | Sprint 2, Separación de Technical Stories y nuevas User Stories. |
+| v1.3.0 | 2026-09-30 | Gabriel Stefano, Yanac Flores | Diagramas generales de clases y de base de datos; actualización de proveedores externos. |
+| v1.4.0 | 2026-10-02 | Videla Ventura, Jorge Joseph | división de historias de 8 SP, conclusiones, bibliografía y anexos. |
+| v1.5.0 | 2026-10-04 | Todos | Desarrollo frontend de Vitalita |
+| v2.0.0 | 2026-10-05 | Todos | Entrega TB1. |
+| v2.1.0 | 2026-11-13 | Todos | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI. |
+| v3.0.0 | 2026-11-13 | Todos | Entrega AV2. |
+| v3.1.0 | 2026-11-26 | Navarro Chang, Alicia Avril | Conclusiones, recomendaciones y bibliografía en APA; numeración de figuras, tabla de contenido y corrección de encabezados; adopción de GitFlow (develop y pull requests) en el repositorio del informe. |
+| v3.2.0 | 2026-11-30 | Todos | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management. |
+| v4.0.0 | 2026-12-02 | Todos | Entrega TB2. |
+
+---
+
+# Project Report Collaboration Insights
+
+**Repositorio del informe:** [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)
+
+El informe se elabora como Docs-as-Code en Markdown y aplica Conventional Commits. Hasta AV2 los aportes se integraban directamente en la rama `main`. A partir de TB2, atendiendo la retroalimentación de AV2, el repositorio sigue GitFlow: la rama `develop` concentra el trabajo en curso, cada cambio se desarrolla en una rama `docs/*`, `fix/*` o `chore/*` creada desde `develop` y se integra mediante un pull request, y la versión entregada se publica en `main` al cerrar la entrega. Así cada aporte queda asociado a su autor, a su rama y a su revisión.
+
+### AV1
+
+Para AV1 el equipo distribuyó los Capítulos I a IV y la sección del Sprint 1. La consolidación final estuvo a cargo de Paul Alexandro Espinoza Lopez, quien revisó la coherencia entre secciones antes de la entrega.
+
+![Contributors AV1](assets/images/others/contributors1.png)
+
+_Figura 1. Contributors del repositorio del informe durante AV1._
+
+### TB1
+
+Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. Alicia Navarro incorporó las correcciones de AV1 en la carátula, el potencial demográfico de los segmentos y los precios del benchmark. Jack Roque documentó el Sprint 2, separó las Technical Stories e incorporó las nuevas User Stories. Gabriel Yanac elaboró los diagramas generales de clases y de base de datos y actualizó los proveedores externos. Jorge Videla dividió las historias de 8 Story Points y consolidó las conclusiones, la bibliografía y los anexos. La sección de desarrollo del frontend fue elaborada por todo el equipo.
+
+![Contributors TB1](assets/images/others/contributors-tb1.png)
+
+_Figura 2. Contributors del repositorio del informe durante TB1._
+
+![Commits TB1](assets/images/others/commits-report-tb1.png)
+
+_Figura 3. Actividad de commits del repositorio del informe durante TB1._
+
+### AV2
+
+Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despliegue público en Render, la persistencia en TiDB Cloud y la documentación de los endpoints con OpenAPI.
+
+### TB2
+
+Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
+
+Como evidencia de la colaboración durante la entrega se revisaron los gráficos de **Contributors** y los **Pull Requests cerrados** de los cuatro repositorios del producto. Estas capturas permiten contrastar la participación registrada en Git con la integración de cambios mediante revisión de ramas.
+
+| Repositorio | Contributors — TB2 | Pull Requests cerrados — TB2 |
+| --- | --- | --- |
+| **Vitalita-Report** | ![Contributors TB2 del informe](assets/images/others/contributors-tb2.png) | ![Pull Requests cerrados TB2 del informe](assets/images/others/pull-requests-tb2.png) |
+| **vitalita-frontend** | ![Contributors TB2 del frontend](assets/images/others/contributors-vitalita-frontend-tb2.png) | ![Pull Requests cerrados TB2 del frontend](assets/images/others/pull-requests-vitalita-frontend-tb2.png) |
+| **vitalita-backend** | ![Contributors TB2 del backend](assets/images/others/contributors-vitalita-backend-tb2.png) | ![Pull Requests cerrados TB2 del backend](assets/images/others/pull-requests-vitalita-backend-tb2.png) |
+| **langing-page** | ![Contributors TB2 del Landing Page](assets/images/others/contributors-langing-page-tb2.png) | ![Pull Requests cerrados TB2 del Landing Page](assets/images/others/pull-requests-langing-page-tb2.png) |
+
 # Tabla de contenido
 
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
@@ -168,70 +232,6 @@ Producto: **Vitalita**
   - [Desarrollo del RESTful API](#desarrollo-del-restful-api)
   - [Gestión del proyecto, código fuente y despliegue](#gestión-del-proyecto-código-fuente-y-despliegue)
 - [Anexos](#anexos)
-
-# Registro de Versiones del Informe
-
-| Versión | Fecha | Autor | Descripción de modificación |
-| --- | --- | --- | --- |
-| v0.1.0 | 2026-09-01 | Espinoza Lopez, Paul | Estructura inicial del documento. |
-| v0.2.0 | 2026-09-10 | Todos | Capítulos I a IV y Sprint 1 para AV1. |
-| v1.0.0 | 2026-09-18 | Todos | Entrega AV1. |
-| v1.1.0 | 2026-09-28 | Navarro Chang, Alicia Avril | Corrección de la carátula, potencial demográfico de los segmentos y precios del benchmark según retroalimentación de AV1. |
-| v1.2.0 | 2026-09-29 | Roque Tello, Jack Eddie | Sprint 2, Separación de Technical Stories y nuevas User Stories. |
-| v1.3.0 | 2026-09-30 | Gabriel Stefano, Yanac Flores | Diagramas generales de clases y de base de datos; actualización de proveedores externos. |
-| v1.4.0 | 2026-10-02 | Videla Ventura, Jorge Joseph | división de historias de 8 SP, conclusiones, bibliografía y anexos. |
-| v1.5.0 | 2026-10-04 | Todos | Desarrollo frontend de Vitalita |
-| v2.0.0 | 2026-10-05 | Todos | Entrega TB1. |
-| v2.1.0 | 2026-11-13 | Todos | Despliegue público del backend en Render, persistencia en TiDB Cloud y documentación de Swagger/OpenAPI. |
-| v3.0.0 | 2026-11-13 | Todos | Entrega AV2. |
-| v3.1.0 | 2026-11-26 | Navarro Chang, Alicia Avril | Conclusiones, recomendaciones y bibliografía en APA; numeración de figuras, tabla de contenido y corrección de encabezados; adopción de GitFlow (develop y pull requests) en el repositorio del informe. |
-| v3.2.0 | 2026-11-30 | Todos | Sprint 4, evaluación heurística, Video About-the-Product y About-the-Team, y actualización de Software Configuration Management. |
-| v4.0.0 | 2026-12-02 | Todos | Entrega TB2. |
-
----
-
-# Project Report Collaboration Insights
-
-**Repositorio del informe:** [https://github.com/Mobvite/Vitalita-Report](https://github.com/Mobvite/Vitalita-Report)
-
-El informe se elabora como Docs-as-Code en Markdown y aplica Conventional Commits. Hasta AV2 los aportes se integraban directamente en la rama `main`. A partir de TB2, atendiendo la retroalimentación de AV2, el repositorio sigue GitFlow: la rama `develop` concentra el trabajo en curso, cada cambio se desarrolla en una rama `docs/*`, `fix/*` o `chore/*` creada desde `develop` y se integra mediante un pull request, y la versión entregada se publica en `main` al cerrar la entrega. Así cada aporte queda asociado a su autor, a su rama y a su revisión.
-
-### AV1
-
-Para AV1 el equipo distribuyó los Capítulos I a IV y la sección del Sprint 1. La consolidación final estuvo a cargo de Paul Alexandro Espinoza Lopez, quien revisó la coherencia entre secciones antes de la entrega.
-
-![Contributors AV1](assets/images/others/contributors1.png)
-
-_Figura 1. Contributors del repositorio del informe durante AV1._
-
-### TB1
-
-Para TB1 el equipo corrigió los artefactos observados en AV1 y documentó el Sprint 2. Alicia Navarro incorporó las correcciones de AV1 en la carátula, el potencial demográfico de los segmentos y los precios del benchmark. Jack Roque documentó el Sprint 2, separó las Technical Stories e incorporó las nuevas User Stories. Gabriel Yanac elaboró los diagramas generales de clases y de base de datos y actualizó los proveedores externos. Jorge Videla dividió las historias de 8 Story Points y consolidó las conclusiones, la bibliografía y los anexos. La sección de desarrollo del frontend fue elaborada por todo el equipo.
-
-![Contributors TB1](assets/images/others/contributors-tb1.png)
-
-_Figura 2. Contributors del repositorio del informe durante TB1._
-
-![Commits TB1](assets/images/others/commits-report-tb1.png)
-
-_Figura 3. Actividad de commits del repositorio del informe durante TB1._
-
-### AV2
-
-Para AV2 el equipo documentó el Sprint 3, centrado en el RESTful API: su despliegue público en Render, la persistencia en TiDB Cloud y la documentación de los endpoints con OpenAPI.
-
-### TB2
-
-Para TB2 el equipo adoptó GitFlow en el repositorio del informe. Alicia Navarro redactó las conclusiones, las recomendaciones y la bibliografía, numeró las figuras, agregó la tabla de contenido y depuró las notas pendientes mediante pull requests hacia `develop`.
-
-Como evidencia de la colaboración durante la entrega se revisaron los gráficos de **Contributors** y los **Pull Requests cerrados** de los cuatro repositorios del producto. Estas capturas permiten contrastar la participación registrada en Git con la integración de cambios mediante revisión de ramas.
-
-| Repositorio | Contributors — TB2 | Pull Requests cerrados — TB2 |
-| --- | --- | --- |
-| **Vitalita-Report** | ![Contributors TB2 del informe](assets/images/others/contributors-tb2.png) | ![Pull Requests cerrados TB2 del informe](assets/images/others/pull-requests-tb2.png) |
-| **vitalita-frontend** | ![Contributors TB2 del frontend](assets/images/others/contributors-vitalita-frontend-tb2.png) | ![Pull Requests cerrados TB2 del frontend](assets/images/others/pull-requests-vitalita-frontend-tb2.png) |
-| **vitalita-backend** | ![Contributors TB2 del backend](assets/images/others/contributors-vitalita-backend-tb2.png) | ![Pull Requests cerrados TB2 del backend](assets/images/others/pull-requests-vitalita-backend-tb2.png) |
-| **langing-page** | ![Contributors TB2 del Landing Page](assets/images/others/contributors-langing-page-tb2.png) | ![Pull Requests cerrados TB2 del Landing Page](assets/images/others/pull-requests-langing-page-tb2.png) |
 
 # Student Outcome
 
