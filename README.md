@@ -3935,15 +3935,29 @@ niveles de familiaridad con la tecnología.
 
 ## 5.4. Video About-the-Product
 
-El video **About-the-Product** presenta Vitalita en 2:02 minutos. Inicia con el problema de la información dispersa en el cuidado de adultos mayores y expone la propuesta de valor de Vitalita: un registro único del cuidado diario compartido entre la cuidadora y la familia. Luego muestra el recorrido de la cuidadora en la Web Application y el recorrido del familiar que accede por invitación al seguimiento, y termina con un cierre que resume la propuesta.
+El video **About-the-Product** presenta la versión final de Vitalita en 5:00 minutos. Inicia con el problema de la información dispersa en el cuidado de adultos mayores y expone la propuesta de valor de Vitalita, junto con el Landing Page: un registro único del cuidado diario compartido entre la cuidadora y la familia. Luego muestra el recorrido de la cuidadora en la Web Application y el recorrido del familiar que accede por invitación al seguimiento. A continuación presenta los testimonios de Winnie Merino, cuidadora, y Matthew Okuhama, familiar, ambos participantes de las entrevistas de validación descritas en el [apartado 5.3.2](#532-registro-de-entrevistas). Finalmente, presenta los planes de suscripción y termina con un cierre que resume la propuesta.
+
+| Inicio aproximado | Sección                                  |
+| ----------------- | ---------------------------------------- |
+| `00:00`           | Problema                                 |
+| `00:13`           | Propuesta de valor y Landing Page        |
+| `00:24`           | Recorrido de la cuidadora                |
+| `01:07`           | Recorrido del familiar                   |
+| `01:23`           | Testimonios                              |
+| `04:37`           | Planes                                   |
+| `04:52`           | Cierre                                   |
+
+![Captura del Video About-the-Product](assets/images/others/about-the-product-tb2.jpg)
+
+_Figura 83. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
 
 | Campo         | Estado                                                                                                                                                                                                                                                                                                                                                                                        |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Plataforma    | YouTube                                                                                                                                                                                                                                                                                                                                                                                       |
-| URL           | [Video About the product](https://youtu.be/hL29tWQcrhQ)                                                                                                                                                                                                                                                                                                                                       |
+| URL           | [Video About the product](https://youtu.be/d3d6P8uDLns)                                                                                                                                                                                                                                                                                                                                       |
 | Plataforma    | Clipcharm                                                                                                                                                                                                                                                                                                                                                                                     |
 | URL           | [Video About the product](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) |
-| Duración      | 2:02 min                                                                                                                                                                                                                                                                                                                                                                                      |
+| Duración      | 5:00 min                                                                                                                                                                                                                                                                                                                                                                                      |
 | Participantes | Equipo Vitalita                                                                                                                                                                                                                                                                                                                                                                               |
 
 # Conclusiones
@@ -4008,7 +4022,7 @@ El video **About the team** presenta a los cinco integrantes de Mobvite y resume
 
 ![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
 
-_Figura 83. Captura del Video About-the-Team de Mobvite._
+_Figura 84. Captura del Video About-the-Team de Mobvite._
 
 | Campo | Detalle |
 | --- | --- |
@@ -4107,5 +4121,5 @@ _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se 
 
 | Video | Contenido | Duración | Microsoft Stream | YouTube |
 | --- | --- | --- | --- | --- |
-| **Video About-the-Product** | Problema, segmentos objetivo, propuesta de valor y recorrido por las funciones principales de Vitalita | `00:02:02` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/hL29tWQcrhQ) |
+| **Video About-the-Product** | Problema, propuesta de valor, recorrido de la cuidadora y del familiar, testimonios de usuarios y planes de Vitalita | `00:05:00` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/d3d6P8uDLns) |
 | **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Publicado | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
