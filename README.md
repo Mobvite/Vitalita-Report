@@ -3136,6 +3136,8 @@ La tabla contiene los commits del Sprint 4 (desde el 26/11/2026) de los reposito
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+<!-- Aquí va el enlace al video de navegación de la Web Application (Sprint 4). -->
+
 Al cierre del Sprint 4, la Web Application desplegada en Render consume Vitalita API en reemplazo de la API provisional. Las capturas se tomaron sobre la versión publicada con una cuenta de cuidadora y una de familiar de demostración, y se agrupan según el recorrido de cada usuario: cuidadora, familiar, suscripción y pago, y versión móvil.
 
 ##### Recorrido de la cuidadora
@@ -3624,20 +3626,80 @@ En el Sprint 4 se incorporaron los recursos de Subscriptions (Plans, Subscriptio
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-Los tres productos se publican desde la rama `main` de su repositorio. La Web Application y Vitalita API se despliegan en Render cada vez que se integra `develop` en `main`; el Landing Page se publica con GitHub Pages.
+Los tres productos se publican desde la rama `main` de su repositorio. El trabajo se integra primero en `develop` mediante pull requests y el despliegue se dispara cuando se fusiona un pull request de release de `develop` hacia `main`: Render reconstruye la Web Application y Vitalita API, y GitHub Pages vuelve a publicar el Landing Page. Las capturas se tomaron el 02/12/2026 sobre las URL públicas.
 
-| Producto | Plataforma | Rama | URL | Estado |
+| Producto | Plataforma | Rama | Disparo del despliegue | URL final |
 | --- | --- | --- | --- | --- |
-| Landing Page | GitHub Pages | `main` | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/) | Publicado |
-| Web Application | Render | `main` | [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com) | Publicada y conectada a Vitalita API |
-| Vitalita API | Render | `main` | [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1) | Publicada |
-| Health check | Render | `main` | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) | Disponible |
-| Scalar | Render | `main` | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) | Publicado |
-| OpenAPI JSON | Render | `main` | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) | Publicado |
-| Base de datos | TiDB Cloud | — | Instancia `vitalita` en TiDB Cloud Starter, AWS Oregon (`us-west-2`) | Activa; compatible con MySQL y con SSL obligatorio |
-| Pasarela de pago | Culqi | — | [https://culqi.com](https://culqi.com) | Modo prueba (llaves `pk_test` y `sk_test`) |
+| Landing Page | GitHub Pages | `main` | Merge `develop` → `main` (workflow `pages-build-deployment`) | [https://mobvite.github.io/langing-page/](https://mobvite.github.io/langing-page/) |
+| Web Application | Render (sitio estático) | `main` | Merge `develop` → `main` (despliegue automático de Render) | [https://vitalita-frontend.onrender.com](https://vitalita-frontend.onrender.com) |
+| Vitalita API | Render (servicio web con Docker) | `main` | Merge `develop` → `main` (despliegue automático de Render) | [https://vitalita-api.onrender.com/api/v1](https://vitalita-api.onrender.com/api/v1) |
+| Base de datos | TiDB Cloud Starter, AWS Oregon (`us-west-2`) | — | Migraciones aplicadas por Vitalita API al iniciar | Instancia `vitalita`, compatible con MySQL y con SSL obligatorio |
 
-Vitalita API aplica las migraciones pendientes sobre TiDB Cloud al iniciar y recibe la cadena de conexión, el secreto JWT, los orígenes CORS y la llave secreta de Culqi como variables de entorno de Render. La Web Application obtiene la URL de la API y la llave pública de Culqi de `.env.production`. Culqi opera en modo prueba: los cobros se procesan con tarjetas de prueba y no generan cargos reales. Las últimas publicaciones del Sprint corresponden a los merges [`04d4c7d`](https://github.com/Mobvite/vitalita-frontend/commit/04d4c7d) en `vitalita-frontend` y [`39e50d3`](https://github.com/Mobvite/vitalita-backend/commit/39e50d3) en `vitalita-backend`, ambos del 02/12/2026.
+##### Landing Page
+
+El Landing Page es un sitio estático (HTML, CSS y JavaScript) publicado con GitHub Pages desde la raíz de la rama `main` de [Mobvite/langing-page](https://github.com/Mobvite/langing-page). Cada merge de `develop` hacia `main` ejecuta el workflow `pages-build-deployment` (build, report-build-status y deploy). No requiere variables de entorno; la versión de los archivos CSS y JavaScript se actualiza con un parámetro de caché (`?v=`) para que los navegadores descarguen la versión nueva. La última publicación corresponde al commit [`60b4530`](https://github.com/Mobvite/langing-page/commit/60b4530) del 02/12/2026, que incorpora el video About-the-Product final.
+
+![Landing Page GitHub Pages deployment](assets/images/sprint-04/deploy-landing-deployments.png)
+
+_Figura 94. Ejecución exitosa del workflow `pages-build-deployment` de GitHub Pages sobre la rama `main` del Landing Page (commit `60b4530`), con la URL publicada en el paso deploy._
+
+![Landing Page About-the-Product video](assets/images/sprint-04/deploy-landing-video.png)
+
+_Figura 95. Landing Page publicado en GitHub Pages, en la sección del video About-the-Product final._
+
+##### Web Application
+
+La Web Application (Vue 3 con Vite) se publica en Render como sitio estático desde la rama `main` de [Mobvite/vitalita-frontend](https://github.com/Mobvite/vitalita-frontend): Render ejecuta `npm install` y `npm run build` y sirve el contenido generado por Vite. La configuración de producción está en `.env.production`, sin secretos:
+
+- `VITE_VITALITA_API_URL`: URL base de Vitalita API (`https://vitalita-api.onrender.com/api/v1`), junto con la ruta de cada recurso (`VITE_*_ENDPOINT_PATH`).
+- Feature flags `VITE_FEATURE_MONITORING_EXTENDED`, `VITE_FEATURE_PLANNING` y `VITE_FEATURE_ASSET_MANAGEMENT`, activados en el Sprint 4 al publicarse esos recursos en la API.
+- `VITE_CULQI_PUBLIC_KEY` (llave pública de prueba de Culqi; la llave secreta solo la usa la API), `VITE_CLOUDINARY_CLOUD_NAME` y `VITE_CLOUDINARY_UPLOAD_PRESET` para las fotos de evidencia, y `VITE_LANDING_PAGE_URL`.
+
+El último release del Sprint es el pull request [#46](https://github.com/Mobvite/vitalita-frontend/pull/46), integrado en `main` con el merge [`04d4c7d`](https://github.com/Mobvite/vitalita-frontend/commit/04d4c7d) el 02/12/2026.
+
+![Web Application on Render](assets/images/sprint-04/deploy-web-app.png)
+
+_Figura 96. Web Application publicada en Render: pantalla de inicio de sesión con selección de perfil._
+
+![Frontend release pull request](assets/images/sprint-04/deploy-frontend-release-pr.png)
+
+_Figura 97. Pull request de release #46 de `develop` hacia `main` en `vitalita-frontend`, cuyo merge dispara el despliegue en Render._
+
+##### Vitalita API
+
+Vitalita API (ASP.NET Core sobre .NET 10) se publica en Render como servicio web a partir del `Dockerfile` de la raíz de [Mobvite/vitalita-backend](https://github.com/Mobvite/vitalita-backend): una imagen multi-stage que publica el proyecto con el SDK de .NET 10 y lo ejecuta con el runtime de ASP.NET Core como usuario no root, en HTTP por el puerto 8080 (`ASPNETCORE_ENVIRONMENT=Production`); Render termina TLS. En producción la configuración proviene solo de variables de entorno de Render, cuyos valores no se registran en el repositorio:
+
+| Variable | Uso |
+| --- | --- |
+| `ConnectionStrings__DefaultConnection` | Cadena de conexión a TiDB Cloud (MySQL con SSL). |
+| `Authentication__Jwt__Secret` | Secreto de firma de los JWT. |
+| `Cors__AllowedOrigins__0` | Origen permitido de la Web Application. |
+| `Authentication__Admin__Email`, `Authentication__Admin__Password` | Administrador inicial (opcional). |
+| `Culqi__SecretKey` | Llave secreta de prueba de Culqi para los cobros. |
+
+Al iniciar, la API aplica las migraciones pendientes de Entity Framework Core sobre TiDB Cloud (`context.Database.Migrate()`). Al cierre del Sprint 4 la base de datos tiene nueve migraciones: `AddIamUsers`, `AddProfiles`, `AddMonitoring`, `AddSubscriptions`, `AddMonitoringRecords`, `AddPlanning`, `AddAssetManagement`, `AddOlderAdultPhoto` y `AddFamilyMemberPhoto`. El último release del Sprint es el pull request [#25](https://github.com/Mobvite/vitalita-backend/pull/25), integrado en `main` con el merge [`39e50d3`](https://github.com/Mobvite/vitalita-backend/commit/39e50d3) el 02/12/2026. Culqi opera en modo prueba: los cobros se procesan con tarjetas de prueba y no generan cargos reales.
+
+![Vitalita API Scalar on Render](assets/images/sprint-04/deploy-api-scalar.png)
+
+_Figura 98. Documentación de Vitalita API publicada con Scalar en Render._
+
+![Vitalita API plans response](assets/images/sprint-04/deploy-api-plans.png)
+
+_Figura 99. Respuesta pública de `GET /api/v1/plans` desde la API desplegada, con los cinco planes leídos de TiDB Cloud._
+
+![Backend release pull request](assets/images/sprint-04/deploy-backend-release-pr.png)
+
+_Figura 100. Pull request de release #25 de `develop` hacia `main` en `vitalita-backend`, cuyo merge dispara el despliegue en Render y la migración `AddFamilyMemberPhoto`._
+
+| Recurso publicado | URL |
+| --- | --- |
+| Health check | [https://vitalita-api.onrender.com/health](https://vitalita-api.onrender.com/health) |
+| Scalar | [https://vitalita-api.onrender.com/scalar](https://vitalita-api.onrender.com/scalar) |
+| OpenAPI JSON | [https://vitalita-api.onrender.com/openapi/v1.json](https://vitalita-api.onrender.com/openapi/v1.json) |
+
+##### Configuración en Render y TiDB Cloud
+
+<!-- Aquí van las capturas de Jack Roque de la configuración en Render (servicios, variables de entorno sin valores visibles y auto-deploy desde main) y de TiDB Cloud (instancia vitalita). -->
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -4283,7 +4345,7 @@ El video **About-the-Product** presenta la versión final de Vitalita en 5:00 mi
 
 ![Captura del Video About-the-Product](assets/images/others/about-the-product-tb2.jpg)
 
-_Figura 94. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
+_Figura 101. Captura del Video About-the-Product: testimonio de Winnie Merino, cuidadora participante de las entrevistas de validación._
 
 | Campo | Estado |
 | --- | --- |
@@ -4356,7 +4418,7 @@ El video **About the team** presenta a los cinco integrantes de Mobvite y resume
 
 ![Captura del Video About-the-Team](assets/images/others/about-the-team-tb2.png)
 
-_Figura 95. Captura del Video About-the-Team de Mobvite._
+_Figura 102. Captura del Video About-the-Team de Mobvite._
 
 | Campo | Detalle |
 | --- | --- |
