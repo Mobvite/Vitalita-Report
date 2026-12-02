@@ -417,7 +417,7 @@ Según los primeros resultados de los Censos Nacionales 2025 del INEI, el Perú 
 
 ### Primer segmento objetivo: Enfermeras o cuidadores de adulto mayor
 
-El Colegio de Enfermeros del Perú registra 128 922 profesionales colegiados, a los que se suma un número no cuantificado de cuidadores técnicos e informales que trabajan de forma independiente. Este segmento constituye la base de usuarios operativos de Vitalita.
+El segmento lo integran los profesionales de enfermería colegiados en el Colegio de Enfermeros del Perú, a los que se suma un número no cuantificado de cuidadores técnicos e informales que trabajan de forma independiente. Este segmento constituye la base de usuarios operativos de Vitalita.
 
 **Datos demográficos**
 
