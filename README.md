@@ -2789,24 +2789,24 @@ La asignación anterior expresa liderazgo colaborativo para el Sprint. No se pre
 
 El backlog se reconstruyó a partir de los módulos, commits, scripts y pruebas presentes en el backend. Las estimaciones de horas y Story Points corresponden a la planificación del Sprint y se mantienen consistentes con la velocidad comprometida.
 
-| ID        | Technical story / work item                                               | Evidencia                                   | Estado      |        SP |    Horas |
-| --------- | ------------------------------------------------------------------------- | ------------------------------------------- | ----------- | --------: | -------: |
-| ST03-01   | Configurar la fundación de la API, solución, entorno local y MySQL.       | `README.md`, `Vitalita.sln`                 | Done        |         2 |        3 |
-| ST03-02   | Implementar sign-up, sign-in, hashing y emisión de JWT.                   | `5308019`, `29bde73`                        | Done        |         3 |        5 |
-| ST03-03   | Implementar usuario actual, refresh y búsqueda de usuarios.               | `7ccddcd`, `29bde73`, `a36857e`             | Done        |         2 |        3 |
-| ST03-04   | Implementar Profiles: cuidadores, familiares y adultos mayores.           | `0b1df83`, `5b54369`                        | Done        |         3 |        5 |
-| ST03-05   | Implementar Family Access y la facade de Profiles.                        | `940321f`, `4ab611e`                        | Done        |         2 |        3 |
-| ST03-06   | Crear agregados y reglas de dominio de Monitoring.                        | `36048a1`                                   | Done        |         3 |        6 |
-| ST03-07   | Implementar servicios de aplicación y políticas de acceso.                | `c9bb446`                                   | Done        |         3 |        5 |
-| ST03-08   | Configurar persistencia, repositorios y migración `AddMonitoring`.        | `58d92a0`, `bea0979`                        | Done        |         3 |        7 |
-| ST03-09   | Exponer controladores REST y recursos de Monitoring.                      | `ab5405c`                                   | Done        |         3 |        6 |
-| ST03-10   | Incorporar validaciones y errores localizados `application/problem+json`. | `81d52ce`, `ab5405c`                        | Done        |         2 |        4 |
-| ST03-11   | Configurar OpenAPI, Swagger UI y esquema Bearer.                          | `5ab46f9`, `a36857e`                        | Done        |         1 |        2 |
-| ST03-12   | Documentar ejemplos HTTP y scripts reproducibles.                         | `387a513`, `43e6c95`                        | Done        |         1 |        2 |
-| ST03-13   | Implementar pruebas de dominio, servicios y políticas.                    | `c0c3c66`, `6654ca7`, `3f4df20`             | Done        |         3 |        4 |
-| ST03-14   | Ejecutar pruebas de integración y validación smoke local.                 | `Vitalita.API.IntegrationTests`             | Done        |         2 |        4 |
-| ST03-15   | Preparar la sustitución progresiva del API provisional en frontend.       | Contratos REST y configuración del frontend | In progress |         1 |        3 |
-| **Total** |                                                                           |                                             |             | **34 SP** | **62 h** |
+| Technical Story | ID        | Technical story / work item                                               | Evidencia                                   | Assigned To                | Estado     |        SP |    Horas |
+| --------------- | --------- | ------------------------------------------------------------------------- | ------------------------------------------- | -------------------------- | ---------- | --------: | -------: |
+| TS01            | ST03-01   | Configurar la fundación de la API, solución, entorno local y MySQL.       | `README.md`, `Vitalita.sln`                 | Jack Roque                 | Done       |         2 |        3 |
+| TS01            | ST03-02   | Implementar sign-up, sign-in, hashing y emisión de JWT.                   | `5308019`, `29bde73`                        | Jack Roque                 | Done       |         3 |        5 |
+| TS01            | ST03-03   | Implementar usuario actual, refresh y búsqueda de usuarios.               | `7ccddcd`, `29bde73`, `a36857e`             | Jack Roque                 | Done       |         2 |        3 |
+| TS02            | ST03-04   | Implementar Profiles: cuidadores, familiares y adultos mayores.           | `0b1df83`, `5b54369`                        | Jack Roque                 | Done       |         3 |        5 |
+| TS03            | ST03-05   | Implementar Family Access y la facade de Profiles.                        | `940321f`, `4ab611e`                        | Jack Roque                 | Done       |         2 |        3 |
+| TS04            | ST03-06   | Crear agregados y reglas de dominio de Monitoring.                        | `36048a1`                                   | Jack Roque                 | Done       |         3 |        6 |
+| TS04            | ST03-07   | Implementar servicios de aplicación y políticas de acceso.                | `c9bb446`                                   | Jack Roque                 | Done       |         3 |        5 |
+| TS04            | ST03-08   | Configurar persistencia, repositorios y migración `AddMonitoring`.        | `58d92a0`, `bea0979`                        | Jack Roque                 | Done       |         3 |        7 |
+| TS04            | ST03-09   | Exponer controladores REST y recursos de Monitoring.                      | `ab5405c`                                   | Jack Roque                 | Done       |         3 |        6 |
+| TS04            | ST03-10   | Incorporar validaciones y errores localizados `application/problem+json`. | `81d52ce`, `ab5405c`                        | Jack Roque                 | Done       |         2 |        4 |
+| TS01–TS04       | ST03-11   | Configurar OpenAPI, Swagger UI y esquema Bearer.                          | `5ab46f9`, `a36857e`                        | Jack Roque                 | Done       |         1 |        2 |
+| TS01–TS04       | ST03-12   | Documentar ejemplos HTTP y scripts reproducibles.                         | `387a513`, `43e6c95`                        | Jack Roque                 | Done       |         1 |        2 |
+| TS01–TS04       | ST03-13   | Implementar pruebas de dominio, servicios y políticas.                    | `c0c3c66`, `6654ca7`, `3f4df20`             | Jack Roque                 | Done       |         3 |        4 |
+| TS01–TS04       | ST03-14   | Ejecutar pruebas de integración y validación smoke local.                 | `Vitalita.API.IntegrationTests`             | Jack Roque                 | Done       |         2 |        4 |
+| TS01–TS04       | ST03-15   | Preparar la sustitución progresiva del API provisional en frontend.       | Contratos REST y configuración del frontend | Jack Roque, Alicia Navarro | In-Process |         1 |        3 |
+|                 | **Total** |                                                                           |                                             |                            |            | **34 SP** | **62 h** |
 
 No existe evidencia de un tablero real del Sprint 3 en este repositorio; por ello se conserva esta reconstrucción documental y no se incorpora una captura de tablero.
 
