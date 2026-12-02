@@ -58,46 +58,46 @@ Producto: **Vitalita**
     - [Primer segmento objetivo: Enfermeras o cuidadores de adulto mayor](#primer-segmento-objetivo-enfermeras-o-cuidadores-de-adulto-mayor)
     - [Segundo segmento objetivo: Familiares del adulto mayor](#segundo-segmento-objetivo-familiares-del-adulto-mayor)
 - [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
-- [2.1. Competidores](#21-competidores)
-  - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-  - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
-- [2.2. Entrevistas](#22-entrevistas)
-  - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
-  - [Segmento 1°: Enfermeras y Cuidadoras de adultos mayores](#segmento-1-enfermeras-y-cuidadoras-de-adultos-mayores)
-    - [Perfil y background](#perfil-y-background)
-    - [Rutina y tareas](#rutina-y-tareas)
-    - [Registro de información](#registro-de-información)
-    - [Comunicación con la familia](#comunicación-con-la-familia)
-    - [Emergencias](#emergencias)
-    - [Tecnología y canales](#tecnología-y-canales)
-    - [Objetivos, frustraciones y pago](#objetivos-frustraciones-y-pago)
-    - [Cierre](#cierre)
-  - [Segmento 2°: Familiares del adulto mayor](#segmento-2-familiares-del-adulto-mayor)
-    - [Necesidades durante el día](#necesidades-durante-el-día)
-    - [Seguimiento](#seguimiento)
-    - [Citas y exámenes](#citas-y-exámenes)
-    - [Información por parte de la enfermera](#información-por-parte-de-la-enfermera)
-    - [Disponibilidad de información](#disponibilidad-de-información)
-    - [Cierre e invitación](#cierre-e-invitación)
-    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
-  - [Primer Segmento Objetivo: Enfermeras o Cuidadores de adulto mayor](#primer-segmento-objetivo-enfermeras-o-cuidadores-de-adulto-mayor-1)
-    - [Entrevista 1](#entrevista-1)
-    - [Entrevista 2](#entrevista-2)
-    - [Entrevista 3](#entrevista-3)
-  - [Segundo Segmento Objetivo: Familiares del adulto mayor](#segundo-segmento-objetivo-familiares-del-adulto-mayor-1)
-    - [Entrevista 1](#entrevista-1-1)
-    - [Entrevista 2](#entrevista-2-1)
-    - [Entrevista 3](#entrevista-3-1)
-    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-- [2.3. Needfinding](#23-needfinding)
-  - [2.3.1. User Personas](#231-user-personas)
-  - [2.3.2. User Task Matrix](#232-user-task-matrix)
-  - [2.3.3. User Journey Mapping.](#233-user-journey-mapping)
-  - [2.3.4. Empathy Mapping.](#234-empathy-mapping)
-  - [Primer segmento objetivo:](#primer-segmento-objetivo)
-  - [Segundo segmento objetivo:](#segundo-segmento-objetivo)
-- [2.4. Big Picture EventStorming.](#24-big-picture-eventstorming)
-- [2.5. Ubiquitous Language.](#25-ubiquitous-language)
+  - [2.1. Competidores](#21-competidores)
+    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
+  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+    - [Segmento 1°: Enfermeras y Cuidadoras de adultos mayores](#segmento-1-enfermeras-y-cuidadoras-de-adultos-mayores)
+      - [Perfil y background](#perfil-y-background)
+      - [Rutina y tareas](#rutina-y-tareas)
+      - [Registro de información](#registro-de-información)
+      - [Comunicación con la familia](#comunicación-con-la-familia)
+      - [Emergencias](#emergencias)
+      - [Tecnología y canales](#tecnología-y-canales)
+      - [Objetivos, frustraciones y pago](#objetivos-frustraciones-y-pago)
+      - [Cierre](#cierre)
+    - [Segmento 2°: Familiares del adulto mayor](#segmento-2-familiares-del-adulto-mayor)
+      - [Necesidades durante el día](#necesidades-durante-el-día)
+      - [Seguimiento](#seguimiento)
+      - [Citas y exámenes](#citas-y-exámenes)
+      - [Información por parte de la enfermera](#información-por-parte-de-la-enfermera)
+      - [Disponibilidad de información](#disponibilidad-de-información)
+      - [Cierre e invitación](#cierre-e-invitación)
+      - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
+    - [Primer Segmento Objetivo: Enfermeras o Cuidadores de adulto mayor](#primer-segmento-objetivo-enfermeras-o-cuidadores-de-adulto-mayor-1)
+      - [Entrevista 1](#entrevista-1)
+      - [Entrevista 2](#entrevista-2)
+      - [Entrevista 3](#entrevista-3)
+    - [Segundo Segmento Objetivo: Familiares del adulto mayor](#segundo-segmento-objetivo-familiares-del-adulto-mayor-1)
+      - [Entrevista 1](#entrevista-1-1)
+      - [Entrevista 2](#entrevista-2-1)
+      - [Entrevista 3](#entrevista-3-1)
+      - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+  - [2.3. Needfinding](#23-needfinding)
+    - [2.3.1. User Personas](#231-user-personas)
+    - [2.3.2. User Task Matrix](#232-user-task-matrix)
+    - [2.3.3. User Journey Mapping.](#233-user-journey-mapping)
+    - [2.3.4. Empathy Mapping.](#234-empathy-mapping)
+    - [Primer segmento objetivo:](#primer-segmento-objetivo)
+    - [Segundo segmento objetivo:](#segundo-segmento-objetivo)
+  - [2.4. Big Picture EventStorming.](#24-big-picture-eventstorming)
+  - [2.5. Ubiquitous Language.](#25-ubiquitous-language)
 - [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
   - [3.1. User Stories](#31-user-stories)
     - [Epics](#epics)
@@ -454,11 +454,11 @@ Cada adulto mayor bajo cuidado involucra al menos a un familiar responsable, por
 
 # Capítulo II: Requirements Elicitation & Analysis
 
-# 2.1. Competidores
+## 2.1. Competidores
 
 Para el análisis de la competencia se identificaron tres soluciones vigentes que atienden, de forma parcial, necesidades relacionadas con el cuidado del adulto mayor. Ninguna resuelve de manera integral el flujo entre cuidadora, familiar y clínica que aborda Vitalita, por lo que se consideran competidores indirectos con ofertas parcialmente similares. Los tres fueron seleccionados por representar enfoques distintos del mercado: un servicio de cuidado domiciliario en el Perú, una aplicación de teleasistencia por geolocalización y un dispositivo físico de monitoreo con aplicación asociada.
 
-## 2.1.1. Análisis competitivo
+### 2.1.1. Análisis competitivo
 
 #### Competitive Analysis Landscape
 
@@ -558,7 +558,7 @@ Identificar qué necesidades del cuidado del adulto mayor ya están cubiertas po
   </tr>
 </table>
 
-## 2.1.2. Estrategias y tácticas frente a competidores.
+### 2.1.2. Estrategias y tácticas frente a competidores.
 
 A partir del análisis competitivo y de los SWOT elaborados para cada competidor, Mobvite plantea las siguientes estrategias preliminares para posicionar a Vitalita en el mercado.
 
@@ -596,7 +596,7 @@ Finalmente, la oportunidad de crecimiento por referido se aprovecha habilitando 
 
 El único entrevistado que estimó un monto indicó una disposición de pago cercana a S/ 40 mensuales, por lo que el plan Pro se ubica por debajo de ese umbral. El resumen de emergencia en pantalla se incluye en el plan gratuito de forma deliberada: la información clínica que puede ser decisiva en una emergencia no se condiciona al pago; lo que se cobra es la comodidad de exportarla.
 
-# 2.2. Entrevistas
+## 2.2. Entrevistas
 
 ### 2.2.1. Diseño de entrevistas
 
@@ -865,7 +865,7 @@ Los porcentajes presentados corresponden exclusivamente
 a la muestra de tres entrevistados y no representan una
 generalización estadística de la población objetivo.
 
-# 2.3. Needfinding
+## 2.3. Needfinding
 
 ### 2.3.1. User Personas
 
@@ -927,7 +927,7 @@ _Figura 5. Journey Map del familiar del adulto mayor._
 
 ![Empathy Mapping Renzo](assets/images/figures/EmpMap-Renzo.png)
 
-# 2.4. Big Picture EventStorming.
+## 2.4. Big Picture EventStorming.
 
 ![Big Picture EventStorming](assets/images/diagrams/bigevent.png)
 
@@ -945,7 +945,7 @@ Asimismo, se identificaron reglas de negocio relevantes. Por ejemplo, cuando se 
 
 Durante el análisis se detectaron tres hotspots, resueltos posteriormente en el diseño. El primero correspondía a los permisos de cada rol, definidos luego como un rol operativo para la cuidadora y un rol de solo lectura para el familiar. El segundo, al canal de notificaciones, resuelto mediante notificaciones dentro de la aplicación y correo electrónico. El tercero, a la pasarela de pagos, resuelto con Culqi por su soporte de tarjetas, Yape y pago en efectivo en el mercado peruano.
 
-# 2.5. Ubiquitous Language.
+## 2.5. Ubiquitous Language.
 
 El presente glosario reúne los términos del dominio del cuidado del adulto mayor que el equipo utiliza de forma consistente en la documentación, el modelado y la implementación de Vitalita. Los términos provienen del análisis del dominio y de las entrevistas realizadas a enfermeras y cuidadoras, y su definición busca eliminar ambigüedades en la comunicación entre los miembros del equipo y los stakeholders.
 
