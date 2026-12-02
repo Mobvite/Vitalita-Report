@@ -3013,9 +3013,10 @@ El Sprint Backlog 4 descompone las Technical Stories TS05, TS06, TS08, TS09 y TS
 | — | WI04-15 | Despliegue final y datos de demostración | Integración develop→main, despliegue en Render, variables de entorno y datos demo. | 3 | Jack Roque, Alicia Navarro | To-do |
 | **Total** |  |  |  | **62** |  |  |
 
+
 _Los estados reflejan el tablero al 28/11/2026 y se actualizan al cierre del Sprint._
 
-<!-- Pendiente: captura del tablero de Trello del Sprint 4 (assets/images/sprint-04/trello-board-sprint-4.png) -->
+![Sprint 4 trello board](assets/images/sprint-04/trello-board-sprint-4.png)
 
 ---
 
