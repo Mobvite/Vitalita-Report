@@ -2768,6 +2768,7 @@ El backlog se reconstruyó a partir de los módulos, commits, scripts y pruebas 
 | ST03-14 | Ejecutar pruebas de integración y validación smoke local. | 2 SP / 4 h | Alicia Navarro | Done |
 | ST03-15 | Preparar la sustitución progresiva del API provisional en frontend. | 1 SP / 3 h | Jorge Videla | In progress |
 | **Total** | | **34 SP / 62 h** | | |
+
 No existe evidencia de un tablero real del Sprint 3 en este repositorio; por ello se conserva esta reconstrucción documental y no se incorpora una captura de tablero.
 
 #### 5.2.3.4. Development Evidence for Sprint Review
