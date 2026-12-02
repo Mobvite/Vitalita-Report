@@ -4084,7 +4084,7 @@ _Figura 83. Captura del Video About-the-Team de Mobvite._
 
 | Diagrama                      | Enlace al diagrama                                                                                                                                                                |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%25E2%2580%2594-Vitalita-BC-Corregidos?node-id=0-1&t=V7E9hCmnzgNpmGT9-0) |
+| **Big Picture EventStorming** | [BigPicture EventStorming](https://www.figma.com/board/DfWJZGFyhMG0hINGaz8WWJ/Big-Picture-Event-Storming-%E2%80%94-Vitalita-BC-Corregidos?node-id=0-1) |
 | **DesignLevel EventStorming** | [Pendiente de incorporar la URL del tablero](#461-design-level-eventstorming)                                                                                                                                                     |
 | **Class Diagram**             | [Class Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-class-diagram.png)                                                            |
 | **Database Diagram**          | [Database Diagram](https://github.com/Mobvite/Vitalita-Report/blob/main/assets/images/diagrams/general-database-diagram.png)                                                      |
@@ -4110,4 +4110,4 @@ _Desde TB2 la documentación se sirve con Scalar; las capturas de Swagger UI se 
 | Video | Contenido | Duración | Microsoft Stream | YouTube |
 | --- | --- | --- | --- | --- |
 | **Video About-the-Product** | Problema, segmentos objetivo, propuesta de valor y recorrido por las funciones principales de Vitalita | `00:02:02` | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20231d637_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231d637%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0730%2D8074%2Dmobvite%2Dabout%2Dthe%2Dproduct%2Dsprint%2D3%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec3effbcb%2D681a%2D41fa%2Dbce0%2D85bf7789d3b6) | [Ver en YouTube](https://youtu.be/hL29tWQcrhQ) |
-| **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Pendiente de publicación | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
+| **Video About-the-Team** | Presentación del equipo, responsabilidades, aportes y aprendizajes del proyecto | `00:07:14` | Publicado | [Ver en YouTube](https://www.youtube.com/watch?v=bSnPePx1Fz0) |
